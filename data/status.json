@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-10T01:58:02.517448+00:00",
+  "attempted_at": "2026-12-10T02:00:07.568250+00:00",
   "discovery": "success",
   "reviewed_feed": "success",
-  "references": "failure",
+  "references": "success",
   "last_successful_snapshot": "2026-12-10",
   "coverage": {
     "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
