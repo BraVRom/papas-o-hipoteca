@@ -70,7 +70,7 @@ jobs:
           mkdir -p _site/status _site/data
           cp index.html _site/
           cp status/index.html _site/status/
-          cp data/official-statistics.json data/status.json _site/data/
+          cp data/official-statistics.json data/status.json data/mercadona-catalog.json _site/data/
           for f in data/feed.json data/public-observations.json; do
             if [ -f "$f" ]; then cp "$f" _site/data/; fi
           done
