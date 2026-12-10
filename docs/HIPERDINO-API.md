@@ -32,3 +32,16 @@ Campos: price (28850), numeric_price (41527), special_price (43776), sku (53549)
 - Integrar posteriormente en un esquema de observaciones por cadena, fecha, zona y SKU, con equivalencia EAN revisada.
 
 Estado: investigación estática; cero precios nuevos obtenidos, sin adaptador activo y sin catálogo publicado a partir de esta APK.
+
+## Verificación ampliada del 10/12/2026
+
+Se ha vuelto a comprobar el SHA-256 y el contenido ZIP de la APK. Se identificaron además:
+- Hermes ID 287: `/app/V1/catalog/category/appbanner/`.
+- Hermes ID 7973: `/app/V1/home?apiVersion=`.
+- Hermes ID 2513: `&fw=list&apiVersion=` (parámetro presente; no implica que corresponda a una ruta concreta sin comprobar las llamadas).
+- La web oficial explica que el código postal cambia la tienda suministradora, el surtido y potencialmente el precio: https://www.hiperdino.es/
+- El aviso legal, secciones 4 y 6.6, restringe extracción programática y reutilización pública: https://www.hiperdino.es/c9780/aviso-legal/
+
+La consulta de la ruta de versión no pudo verificarse desde el entorno de investigación. No se asigna c9494 al CP 35001. Para una integración autorizada, obtener confirmación del proveedor del código de tienda, apiVersion, método HTTP, esquema de catálogo y derechos de publicación. La portada ya admite un futuro archivo `data/hiperdino-catalog.json` con esquema 1, observaciones normalizadas y código postal explícito. No se crea un fichero con precios ficticios ni se reutiliza el catálogo de otra zona.
+
+La tienda oficial y el observatorio de ofertas quedan enlazados mientras no exista un catálogo zonal confirmado.
