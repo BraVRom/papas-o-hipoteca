@@ -13,7 +13,7 @@ import urllib.request
 from urllib.error import HTTPError, URLError
 from pathlib import Path
 from decimal import InvalidOperation
-from normalize_mercadona import normalize, CP, WH
+from normalize_mercadona import normalize, CP, WH, ZONES
 
 BASE = "https://tienda.mercadona.es/api/"
 MAX_CATEGORIES = 250
@@ -54,7 +54,8 @@ def products(node):
     for child in node.get("categories", []):
         yield from products(child)
 
-def collect(call=request, pause=time.sleep, delay=2):
+def collect(call=request, pause=time.sleep, delay=2, postcode=CP):
+    CP, WH = postcode, ZONES[postcode]
     _, headers = call("postal-codes/actions/change-pc/", {"new_postal_code":CP})
     if headers.get("x-customer-pc") != CP or headers.get("x-customer-wh") != WH:
         raise ValueError("Postcode/warehouse not confirmed")
@@ -101,13 +102,26 @@ def collect(call=request, pause=time.sleep, delay=2):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out",type=Path,required=True)
+    parser.add_argument("--postcode", choices=sorted(ZONES), action="append", help="Repeat for multiple confirmed areas; defaults to both")
     parser.add_argument("--authorized-access",action="store_true",help="Confirm automated access is permitted")
     parser.add_argument("--publication-reference",help="Reference documenting permission to publish; omit for private use")
     args = parser.parse_args()
     if not args.authorized_access:
         parser.error("Confirm permission before using automated acquisition")
     try:
-        payload = collect()
+        requested = list(dict.fromkeys(args.postcode or ZONES))
+        captures = [collect(postcode=cp) for cp in requested]
+        payload = captures[0]
+        if len(captures) > 1:
+            # Keep one representative price per SKU; newest first, then stable postal priority.
+            by_sku = {}
+            for capture in captures:
+                for row in capture['observations']:
+                    old = by_sku.get(row['sku'])
+                    if old is None or row['date'] > old['date'] or (row['date'] == old['date'] and row['postcode'] < old['postcode']):
+                        by_sku[row['sku']] = row
+            payload = dict(payload, observations=list(by_sku.values()), zones=[{'postcode': c['postcode'], 'warehouse': c['warehouse']} for c in captures], scope='Unión de catálogos de Gran Canaria de las zonas indicadas', complete_catalogue=all(c['complete_catalogue'] for c in captures), zone_reports=[c['report'] for c in captures])
+            payload['report'] = dict(payload['report'], unique_products=len(by_sku), categories_fetched=min(c['report']['categories_fetched'] for c in captures), rejected_rows=[r for c in captures for r in c['report']['rejected_rows']])
     except (HTTPError, URLError, ValueError, RuntimeError) as exc:
         raise SystemExit(f"Stopped: {exc}. Existing snapshot untouched.") from None
     if args.publication_reference:
