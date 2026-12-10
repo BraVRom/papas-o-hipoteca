@@ -4,7 +4,7 @@
   "report": {
     "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
     "license": "ODbL",
-    "scanned_rows": 355643,
+    "scanned_rows": 356421,
     "canary_observations": 41,
     "recent_7d": 0,
     "locations": 12,
