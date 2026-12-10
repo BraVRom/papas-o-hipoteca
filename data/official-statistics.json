@@ -1,0 +1,20 @@
+{
+  "source": "ISTAC, Paridades del Poder Adquisitivo Canarias-España",
+  "publication_date": "2026-10-07",
+  "source_url": "https://www.gobiernodecanarias.org/istac/.content/noticias/paridades-del-poder-adquisitivo-canarias-espana-noticia-2025.html",
+  "dataset": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-c00011b_000001",
+  "base": "resto de España = 100",
+  "observations": [
+    {"year":2024,"category":"alimentación y bebidas","tax_basis":"PVP","index":101.20},
+    {"year":2024,"category":"alimentación y bebidas","tax_basis":"sin IVA/IGIC","index":106.80},
+    {"year":2025,"category":"alimentación y bebidas","tax_basis":"PVP","index":100.98},
+    {"year":2025,"category":"alimentación y bebidas","tax_basis":"sin IVA/IGIC","index":107.81},
+    {"year":2025,"category":"alimentos","tax_basis":"PVP","index":101.27},
+    {"year":2025,"category":"bebidas no alcohólicas","tax_basis":"PVP","index":99.42},
+    {"year":2025,"category":"bebidas alcohólicas","tax_basis":"PVP","index":97.04},
+    {"year":2025,"category":"alimentos","tax_basis":"sin IVA/IGIC","index":107.65},
+    {"year":2025,"category":"bebidas no alcohólicas","tax_basis":"sin IVA/IGIC","index":109.90},
+    {"year":2025,"category":"bebidas alcohólicas","tax_basis":"sin IVA/IGIC","index":107.41}
+  ],
+  "note": "Transcripción de la publicación oficial. Índices agregados anuales, no precios individuales ni datos por isla."
+}

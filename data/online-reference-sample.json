@@ -1,0 +1,11 @@
+{
+  "status":"reference_only",
+  "scope":"Las Palmas de Gran Canaria, CP 35001, HiperDino online reference catalog",
+  "methodology":"https://quefalta.es/metodologia/",
+  "note":"A few manually verified factual observations from published references. Not a physical store, not an island average, not for bulk republication. No source-specific redistribution license verified. Do not import to comparison feed.",
+  "observations":[
+    {"date":"2026-12-09","product":"Plátano de Canarias IGP bandeja de 1 kg","quantity_g":1000,"pack_eur":2.19,"source":"https://quefalta.es/supermercados/hiperdino/fruta/"},
+    {"date":"2026-12-09","product":"Manzana golden bolsa 1,5 kg","quantity_g":1500,"pack_eur":2.99,"source":"https://quefalta.es/supermercados/hiperdino/fruta/"},
+    {"date":"2026-12-04","product":"HiperDino arroz largo 1 kg","quantity_g":1000,"pack_eur":1.06,"source":"https://quefalta.es/supermercados/hiperdino/arroz/"}
+  ]
+}
