@@ -1,0 +1,23 @@
+{
+  "attempted_at": "2026-12-10T01:52:48.380767+00:00",
+  "discovery": "success",
+  "reviewed_feed": "success",
+  "references": "success",
+  "last_successful_snapshot": "2026-12-10",
+  "coverage": {
+    "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
+    "license": "ODbL",
+    "scanned_rows": 355643,
+    "canary_observations": 41,
+    "recent_7d": 0,
+    "locations": 12,
+    "product_location_pairs": 41,
+    "island_counts": {
+      "Gran Canaria": 14,
+      "Tenerife": 26,
+      "Fuerteventura": 1
+    },
+    "as_of": "2026-12-10",
+    "publishable_comparison_records": 0
+  }
+}
