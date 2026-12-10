@@ -20,11 +20,21 @@
       "id": "mercadona",
       "name": "Mercadona",
       "homepage": "https://tienda.mercadona.es/",
-      "coverage": "warehouse and modern shop unresolved",
+      "coverage": "CP 35001 maps to warehouse 4701 per operator HTTP response; category 72 returned 112 unique products on 2026-12-10; delivery and physical store stock not established",
       "coverage_evidence": "https://ayuda.tienda.mercadona.es/hc/es/articles/360001935371--El-nuevo-servicio-de-compra-online-llega-a-mi-c%C3%B3digo-postal",
       "technical_reference": "https://github.com/datania/mercadona-catalog/blob/main/api.md",
-      "state": "permission_and_zone_required",
-      "enabled": false
+      "state": "direct_sample_verified_permission_pending",
+      "enabled": false,
+      "pilot_evidence": {
+        "date": "2026-12-10",
+        "postcode": "35001",
+        "warehouse": "4701",
+        "category_id": 72,
+        "products": 112,
+        "source": "https://tienda.mercadona.es/api/categories/72/?wh=4701",
+        "method": "operator-supplied HTTP capture",
+        "prior_price_fields": 6
+      }
     },
     {
       "id": "carrefour",
