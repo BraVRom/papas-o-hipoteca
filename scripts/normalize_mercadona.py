@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 CP, WH = "35001", "4701"
+ZONES = {"35001": "4701", "35010": "3544"}
 
 def decimal(value, optional=False):
     if optional and value is None:
@@ -27,7 +28,8 @@ def clean_text(value):
     return value
 
 def normalize(category, postcode, warehouse, observed_date):
-    if (str(postcode), str(warehouse)) != (CP, WH):
+    postcode, warehouse = str(postcode), str(warehouse)
+    if ZONES.get(postcode) != warehouse:
         raise ValueError("Unexpected pilot area")
     date = dt.date.fromisoformat(observed_date)
     if date > dt.datetime.now(dt.timezone.utc).date():
@@ -55,7 +57,7 @@ def normalize(category, postcode, warehouse, observed_date):
                     image = None
             row = {
                 "retailer": "mercadona", "channel": "online",
-                "postcode": CP, "zone_id": WH, "island": "Gran Canaria",
+                "postcode": postcode, "zone_id": warehouse, "island": "Gran Canaria",
                 "date": date.isoformat(), "sku": sku,
                 "name": clean_text(p["display_name"]), "category": list(path),
                 "price_eur": decimal(info["unit_price"]),
