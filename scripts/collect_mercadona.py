@@ -89,7 +89,9 @@ def collect(call=request, pause=time.sleep, delay=2):
         print(f"[{len(completed)}/{len(ids)}] category {ident}: {count} valid rows; {len(rows)} unique SKUs", flush=True)
     if not rows:
         raise ValueError("No valid products")
-    return {"source":"Mercadona online category API","postcode":CP,"warehouse":WH,
+    return {"schema":1,"source":"Mercadona online category API","source_url":BASE+"categories/?wh="+WH,"postcode":CP,"warehouse":WH,
+            "captured_on":date,"scope":"Todas las subcategorías publicadas solicitadas; cobertura según informe",
+            "complete_catalogue":not skipped and not empty and len(completed)==len(ids),
             "date":date,"publication_authorized":False,
             "report":{"categories_discovered":len(ids),"categories_fetched":len(completed),
                       "categories_without_valid_products":empty,"unique_products":len(rows),
@@ -100,6 +102,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--authorized-access",action="store_true",help="Confirm automated access is permitted")
+    parser.add_argument("--publication-reference",help="Reference documenting permission to publish; omit for private use")
     args = parser.parse_args()
     if not args.authorized_access:
         parser.error("Confirm permission before using automated acquisition")
@@ -107,11 +110,20 @@ def main():
         payload = collect()
     except (HTTPError, URLError, ValueError, RuntimeError) as exc:
         raise SystemExit(f"Stopped: {exc}. Existing snapshot untouched.") from None
+    if args.publication_reference:
+        if payload["report"]["categories_fetched"] < 100:
+            raise SystemExit("Unexpectedly small category tree; public snapshot unchanged")
+        if args.out.exists():
+            prior = json.loads(args.out.read_text(encoding="utf-8-sig"))
+            if len(payload["observations"]) < len(prior.get("observations", [])) * 0.8:
+                raise SystemExit("Catalogue shrank by more than 20%; public snapshot unchanged")
+        payload["publication_authorized"] = True
+        payload["publication_permission_reference"] = args.publication_reference
     args.out.parent.mkdir(parents=True,exist_ok=True)
     tmp=args.out.with_suffix(args.out.suffix+".tmp")
     tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
     tmp.replace(args.out)
-    print(f"Saved {len(payload['observations'])} products; {len(payload['report']['rejected_rows'])} rejected rows. Local use only.")
+    print(f"Saved {len(payload['observations'])} products; {len(payload['report']['rejected_rows'])} rejected rows. Publication approved by operator: {bool(args.publication_reference)}")
 
 if __name__=="__main__":
     main()
