@@ -48,6 +48,11 @@ def normalize(category, postcode, warehouse, observed_date):
             u = urlparse(url)
             if u.scheme != "https" or u.netloc != "tienda.mercadona.es" or not u.path.startswith("/product/"+sku+"/"):
                 raise ValueError("Unexpected product URL")
+            image = p.get("thumbnail")
+            if image:
+                photo = urlparse(image)
+                if photo.scheme != "https" or photo.netloc != "prod-mercadona.imgix.net" or not photo.path.startswith("/images/"):
+                    image = None
             row = {
                 "retailer": "mercadona", "channel": "online",
                 "postcode": CP, "zone_id": WH, "island": "Gran Canaria",
@@ -67,7 +72,7 @@ def normalize(category, postcode, warehouse, observed_date):
                 "status": p.get("status"), "availability_verified": False,
                 "unavailable_from": p.get("unavailable_from"),
                 "unavailable_weekdays": p.get("unavailable_weekdays"),
-                "source_url": url, "barcode": None, "comparison_ready": False,
+                "source_url": url, "image_url": image, "barcode": None, "comparison_ready": False,
             }
             if sku in found:
                 old = found[sku]
