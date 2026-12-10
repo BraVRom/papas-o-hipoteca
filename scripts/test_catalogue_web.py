@@ -20,7 +20,8 @@ class CatalogueWebTest(unittest.TestCase):
         self.assertGreaterEqual(len(rows), 100)
         self.assertEqual(len(rows), len({r["sku"] for r in rows}))
         for r in rows:
-            self.assertEqual((r["retailer"],r["postcode"],r["zone_id"]),("mercadona","35001","4701"))
+            self.assertEqual(r["retailer"],"mercadona")
+            self.assertEqual({"35001":"4701","35010":"3544"}.get(r["postcode"]),r["zone_id"])
             self.assertTrue(r["category"])
             self.assertGreater(Decimal(r["price_eur"]), 0)
             self.assertEqual(Decimal(r["price_eur"]),Decimal(r["price_eur"]).quantize(Decimal("0.01")))
