@@ -1,0 +1,56 @@
+{
+  "pilot": {
+    "postcode": "35001",
+    "island": "Gran Canaria",
+    "channel": "online",
+    "target_products": 100
+  },
+  "sources": [
+    {
+      "id": "hiperdino",
+      "name": "HiperDino",
+      "homepage": "https://www.hiperdino.es/",
+      "coverage": "delivery confirmed for postcode, catalog ID unresolved",
+      "coverage_evidence": "https://www.hiperdino.es/condiciones-entrega",
+      "terms": "https://www.hiperdino.es/c9780/aviso-legal/",
+      "state": "permission_required",
+      "enabled": false
+    },
+    {
+      "id": "mercadona",
+      "name": "Mercadona",
+      "homepage": "https://tienda.mercadona.es/",
+      "coverage": "warehouse and modern shop unresolved",
+      "coverage_evidence": "https://ayuda.tienda.mercadona.es/hc/es/articles/360001935371--El-nuevo-servicio-de-compra-online-llega-a-mi-c%C3%B3digo-postal",
+      "technical_reference": "https://github.com/datania/mercadona-catalog/blob/main/api.md",
+      "state": "permission_and_zone_required",
+      "enabled": false
+    },
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "homepage": "https://www.carrefour.es/",
+      "coverage": "unverified",
+      "state": "permission_and_zone_required",
+      "enabled": false
+    },
+    {
+      "id": "alcampo",
+      "name": "Alcampo",
+      "homepage": "https://www.compraonline.alcampo.es/",
+      "coverage": "unverified",
+      "state": "permission_and_zone_required",
+      "enabled": false
+    },
+    {
+      "id": "spar-gc",
+      "name": "SPAR Gran Canaria",
+      "homepage": "https://www.spargrancanariaonline.es/",
+      "coverage": "online store confirmed, postcode unverified",
+      "coverage_evidence": "https://spargrancanaria.es/spar-gran-canaria-lanza-su-propia-plataforma-de-venta-online/",
+      "state": "permission_and_zone_required",
+      "enabled": false
+    }
+  ],
+  "policy": "Enable only with documented permission for automated access and republication, verified postcode and agreed feed. Never bypass blocks. Online prices are not automatically physical-store prices."
+}
