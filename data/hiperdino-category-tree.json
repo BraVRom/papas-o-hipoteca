@@ -1,0 +1,8485 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "source_url": "https://www.hiperdino.es/rest/c9504/app/V1/catalog/categories?apiVersion=",
+  "zone_id": "c9504",
+  "postcode": "35010",
+  "roots": 22,
+  "intermediate": 143,
+  "leaves": 701,
+  "nodes": [
+    {
+      "id": "1061",
+      "path": [
+        "Ofertas folleto"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1062",
+      "path": [
+        "Ofertas folleto",
+        "Lácteos y derivados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1063",
+      "path": [
+        "Ofertas folleto",
+        "Lácteos y derivados",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1068",
+      "path": [
+        "Ofertas folleto",
+        "Frescos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1079",
+      "path": [
+        "Ofertas folleto",
+        "Frescos",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1069",
+      "path": [
+        "Ofertas folleto",
+        "Congelados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1080",
+      "path": [
+        "Ofertas folleto",
+        "Congelados",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1070",
+      "path": [
+        "Ofertas folleto",
+        "Alimentación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1081",
+      "path": [
+        "Ofertas folleto",
+        "Alimentación",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1072",
+      "path": [
+        "Ofertas folleto",
+        "Ecológico y Gourmet"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1082",
+      "path": [
+        "Ofertas folleto",
+        "Ecológico y Gourmet",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1074",
+      "path": [
+        "Ofertas folleto",
+        "Bebidas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1083",
+      "path": [
+        "Ofertas folleto",
+        "Bebidas",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1075",
+      "path": [
+        "Ofertas folleto",
+        "Higiene y perfumería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1084",
+      "path": [
+        "Ofertas folleto",
+        "Higiene y perfumería",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1076",
+      "path": [
+        "Ofertas folleto",
+        "Droguería y limpieza"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1085",
+      "path": [
+        "Ofertas folleto",
+        "Droguería y limpieza",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1077",
+      "path": [
+        "Ofertas folleto",
+        "Mascotas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1086",
+      "path": [
+        "Ofertas folleto",
+        "Mascotas",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1078",
+      "path": [
+        "Ofertas folleto",
+        "Hogar y ocio"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1087",
+      "path": [
+        "Ofertas folleto",
+        "Hogar y ocio",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1088",
+      "path": [
+        "Ofertas folleto",
+        "Infantil"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1089",
+      "path": [
+        "Ofertas folleto",
+        "Infantil",
+        "Ofertas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1539",
+      "path": [
+        "Navidad"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1540",
+      "path": [
+        "Navidad",
+        "Cestas y lotes"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1541",
+      "path": [
+        "Navidad",
+        "Cestas y lotes",
+        "Productos Cestas y Lotes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45588",
+      "path": [
+        "Navidad",
+        "Cestas y lotes",
+        "Jamones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1542",
+      "path": [
+        "Navidad",
+        "Calendario de Adviento"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1543",
+      "path": [
+        "Navidad",
+        "Calendario de Adviento",
+        "Productos Calendarios de adviento"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45580",
+      "path": [
+        "Navidad",
+        "Calendario de Adviento",
+        "Polvorones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45581",
+      "path": [
+        "Navidad",
+        "Calendario de Adviento",
+        "Otros dulces"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1544",
+      "path": [
+        "Navidad",
+        "Dulces navideños"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1545",
+      "path": [
+        "Navidad",
+        "Dulces navideños",
+        "Productos dulces navideños"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1546",
+      "path": [
+        "Navidad",
+        "Decora tu Navidad"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1547",
+      "path": [
+        "Navidad",
+        "Decora tu Navidad",
+        "Productos decora tu Navidad"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45579",
+      "path": [
+        "Navidad",
+        "Decora tu Navidad",
+        "Recipientes y complementos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1548",
+      "path": [
+        "Navidad",
+        "Regalos que triunfan"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1549",
+      "path": [
+        "Navidad",
+        "Regalos que triunfan",
+        "Productos regalos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45578",
+      "path": [
+        "Navidad",
+        "Regalos que triunfan",
+        "Lotes de belleza"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45589",
+      "path": [
+        "Navidad",
+        "Regalos que triunfan",
+        "Perfumes, colonias y sets"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45582",
+      "path": [
+        "Navidad",
+        "Turrones"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45583",
+      "path": [
+        "Navidad",
+        "Turrones",
+        "Turrones de chocolate"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45584",
+      "path": [
+        "Navidad",
+        "Turrones",
+        "Turrones de Alicante"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45585",
+      "path": [
+        "Navidad",
+        "Turrones",
+        "Turrones de yema"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45586",
+      "path": [
+        "Navidad",
+        "Turrones",
+        "Otros turrones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45587",
+      "path": [
+        "Navidad",
+        "Turrones",
+        "Turrones de Jijona"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45590",
+      "path": [
+        "Navidad",
+        "Turrones",
+        "Turrones gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45599",
+      "path": [
+        "La Recesta"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45600",
+      "path": [
+        "La Recesta",
+        "Ingredientes"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45601",
+      "path": [
+        "La Recesta",
+        "Ingredientes",
+        "Productos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45594",
+      "path": [
+        "Especial AirFryer"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45595",
+      "path": [
+        "Especial AirFryer",
+        "AirFryer"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45596",
+      "path": [
+        "Especial AirFryer",
+        "AirFryer",
+        "Productos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45591",
+      "path": [
+        "Viral en redes"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45592",
+      "path": [
+        "Viral en redes",
+        "Viral"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "45593",
+      "path": [
+        "Viral en redes",
+        "Viral",
+        "Productos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "3",
+      "path": [
+        "Alimentación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "4",
+      "path": [
+        "Alimentación",
+        "Chocolate"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "5",
+      "path": [
+        "Alimentación",
+        "Chocolate",
+        "Chocolate snacks"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "124",
+      "path": [
+        "Alimentación",
+        "Chocolate",
+        "Chocolate especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "125",
+      "path": [
+        "Alimentación",
+        "Chocolate",
+        "Chocolate tabletas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "177",
+      "path": [
+        "Alimentación",
+        "Chocolate",
+        "Chocolate bombones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "12",
+      "path": [
+        "Alimentación",
+        "Salsas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "13",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Salsas para pasta"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "96",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Mojos y almogrote"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "119",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Mostaza"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "120",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Ketchup"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "121",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Salsas internacionales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "123",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Tomate frito"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "231",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Mahonesa y ali oli"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "470",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Salsas para ensaladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "664",
+      "path": [
+        "Alimentación",
+        "Salsas",
+        "Salsas deshidratadas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "17",
+      "path": [
+        "Alimentación",
+        "Condimentos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "18",
+      "path": [
+        "Alimentación",
+        "Condimentos",
+        "Vinagre"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "39",
+      "path": [
+        "Alimentación",
+        "Condimentos",
+        "Especias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "122",
+      "path": [
+        "Alimentación",
+        "Condimentos",
+        "Sal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "568",
+      "path": [
+        "Alimentación",
+        "Condimentos",
+        "Sazonadores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "586",
+      "path": [
+        "Alimentación",
+        "Condimentos",
+        "Aliños"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "19",
+      "path": [
+        "Alimentación",
+        "Galletas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "20",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas de chocolate"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "21",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas bizcochos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "160",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas tostadas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "161",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas saladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "162",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "163",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas María"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "164",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas de mantequilla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "165",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas barquillos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "185",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Galletas rellenas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "639",
+      "path": [
+        "Alimentación",
+        "Galletas",
+        "Surtidos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "25",
+      "path": [
+        "Alimentación",
+        "Conservas pescado"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "26",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas atún y bonito"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "87",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas sardinas y gulas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "88",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas mejillón y zamburiña"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "228",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas anchoas y boquerones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "376",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas berberechos, almejas y navajas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "380",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas calamar, chipirón y pulpo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "474",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Resto conservas pescado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "661",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Conservas caballa, melva y bacalao"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1343",
+      "path": [
+        "Alimentación",
+        "Conservas pescado",
+        "Ventresca"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "27",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "28",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Dietéticos complementos alimenticios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "60",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Dietéticos galletas y barritas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "173",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Dietéticos snacks"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "174",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Dietéticos panadería y bollería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "473",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Dietéticos otros"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "665",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Nutrición deportiva"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "865",
+      "path": [
+        "Alimentación",
+        "Dietéticos y suplementación",
+        "Dietéticos bebidas vegetales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "29",
+      "path": [
+        "Alimentación",
+        "Harinas y gofio"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "30",
+      "path": [
+        "Alimentación",
+        "Harinas y gofio",
+        "Harina"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "146",
+      "path": [
+        "Alimentación",
+        "Harinas y gofio",
+        "Gofio"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "31",
+      "path": [
+        "Alimentación",
+        "Panadería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "32",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan rallado y picatostes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "91",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan de hamburguesa, perrito y panecillo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "133",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan con frutos secos, especias y queso"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "134",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan tostado, biscotes y picos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "245",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan molde"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "576",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan snacks"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "613",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan integral y con cereales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "935",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan blanco y hogazas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "936",
+      "path": [
+        "Alimentación",
+        "Panadería",
+        "Pan de molde sin corteza"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "33",
+      "path": [
+        "Alimentación",
+        "Aperitivo"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "34",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Frutos secos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "38",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Aceitunas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "83",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Aperitivos varios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "97",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Cortezas y otros fritos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "98",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Papas fritas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "99",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Palomitas de maiz"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "100",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Frutas secas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "548",
+      "path": [
+        "Alimentación",
+        "Aperitivo",
+        "Encurtidos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "58",
+      "path": [
+        "Alimentación",
+        "Aceites"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "59",
+      "path": [
+        "Alimentación",
+        "Aceites",
+        "Aceite oliva suave"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "170",
+      "path": [
+        "Alimentación",
+        "Aceites",
+        "Aceite girasol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "216",
+      "path": [
+        "Alimentación",
+        "Aceites",
+        "Aceite oliva intenso"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "223",
+      "path": [
+        "Alimentación",
+        "Aceites",
+        "Aceite oliva virgen"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "574",
+      "path": [
+        "Alimentación",
+        "Aceites",
+        "Aceite semillas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "712",
+      "path": [
+        "Alimentación",
+        "Aceites",
+        "Aceite especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "61",
+      "path": [
+        "Alimentación",
+        "Azúcar y edulcorantes"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "62",
+      "path": [
+        "Alimentación",
+        "Azúcar y edulcorantes",
+        "Azúcar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "118",
+      "path": [
+        "Alimentación",
+        "Azúcar y edulcorantes",
+        "Edulcorantes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "67",
+      "path": [
+        "Alimentación",
+        "Conservas carne"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "68",
+      "path": [
+        "Alimentación",
+        "Conservas carne",
+        "Conservas vacuno"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "71",
+      "path": [
+        "Alimentación",
+        "Conservas carne",
+        "Conservas cerdo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "72",
+      "path": [
+        "Alimentación",
+        "Conservas carne",
+        "Conservas salchicha en lata y cristal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "371",
+      "path": [
+        "Alimentación",
+        "Conservas carne",
+        "Conservas patés y foie grass"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "791",
+      "path": [
+        "Alimentación",
+        "Conservas carne",
+        "Conservas carne especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "73",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "74",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas guisantes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "75",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas pimientos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "76",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Resto conservas vegetales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "77",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas espárragos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "78",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas champiñones y setas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "79",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas judías verdes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "80",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas alcachofas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "140",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas maíz"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "142",
+      "path": [
+        "Alimentación",
+        "Conservas vegetales",
+        "Conservas tomate natural"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "81",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "82",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas ensaladas preparadas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "136",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas fabada y callos guisados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "188",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas pasta y arroz"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "663",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas vegetales y legumbres"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "731",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas albóndigas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "755",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas pimientos rellenos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1053",
+      "path": [
+        "Alimentación",
+        "Conservas platos preparados",
+        "Conservas preparado de carne"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "84",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "85",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Frutas en almibar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "86",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Frutas en pasta"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "95",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Mermelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "159",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Bienmesabe"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "381",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Miel"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "610",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Confituras"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "612",
+      "path": [
+        "Alimentación",
+        "Conservas fruta y dulces",
+        "Conservas dulces especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "101",
+      "path": [
+        "Alimentación",
+        "Golosinas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "102",
+      "path": [
+        "Alimentación",
+        "Golosinas",
+        "Caramelos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "195",
+      "path": [
+        "Alimentación",
+        "Golosinas",
+        "Resto golosinas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "226",
+      "path": [
+        "Alimentación",
+        "Golosinas",
+        "Chicles"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "103",
+      "path": [
+        "Alimentación",
+        "Cacao y café"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "104",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Cacao en polvo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "139",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Café molido"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "141",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Café soluble"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "143",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Café grano"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "241",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Crema de cacao"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "493",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Café cápsulas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "638",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Crema de cacahuete"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "749",
+      "path": [
+        "Alimentación",
+        "Cacao y café",
+        "Cacao y café especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "105",
+      "path": [
+        "Alimentación",
+        "Cereales"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "106",
+      "path": [
+        "Alimentación",
+        "Cereales",
+        "Cereales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "370",
+      "path": [
+        "Alimentación",
+        "Cereales",
+        "Cereales barritas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "580",
+      "path": [
+        "Alimentación",
+        "Cereales",
+        "Cereales copos y semillas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "636",
+      "path": [
+        "Alimentación",
+        "Cereales",
+        "Cereales infantil"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "107",
+      "path": [
+        "Alimentación",
+        "Infusiones y tés"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "108",
+      "path": [
+        "Alimentación",
+        "Infusiones y tés",
+        "Infusiones manzanillla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "109",
+      "path": [
+        "Alimentación",
+        "Infusiones y tés",
+        "Tés"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "110",
+      "path": [
+        "Alimentación",
+        "Infusiones y tés",
+        "Infusiones tila"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "114",
+      "path": [
+        "Alimentación",
+        "Infusiones y tés",
+        "Infusiones poleo-menta"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "494",
+      "path": [
+        "Alimentación",
+        "Infusiones y tés",
+        "Infusiones herboristería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "115",
+      "path": [
+        "Alimentación",
+        "Repostería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "116",
+      "path": [
+        "Alimentación",
+        "Repostería",
+        "Repostería en polvo y levadura"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "117",
+      "path": [
+        "Alimentación",
+        "Repostería",
+        "Caramelo líquido y Siropes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "183",
+      "path": [
+        "Alimentación",
+        "Repostería",
+        "Decoración repostería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "545",
+      "path": [
+        "Alimentación",
+        "Repostería",
+        "Preparados tarta y mousse"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "604",
+      "path": [
+        "Alimentación",
+        "Repostería",
+        "Gelatina, flan y natilla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "137",
+      "path": [
+        "Alimentación",
+        "Comida internacional"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "138",
+      "path": [
+        "Alimentación",
+        "Comida internacional",
+        "Comida mejicana"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "601",
+      "path": [
+        "Alimentación",
+        "Comida internacional",
+        "Comida latina"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "602",
+      "path": [
+        "Alimentación",
+        "Comida internacional",
+        "Comida oriental"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "147",
+      "path": [
+        "Alimentación",
+        "Pasta"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "148",
+      "path": [
+        "Alimentación",
+        "Pasta",
+        "Pasta laminada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "149",
+      "path": [
+        "Alimentación",
+        "Pasta",
+        "Pasta tradicional"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "151",
+      "path": [
+        "Alimentación",
+        "Pasta",
+        "Pasta enriquecida"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "459",
+      "path": [
+        "Alimentación",
+        "Pasta",
+        "Pasta especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "154",
+      "path": [
+        "Alimentación",
+        "Pastelería y bollería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "155",
+      "path": [
+        "Alimentación",
+        "Pastelería y bollería",
+        "Bizcochos, pasteles y rosquillas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "156",
+      "path": [
+        "Alimentación",
+        "Pastelería y bollería",
+        "Palmeras, croissants y napolitanas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "157",
+      "path": [
+        "Alimentación",
+        "Pastelería y bollería",
+        "Magdalenas, muffins y bollos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "460",
+      "path": [
+        "Alimentación",
+        "Pastelería y bollería",
+        "Pastelería y bollería horneada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "168",
+      "path": [
+        "Alimentación",
+        "Arroz"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "169",
+      "path": [
+        "Alimentación",
+        "Arroz",
+        "Arroz largo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "178",
+      "path": [
+        "Alimentación",
+        "Arroz",
+        "Arroz especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "210",
+      "path": [
+        "Alimentación",
+        "Arroz",
+        "Arroz redondo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "211",
+      "path": [
+        "Alimentación",
+        "Arroz",
+        "Arroz vaporizado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "637",
+      "path": [
+        "Alimentación",
+        "Arroz",
+        "Arroz integral"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "171",
+      "path": [
+        "Alimentación",
+        "Legumbres secas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "172",
+      "path": [
+        "Alimentación",
+        "Legumbres secas",
+        "Garbanzos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "363",
+      "path": [
+        "Alimentación",
+        "Legumbres secas",
+        "Alubias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "572",
+      "path": [
+        "Alimentación",
+        "Legumbres secas",
+        "Lentejas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "378",
+      "path": [
+        "Alimentación",
+        "Caldos, sopas y cremas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "379",
+      "path": [
+        "Alimentación",
+        "Caldos, sopas y cremas",
+        "Caldos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "386",
+      "path": [
+        "Alimentación",
+        "Caldos, sopas y cremas",
+        "Sopas y cremas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "666",
+      "path": [
+        "Alimentación",
+        "Caldos, sopas y cremas",
+        "Purés"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1042",
+      "path": [
+        "Alimentación",
+        "Legumbres cocidas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1043",
+      "path": [
+        "Alimentación",
+        "Legumbres cocidas",
+        "Garbanzos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1044",
+      "path": [
+        "Alimentación",
+        "Legumbres cocidas",
+        "Alubias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1047",
+      "path": [
+        "Alimentación",
+        "Legumbres cocidas",
+        "Lentejas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1045",
+      "path": [
+        "Alimentación",
+        "Patés"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1046",
+      "path": [
+        "Alimentación",
+        "Patés",
+        "Patés de pescado y marisco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1048",
+      "path": [
+        "Alimentación",
+        "Patés",
+        "Patés cárnicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1049",
+      "path": [
+        "Alimentación",
+        "Patés",
+        "Patés diversos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1050",
+      "path": [
+        "Alimentación",
+        "Patés",
+        "Patés de aves"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "6",
+      "path": [
+        "Bebidas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "7",
+      "path": [
+        "Bebidas",
+        "Alcohólicas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "8",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Ginebra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "22",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Licores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "40",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Vodka"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "41",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Tequila"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "42",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Ron"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "43",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Whisky"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "44",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Brandy/cognac"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "45",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Anís/pacharán"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "166",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Aguardiente"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "759",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Cremas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1041",
+      "path": [
+        "Bebidas",
+        "Alcohólicas",
+        "Vermouth y aperitivos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "23",
+      "path": [
+        "Bebidas",
+        "Cervezas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "24",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cerveza rubia nacional con alcohol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "132",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cerveza sin alcohol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "911",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cerveza rubia importación con alcohol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "912",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cerveza tostada,negra,especial c/ alcohol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "913",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cerveza limón/sabores con alcohol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "914",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cerveza artesana"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "920",
+      "path": [
+        "Bebidas",
+        "Cervezas",
+        "Cider"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "46",
+      "path": [
+        "Bebidas",
+        "Refrescos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "47",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos limón"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "52",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos lima limón"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "53",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos manzana"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "54",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos cola"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "55",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos naranja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "56",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos fresa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "57",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Tónicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "182",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Bebidas isotónicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "203",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos té"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "239",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Bebidas energéticas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "360",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Gaseosas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "660",
+      "path": [
+        "Bebidas",
+        "Refrescos",
+        "Refrescos otros sabores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "48",
+      "path": [
+        "Bebidas",
+        "Agua"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "49",
+      "path": [
+        "Bebidas",
+        "Agua",
+        "Agua con gas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "50",
+      "path": [
+        "Bebidas",
+        "Agua",
+        "Agua sin gas - garrafa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "51",
+      "path": [
+        "Bebidas",
+        "Agua",
+        "Agua sin gas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "63",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "64",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Zumos cristal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "65",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Zumos mini brick"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "66",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Zumos brick"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "364",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Zumos brick sin azúcar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "600",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Zumos base leche"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "728",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Zumos pet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "761",
+      "path": [
+        "Bebidas",
+        "Zumos y néctares",
+        "Mosto / zumo de uva"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "273",
+      "path": [
+        "Bodega"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "274",
+      "path": [
+        "Bodega",
+        "Vino rosado"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "275",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados otras D.O."
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "353",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Navarra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "699",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Cataluña"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "752",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Ribera del Duero"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "773",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Valdepeñas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "776",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Rioja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "777",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Importación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "790",
+      "path": [
+        "Bodega",
+        "Vino rosado",
+        "Vinos rosados Canarias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "276",
+      "path": [
+        "Bodega",
+        "Vino tinto"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "277",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Rioja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "278",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos otras D.O."
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "279",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Canarias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "303",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Cataluña"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "352",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Navarra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "400",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Ribera del Duero"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "498",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Valdepeñas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "501",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Importación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "652",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Mancha"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "775",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Cariñena"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1038",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tintos Galicia"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1054",
+      "path": [
+        "Bodega",
+        "Vino tinto",
+        "Vinos tinto Rueda"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "280",
+      "path": [
+        "Bodega",
+        "Vino blanco"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "281",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Canarias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "282",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos otras D.O."
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "337",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Cataluña"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "458",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Rueda"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "499",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Valdepeñas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "503",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Importación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "678",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Rioja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "682",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Galicia"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "796",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Cariñena"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "908",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Mancha"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "909",
+      "path": [
+        "Bodega",
+        "Vino blanco",
+        "Vinos blancos Ribera del Duero"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "283",
+      "path": [
+        "Bodega",
+        "Vino dulce"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "284",
+      "path": [
+        "Bodega",
+        "Vino dulce",
+        "Vino dulce"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "328",
+      "path": [
+        "Bodega",
+        "Vino de mesa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "329",
+      "path": [
+        "Bodega",
+        "Vino de mesa",
+        "Vinos de mesa en tetrabrik"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "645",
+      "path": [
+        "Bodega",
+        "Vino de mesa",
+        "Vinos de mesa en botella"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "335",
+      "path": [
+        "Bodega",
+        "Espumosos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "336",
+      "path": [
+        "Bodega",
+        "Espumosos",
+        "Cavas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "500",
+      "path": [
+        "Bodega",
+        "Espumosos",
+        "Lambrusco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "622",
+      "path": [
+        "Bodega",
+        "Espumosos",
+        "Vinos gasificados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "736",
+      "path": [
+        "Bodega",
+        "Espumosos",
+        "Champagnes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "653",
+      "path": [
+        "Bodega",
+        "Tinto de verano y sangrías"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "762",
+      "path": [
+        "Bodega",
+        "Tinto de verano y sangrías",
+        "Tinto de verano y Sangria"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "679",
+      "path": [
+        "Bodega",
+        "Sidras"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "680",
+      "path": [
+        "Bodega",
+        "Sidras",
+        "Sidras"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "782",
+      "path": [
+        "Bodega",
+        "Vino de Jerez"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "783",
+      "path": [
+        "Bodega",
+        "Vino de Jerez",
+        "Vino fino"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "784",
+      "path": [
+        "Bodega",
+        "Vino de Jerez",
+        "Vinos manzanillas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "785",
+      "path": [
+        "Bodega",
+        "Vino de Jerez",
+        "Vino oloroso"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "35",
+      "path": [
+        "Frescos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "36",
+      "path": [
+        "Frescos",
+        "Quesos al corte"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "37",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Manchego"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "385",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Quesos canarios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "471",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Gouda"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "490",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Quesos importacion"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "756",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Cabra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "760",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Fresco tradicional"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "797",
+      "path": [
+        "Frescos",
+        "Quesos al corte",
+        "Barra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "69",
+      "path": [
+        "Frescos",
+        "Charcutería al corte"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "70",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Membrillo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "372",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Salchichón"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "387",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Jamón / paleta cocida"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "388",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Fiambres"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "389",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Chorizo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "390",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Jamón / paleta curada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "527",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Bacon, panceta y tocineta"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "539",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Resto curados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "540",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Morcilla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "542",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Salami"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "649",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Patés / sobrasada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "690",
+      "path": [
+        "Frescos",
+        "Charcutería al corte",
+        "Lomo embuchado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "200",
+      "path": [
+        "Frescos",
+        "Quesos envasados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "201",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Fundido"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "207",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Curados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "308",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Rallado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "312",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Semicurado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "321",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Quesos canarios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "431",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Cheddar/Havarti"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "491",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Fresco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "492",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Brie"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "497",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Gouda y maasdam"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "504",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Mozzarella"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "505",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Untar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "506",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Tierno"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "582",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Azul"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "583",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Camembert"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "589",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Cabra queso envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "632",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Bola/edam"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "700",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Quesos importación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "705",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Tablas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "708",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Emmental/gruyere"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "721",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Requeson"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "765",
+      "path": [
+        "Frescos",
+        "Quesos envasados",
+        "Gorgonzola"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "208",
+      "path": [
+        "Frescos",
+        "Carne en bandeja"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "209",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne cerdo y salado en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "485",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne vacuno en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "486",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne pollo y pavo en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "667",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne cocido y empanado en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "904",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Hamburguesa en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "905",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne barbacoa en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "906",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne picada en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "907",
+      "path": [
+        "Frescos",
+        "Carne en bandeja",
+        "Carne selección en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "212",
+      "path": [
+        "Frescos",
+        "Charcutería envasada"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "213",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Salchichas envasadas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "214",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Fuet y longaniza envasada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "235",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Salami envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "236",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Chorizo envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "240",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Salchichón envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "357",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Bacon, panceta y tocineta envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "373",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Patés / Sobrasada envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "377",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Jamón / paleta cocida envasada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "382",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Fiambres envasados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "383",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Jamón / paleta curada envasada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "477",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Membrillo envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "526",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Cocido envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "671",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Curados envasados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "684",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Lomo embuchado envasado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "795",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Resto curados envasados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "900",
+      "path": [
+        "Frescos",
+        "Charcutería envasada",
+        "Ahumados envasados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "220",
+      "path": [
+        "Frescos",
+        "Pescado y marisco al corte"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "221",
+      "path": [
+        "Frescos",
+        "Pescado y marisco al corte",
+        "Pescado fresco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "359",
+      "path": [
+        "Frescos",
+        "Pescado y marisco al corte",
+        "Salazones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "536",
+      "path": [
+        "Frescos",
+        "Pescado y marisco al corte",
+        "Pulpo, calamares y chocos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "615",
+      "path": [
+        "Frescos",
+        "Pescado y marisco al corte",
+        "Marisco fresco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "271",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "272",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Hierbas y Plantas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "316",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Ajos y Cebollas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "404",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Setas y Champiñones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "416",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Ensaladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "450",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Lechugas y Endibias"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "451",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Papas y Tubérculos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "454",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Verduras"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "513",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Pimientos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "619",
+      "path": [
+        "Frescos",
+        "Verduras y Hortalizas",
+        "Tomates y Pepinos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "297",
+      "path": [
+        "Frescos",
+        "Zumos y sopas refrigeradas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "298",
+      "path": [
+        "Frescos",
+        "Zumos y sopas refrigeradas",
+        "Sopas refrigeradas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "618",
+      "path": [
+        "Frescos",
+        "Zumos y sopas refrigeradas",
+        "Zumos refrigerados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "452",
+      "path": [
+        "Frescos",
+        "Fruta"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "453",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Fresas y Frutas del bosque"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "455",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Frutas tropicales y exóticas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "456",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Cítricos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "713",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Sandías y Melones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "714",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Peras y Manzanas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "766",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Plátanos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "767",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Uvas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "793",
+      "path": [
+        "Frescos",
+        "Fruta",
+        "Fruta de temporada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "467",
+      "path": [
+        "Frescos",
+        "Carne al corte"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "468",
+      "path": [
+        "Frescos",
+        "Carne al corte",
+        "Carne vacuno"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "469",
+      "path": [
+        "Frescos",
+        "Carne al corte",
+        "Carne cerdo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "603",
+      "path": [
+        "Frescos",
+        "Carne al corte",
+        "Carne aves y caza"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "697",
+      "path": [
+        "Frescos",
+        "Carne al corte",
+        "Carne conejo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "704",
+      "path": [
+        "Frescos",
+        "Carne al corte",
+        "Carne madurada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "475",
+      "path": [
+        "Frescos",
+        "Platos preparados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "476",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Pasta y arroz"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "544",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Verdura, carne y pescado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "605",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Pizza fresca"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "630",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Sandwiches"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "703",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Fruta preparada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "722",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Ensaladas preparadas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "729",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Tortillas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "937",
+      "path": [
+        "Frescos",
+        "Platos preparados",
+        "Empanadas, empanadillas y hojaldres"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "510",
+      "path": [
+        "Frescos",
+        "Salsas refrigeradas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "511",
+      "path": [
+        "Frescos",
+        "Salsas refrigeradas",
+        "Salsas refrigeradas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "868",
+      "path": [
+        "Frescos",
+        "Pescado y marisco en bandeja"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "869",
+      "path": [
+        "Frescos",
+        "Pescado y marisco en bandeja",
+        "Surimi en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "870",
+      "path": [
+        "Frescos",
+        "Pescado y marisco en bandeja",
+        "Ahumados en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "871",
+      "path": [
+        "Frescos",
+        "Pescado y marisco en bandeja",
+        "Elaborados en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "872",
+      "path": [
+        "Frescos",
+        "Pescado y marisco en bandeja",
+        "Salazones en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "874",
+      "path": [
+        "Frescos",
+        "Pescado y marisco en bandeja",
+        "Pescado fresco en bandeja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "111",
+      "path": [
+        "Congelados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "112",
+      "path": [
+        "Congelados",
+        "Carne"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "113",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Cerdo congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "184",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Vacuno congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "199",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Pollo y pavo congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "525",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Chorizo y salchicha congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "541",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Cordero congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "696",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Otras carnes congelagas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "903",
+      "path": [
+        "Congelados",
+        "Carne",
+        "Pavo congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "192",
+      "path": [
+        "Congelados",
+        "Platos preparados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "196",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Croquetas y otros rebozados congeladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "206",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Platos veganos congelados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "243",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Varios congelados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "608",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Verduras congeladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "628",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Platos con base de arroz congelados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "668",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Platos pollo y pavo congelados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "813",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Platos vacuno y cerdo congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "815",
+      "path": [
+        "Congelados",
+        "Platos preparados",
+        "Platos pescado y marisco congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "217",
+      "path": [
+        "Congelados",
+        "Helados y hielo"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "218",
+      "path": [
+        "Congelados",
+        "Helados y hielo",
+        "Polos y cornetos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "369",
+      "path": [
+        "Congelados",
+        "Helados y hielo",
+        "Tarrinas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "522",
+      "path": [
+        "Congelados",
+        "Helados y hielo",
+        "Tartas heladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1006",
+      "path": [
+        "Congelados",
+        "Helados y hielo",
+        "Hielo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "224",
+      "path": [
+        "Congelados",
+        "Pescado y marisco"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "225",
+      "path": [
+        "Congelados",
+        "Pescado y marisco",
+        "Pescado congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "242",
+      "path": [
+        "Congelados",
+        "Pescado y marisco",
+        "Pulpo, calamares y chocos congelados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "573",
+      "path": [
+        "Congelados",
+        "Pescado y marisco",
+        "Surimi congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "814",
+      "path": [
+        "Congelados",
+        "Pescado y marisco",
+        "Marisco congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "237",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "238",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Habas, brocoli y alcachofa congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "244",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Otras verduras congeladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "358",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Fruta congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "543",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Espinaca, judia y guisante congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "579",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Papas congeladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "629",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Menestra y salteado de verduras congeladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "648",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Cebolla, coliflor y zanahoria congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "778",
+      "path": [
+        "Congelados",
+        "Frutas, verduras y hortalizas",
+        "Ensaladilla y tortilla congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "483",
+      "path": [
+        "Congelados",
+        "Panadería y pastelería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "484",
+      "path": [
+        "Congelados",
+        "Panadería y pastelería",
+        "Postres"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "669",
+      "path": [
+        "Congelados",
+        "Panadería y pastelería",
+        "Panadería y pastelería congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "779",
+      "path": [
+        "Congelados",
+        "Panadería y pastelería",
+        "Masas y hojaldre congelado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "523",
+      "path": [
+        "Congelados",
+        "Pizzas y pasta congelada"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "524",
+      "path": [
+        "Congelados",
+        "Pizzas y pasta congelada",
+        "Pizzas y baguetinas congeladas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "670",
+      "path": [
+        "Congelados",
+        "Pizzas y pasta congelada",
+        "Bases y masas de pizza"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "758",
+      "path": [
+        "Congelados",
+        "Pizzas y pasta congelada",
+        "Pasta, canelones y lasaña congelada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "9",
+      "path": [
+        "Derivados lácteos y huevos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "10",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Postres"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "11",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Postres",
+        "Otros postres"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "204",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Postres",
+        "Arroz con leche"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "480",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Postres",
+        "Mousse y copa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "488",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Postres",
+        "Gelatinas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "126",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "135",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche sin lactosa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "144",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche concentrada y en polvo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "145",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche condensada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "150",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche evaporada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "194",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche calcio, fibra y omega 3"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "616",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche fresca"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "685",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche desnatada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "689",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche semidesnatada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "739",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Leches",
+        "Leche entera"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "128",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "129",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío",
+        "Batidos de fresa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "130",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío",
+        "Batidos de chocolate"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "131",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío",
+        "Batidos de vainilla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "617",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío",
+        "Horchata"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "792",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío",
+        "Batidos especialidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1014",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Batido, horchata y café frío",
+        "Café frio"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "189",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "190",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur sabores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "202",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Petit"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "219",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur líquido"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "392",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur sin lactosa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "489",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur bifidus l-casei y colesterol"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "519",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur natural"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "528",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur desnatado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "581",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur con frutas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "609",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur soja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "750",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Kéfir"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1007",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur griego"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1010",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur cabra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1012",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Yogur y petit",
+        "Yogur proteinas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "365",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natillas y flanes"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "366",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natillas y flanes",
+        "Natilla con galletas y otros sabores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "520",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natillas y flanes",
+        "Flan de huevo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "626",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natillas y flanes",
+        "Natilla de chocolate"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1011",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natillas y flanes",
+        "Flan otros sabores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "398",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "399",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natas",
+        "Nata para cocinar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "465",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natas",
+        "Nata para repostería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1013",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natas",
+        "Nata montada spray"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1019",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Natas",
+        "Nata sin lactosa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "463",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Mantequilla y margarina"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "464",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Mantequilla y margarina",
+        "Mantequilla con sal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "531",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Mantequilla y margarina",
+        "Mantequilla sin sal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1015",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Mantequilla y margarina",
+        "Margarina con sal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1016",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Mantequilla y margarina",
+        "Margarina sin sal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "546",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Huevos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "547",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Huevos",
+        "Huevos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "757",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Huevos",
+        "Huevos de codorniz"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1017",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Huevos",
+        "Claras de huevo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1025",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Bebidas vegetales"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1026",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Bebidas vegetales",
+        "Bebida de soja"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1027",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Bebidas vegetales",
+        "Bebida de avena"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1028",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Bebidas vegetales",
+        "Otas bebidas vegetales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1029",
+      "path": [
+        "Derivados lácteos y huevos",
+        "Bebidas vegetales",
+        "Bebida de almendra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "92",
+      "path": [
+        "Bebé"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "93",
+      "path": [
+        "Bebé",
+        "Alimentación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "94",
+      "path": [
+        "Bebé",
+        "Alimentación",
+        "Potitos y compotas bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "229",
+      "path": [
+        "Bebé",
+        "Alimentación",
+        "Leches lactantes bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "230",
+      "path": [
+        "Bebé",
+        "Alimentación",
+        "Cereales, galletas y snacks bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "538",
+      "path": [
+        "Bebé",
+        "Alimentación",
+        "Zumos bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1008",
+      "path": [
+        "Bebé",
+        "Alimentación",
+        "Yogur Infantil"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "197",
+      "path": [
+        "Bebé",
+        "Higiene"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "198",
+      "path": [
+        "Bebé",
+        "Higiene",
+        "Productos corporales bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "367",
+      "path": [
+        "Bebé",
+        "Higiene",
+        "Productos capilares bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "368",
+      "path": [
+        "Bebé",
+        "Higiene",
+        "Colonias bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "395",
+      "path": [
+        "Bebé",
+        "Higiene",
+        "Pañales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "521",
+      "path": [
+        "Bebé",
+        "Higiene",
+        "Toallitas húmedas bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "584",
+      "path": [
+        "Bebé",
+        "Accesorios"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "585",
+      "path": [
+        "Bebé",
+        "Accesorios",
+        "Accesorios varios bebé"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "257",
+      "path": [
+        "Higiene y perfumería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "258",
+      "path": [
+        "Higiene y perfumería",
+        "Maquillaje"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "259",
+      "path": [
+        "Higiene y perfumería",
+        "Maquillaje",
+        "Rostro"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "293",
+      "path": [
+        "Higiene y perfumería",
+        "Maquillaje",
+        "Ojos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "507",
+      "path": [
+        "Higiene y perfumería",
+        "Maquillaje",
+        "Uñas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "592",
+      "path": [
+        "Higiene y perfumería",
+        "Maquillaje",
+        "Labios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "620",
+      "path": [
+        "Higiene y perfumería",
+        "Maquillaje",
+        "Accesorios maquillaje"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "260",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado facial"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "261",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado facial",
+        "Cremas y geles de belleza"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "403",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado facial",
+        "Limpieza facial"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "413",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado facial",
+        "Discos y bastoncillos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "515",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado facial",
+        "Mascarillas faciales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "933",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado facial",
+        "Accesorios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "264",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "265",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Botiquín"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "307",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Varios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "338",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Bienestar sexual"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "857",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Higiene bucal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "858",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Cuidado corporal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "859",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Cuidado facial"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "860",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Manos y pies"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "862",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Ocular"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "863",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Complementos alimenticios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "864",
+      "path": [
+        "Higiene y perfumería",
+        "Parafarmacia",
+        "Cuidado capilar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "285",
+      "path": [
+        "Higiene y perfumería",
+        "Higiene bucal"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "286",
+      "path": [
+        "Higiene y perfumería",
+        "Higiene bucal",
+        "Enjuagues bucales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "287",
+      "path": [
+        "Higiene y perfumería",
+        "Higiene bucal",
+        "Pasta dentífrica"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "330",
+      "path": [
+        "Higiene y perfumería",
+        "Higiene bucal",
+        "Cepillos dentales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "332",
+      "path": [
+        "Higiene y perfumería",
+        "Higiene bucal",
+        "Cuidado dental"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "289",
+      "path": [
+        "Higiene y perfumería",
+        "Afeitado"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "290",
+      "path": [
+        "Higiene y perfumería",
+        "Afeitado",
+        "Maquinillas afeitado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "294",
+      "path": [
+        "Higiene y perfumería",
+        "Afeitado",
+        "Geles y Espumas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "343",
+      "path": [
+        "Higiene y perfumería",
+        "Afeitado",
+        "Lociones y after shave"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "410",
+      "path": [
+        "Higiene y perfumería",
+        "Afeitado",
+        "Maquinillas recambios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "299",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "300",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal",
+        "Cremas y aceites hidratantes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "318",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal",
+        "Jabones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "346",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal",
+        "Gel"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "347",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal",
+        "Manicura y pedicura"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "418",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal",
+        "Accesorios cuidado corporal"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "514",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado corporal",
+        "Crema manos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "301",
+      "path": [
+        "Higiene y perfumería",
+        "Desodorantes"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "302",
+      "path": [
+        "Higiene y perfumería",
+        "Desodorantes",
+        "Desodorantes spray"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "409",
+      "path": [
+        "Higiene y perfumería",
+        "Desodorantes",
+        "Desodorantes roll on"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "706",
+      "path": [
+        "Higiene y perfumería",
+        "Desodorantes",
+        "Desodorantes stick y cremas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "304",
+      "path": [
+        "Higiene y perfumería",
+        "Protección e higiene íntima"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "305",
+      "path": [
+        "Higiene y perfumería",
+        "Protección e higiene íntima",
+        "Protege slip"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "306",
+      "path": [
+        "Higiene y perfumería",
+        "Protección e higiene íntima",
+        "Jabones y toallitas íntimas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "317",
+      "path": [
+        "Higiene y perfumería",
+        "Protección e higiene íntima",
+        "Compresas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "634",
+      "path": [
+        "Higiene y perfumería",
+        "Protección e higiene íntima",
+        "Tampones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "310",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "311",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación",
+        "Maquinillas femeninas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "555",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación",
+        "Cera fría"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "693",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación",
+        "Cremas y espumas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "698",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación",
+        "Cera templada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "754",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación",
+        "Gel depilación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "781",
+      "path": [
+        "Higiene y perfumería",
+        "Depilación",
+        "Accesorios depilación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "323",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado del cabello"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "324",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado del cabello",
+        "Coloración"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "341",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado del cabello",
+        "Acondicionador y mascarilla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "342",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado del cabello",
+        "Fijación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "417",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado del cabello",
+        "Champú"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "512",
+      "path": [
+        "Higiene y perfumería",
+        "Cuidado del cabello",
+        "Accesorios cuidado del cabello"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "407",
+      "path": [
+        "Higiene y perfumería",
+        "Fragancias"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "408",
+      "path": [
+        "Higiene y perfumería",
+        "Fragancias",
+        "Fragancias hombre"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "495",
+      "path": [
+        "Higiene y perfumería",
+        "Fragancias",
+        "Fragancias familiar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "596",
+      "path": [
+        "Higiene y perfumería",
+        "Fragancias",
+        "Fragancias infantiles"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "597",
+      "path": [
+        "Higiene y perfumería",
+        "Fragancias",
+        "Fragancias mujer"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "772",
+      "path": [
+        "Higiene y perfumería",
+        "Fragancias",
+        "Fragancias accesorios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1032",
+      "path": [
+        "Higiene y perfumería",
+        "Solares"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1033",
+      "path": [
+        "Higiene y perfumería",
+        "Solares",
+        "After sun"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1034",
+      "path": [
+        "Higiene y perfumería",
+        "Solares",
+        "Aceites"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1035",
+      "path": [
+        "Higiene y perfumería",
+        "Solares",
+        "Protección solar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "14",
+      "path": [
+        "Droguería y limpieza"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "15",
+      "path": [
+        "Droguería y limpieza",
+        "Suavizantes ropa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "16",
+      "path": [
+        "Droguería y limpieza",
+        "Suavizantes ropa",
+        "Concentrados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "686",
+      "path": [
+        "Droguería y limpieza",
+        "Suavizantes ropa",
+        "Diluidos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "89",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "90",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Insecticidas para el hogar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "179",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Lejías y desinfectantes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "191",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Suelos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "227",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Ambientadores para el hogar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "234",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Limpiadores del hogar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "374",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Baño"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "384",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Lavavajillas y vitrocerámica"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "391",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Antihumedad y absorbeolores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "537",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Madera"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "575",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Conservación de alimentos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "587",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Antical"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "625",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Multiusos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "640",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Quitagrasas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "687",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Limpiacristales"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "741",
+      "path": [
+        "Droguería y limpieza",
+        "Limpieza",
+        "Limpieza para el calzado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "186",
+      "path": [
+        "Droguería y limpieza",
+        "Tratamientos ropa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "187",
+      "path": [
+        "Droguería y limpieza",
+        "Tratamientos ropa",
+        "Quitamanchas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "461",
+      "path": [
+        "Droguería y limpieza",
+        "Tratamientos ropa",
+        "Planchado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "607",
+      "path": [
+        "Droguería y limpieza",
+        "Tratamientos ropa",
+        "Prelavado y blanqueador"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "631",
+      "path": [
+        "Droguería y limpieza",
+        "Tratamientos ropa",
+        "Varios tratamientos ropa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "719",
+      "path": [
+        "Droguería y limpieza",
+        "Tratamientos ropa",
+        "Elimina olores"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "232",
+      "path": [
+        "Droguería y limpieza",
+        "Detergentes ropa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "233",
+      "path": [
+        "Droguería y limpieza",
+        "Detergentes ropa",
+        "Detergente Liquido"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "394",
+      "path": [
+        "Droguería y limpieza",
+        "Detergentes ropa",
+        "Detergente en polvo"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "606",
+      "path": [
+        "Droguería y limpieza",
+        "Detergentes ropa",
+        "Detergente en pastillas y cápsulas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "614",
+      "path": [
+        "Droguería y limpieza",
+        "Detergentes ropa",
+        "Detergente lavado a mano y delicados"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "396",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "397",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Papel higiénico"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "472",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Servilletas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "479",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Papel cocina"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "570",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Toallitas húmedas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "588",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Facial"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "643",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Pañuelos y tissues"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "647",
+      "path": [
+        "Droguería y limpieza",
+        "Celulosa",
+        "Papel multiuso"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "246",
+      "path": [
+        "Hogar"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "247",
+      "path": [
+        "Hogar",
+        "Menaje desechable"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "248",
+      "path": [
+        "Hogar",
+        "Menaje desechable",
+        "Varios desechables"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "339",
+      "path": [
+        "Hogar",
+        "Menaje desechable",
+        "Vasos desechables"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "340",
+      "path": [
+        "Hogar",
+        "Menaje desechable",
+        "Platos desechables"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "751",
+      "path": [
+        "Hogar",
+        "Menaje desechable",
+        "Cubiertos desechables"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "255",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "256",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Cepillos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "262",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Bolsas de basura"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "263",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Bayetas y estropajos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "319",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Varios limpieza del hogar"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "322",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Fregonas y mopas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "348",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Palos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "351",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Cubos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "402",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Guantes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "621",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Escobas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "789",
+      "path": [
+        "Hogar",
+        "Utensilios del hogar",
+        "Barreños"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "291",
+      "path": [
+        "Hogar",
+        "Menaje cocina"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "292",
+      "path": [
+        "Hogar",
+        "Menaje cocina",
+        "Utensilios de cocina"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "315",
+      "path": [
+        "Hogar",
+        "Menaje cocina",
+        "Ollas, sartenes y cafeteras"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "502",
+      "path": [
+        "Hogar",
+        "Menaje cocina",
+        "Fuentes y moldes"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "508",
+      "path": [
+        "Hogar",
+        "Menaje cocina",
+        "Herméticos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "633",
+      "path": [
+        "Hogar",
+        "Menaje cocina",
+        "Varios menaje cocina"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "295",
+      "path": [
+        "Hogar",
+        "Ordenación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "296",
+      "path": [
+        "Hogar",
+        "Ordenación",
+        "Cajas y cestas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "320",
+      "path": [
+        "Hogar",
+        "Ordenación",
+        "Fundas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "401",
+      "path": [
+        "Hogar",
+        "Ordenación",
+        "Tendido y planchado"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "651",
+      "path": [
+        "Hogar",
+        "Ordenación",
+        "Perchas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "803",
+      "path": [
+        "Hogar",
+        "Ordenación",
+        "Varios ordenación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "995",
+      "path": [
+        "Hogar",
+        "Ordenación",
+        "Carros de compra"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "333",
+      "path": [
+        "Hogar",
+        "Menaje mesa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "334",
+      "path": [
+        "Hogar",
+        "Menaje mesa",
+        "Cristalería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "414",
+      "path": [
+        "Hogar",
+        "Menaje mesa",
+        "Vajilla"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "415",
+      "path": [
+        "Hogar",
+        "Menaje mesa",
+        "Desayuno"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "567",
+      "path": [
+        "Hogar",
+        "Menaje mesa",
+        "Cubertería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "598",
+      "path": [
+        "Hogar",
+        "Menaje mesa",
+        "Varios menaje mesa"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "349",
+      "path": [
+        "Hogar",
+        "Accesorios baño"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "350",
+      "path": [
+        "Hogar",
+        "Accesorios baño",
+        "Accesorios de baño"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "411",
+      "path": [
+        "Hogar",
+        "Electrodomésticos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "412",
+      "path": [
+        "Hogar",
+        "Electrodomésticos",
+        "Electrodomésticos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "866",
+      "path": [
+        "Hogar",
+        "Menaje decoración"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "867",
+      "path": [
+        "Hogar",
+        "Menaje decoración",
+        "Varios Decoración"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "873",
+      "path": [
+        "Hogar",
+        "Menaje decoración",
+        "Velas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "266",
+      "path": [
+        "Bazar"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "344",
+      "path": [
+        "Bazar",
+        "Bricolaje"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "345",
+      "path": [
+        "Bazar",
+        "Bricolaje",
+        "Pilas y baterías"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "646",
+      "path": [
+        "Bazar",
+        "Bricolaje",
+        "Iluminación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "746",
+      "path": [
+        "Bazar",
+        "Bricolaje",
+        "Varios bricolaje"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "770",
+      "path": [
+        "Bazar",
+        "Bricolaje",
+        "Material eléctrico"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "655",
+      "path": [
+        "Bazar",
+        "Automóvil"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "656",
+      "path": [
+        "Bazar",
+        "Automóvil",
+        "Automóvil"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1204",
+      "path": [
+        "Bazar",
+        "Kiosco"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1205",
+      "path": [
+        "Bazar",
+        "Kiosco",
+        "Artículos de fumador"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1211",
+      "path": [
+        "Bazar",
+        "Kiosco",
+        "Varios kiosco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1206",
+      "path": [
+        "Bazar",
+        "Papelería"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1207",
+      "path": [
+        "Bazar",
+        "Papelería",
+        "Papel y cuadernos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1208",
+      "path": [
+        "Bazar",
+        "Papelería",
+        "Escritura"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1209",
+      "path": [
+        "Bazar",
+        "Papelería",
+        "Varios papelería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1210",
+      "path": [
+        "Bazar",
+        "Papelería",
+        "Dibujo y manualidades"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1218",
+      "path": [
+        "Bazar",
+        "Papelería",
+        "Carpetas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1219",
+      "path": [
+        "Bazar",
+        "Papelería",
+        "Oficina"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "249",
+      "path": [
+        "Mascotas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "250",
+      "path": [
+        "Mascotas",
+        "Gatos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "251",
+      "path": [
+        "Mascotas",
+        "Gatos",
+        "Higiene"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "432",
+      "path": [
+        "Mascotas",
+        "Gatos",
+        "Snacks"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "593",
+      "path": [
+        "Mascotas",
+        "Gatos",
+        "Alimentación seca"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "594",
+      "path": [
+        "Mascotas",
+        "Gatos",
+        "Accesorios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "764",
+      "path": [
+        "Mascotas",
+        "Gatos",
+        "Alimentación húmeda"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "405",
+      "path": [
+        "Mascotas",
+        "Perros"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "406",
+      "path": [
+        "Mascotas",
+        "Perros",
+        "Snacks y premios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "509",
+      "path": [
+        "Mascotas",
+        "Perros",
+        "Alimentación húmeda"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "794",
+      "path": [
+        "Mascotas",
+        "Perros",
+        "Higiene"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "927",
+      "path": [
+        "Mascotas",
+        "Perros",
+        "Alimentación seca"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1036",
+      "path": [
+        "Mascotas",
+        "Perros",
+        "Accesorios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "924",
+      "path": [
+        "Mascotas",
+        "Conejos y Roedores"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "928",
+      "path": [
+        "Mascotas",
+        "Conejos y Roedores",
+        "Conejos y Roedores alimentación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "930",
+      "path": [
+        "Mascotas",
+        "Conejos y Roedores",
+        "Conejos y Roedores higiene"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "925",
+      "path": [
+        "Mascotas",
+        "Pájaros"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "929",
+      "path": [
+        "Mascotas",
+        "Pájaros",
+        "Pájaros alimentación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "926",
+      "path": [
+        "Mascotas",
+        "Peces y Tortugas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "931",
+      "path": [
+        "Mascotas",
+        "Peces y Tortugas",
+        "Peces y Tortugas alimentación"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1344",
+      "path": [
+        "Mascotas",
+        "Peces y Tortugas",
+        "Peces y Tortugas higiene"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "325",
+      "path": [
+        "Ecológicos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "326",
+      "path": [
+        "Ecológicos",
+        "Derivados lácteos y huevos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "327",
+      "path": [
+        "Ecológicos",
+        "Derivados lácteos y huevos",
+        "Leche y preparados lácteos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "439",
+      "path": [
+        "Ecológicos",
+        "Derivados lácteos y huevos",
+        "Yogur y Petit ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "440",
+      "path": [
+        "Ecológicos",
+        "Derivados lácteos y huevos",
+        "Postres ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "446",
+      "path": [
+        "Ecológicos",
+        "Derivados lácteos y huevos",
+        "Lácteos ecológicos varios"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "496",
+      "path": [
+        "Ecológicos",
+        "Derivados lácteos y huevos",
+        "Huevos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "419",
+      "path": [
+        "Ecológicos",
+        "Alimentación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "420",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Cafés ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "421",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Cacao ecológico"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "422",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Azúcar y edulcorantes ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "423",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Conservas vegetales ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "426",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Conservas dulces ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "427",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Salsas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "428",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Pasta y arroz ecológico"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "429",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Aperitivos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "430",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Cereales y semillas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "433",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Panadería y pastelería ecológica"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "434",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Otras conservas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "435",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Harina, gofio y levaduras ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "438",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Condimentos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "441",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Legumbres ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "442",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Frutos secos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "443",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Infusiones y tés ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "445",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Aceites ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "448",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Caldos, sopas y cremas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "449",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Galletas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "591",
+      "path": [
+        "Ecológicos",
+        "Alimentación",
+        "Dietéticos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "424",
+      "path": [
+        "Ecológicos",
+        "Frescos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "425",
+      "path": [
+        "Ecológicos",
+        "Frescos",
+        "Verduras y hortalizas envasadas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "691",
+      "path": [
+        "Ecológicos",
+        "Frescos",
+        "Platos preparados ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "692",
+      "path": [
+        "Ecológicos",
+        "Frescos",
+        "Charcutería envasada ecológica"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "694",
+      "path": [
+        "Ecológicos",
+        "Frescos",
+        "Fruta envasada ecológica"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "922",
+      "path": [
+        "Ecológicos",
+        "Frescos",
+        "Zumos y sopas refrigeradas eco"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1051",
+      "path": [
+        "Ecológicos",
+        "Frescos",
+        "Verduras y hortalizas ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "436",
+      "path": [
+        "Ecológicos",
+        "Bebidas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "437",
+      "path": [
+        "Ecológicos",
+        "Bebidas",
+        "Zumos y néctares ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "444",
+      "path": [
+        "Ecológicos",
+        "Bebidas",
+        "Vinos y espumosos ecológicos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "447",
+      "path": [
+        "Ecológicos",
+        "Bebidas",
+        "Bebidas vegetales ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "681",
+      "path": [
+        "Ecológicos",
+        "Bebidas",
+        "Bebidas varias ecológicas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1023",
+      "path": [
+        "Ecológicos",
+        "Droguería y limpieza"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1024",
+      "path": [
+        "Ecológicos",
+        "Droguería y limpieza",
+        "Varios droguería ecológica"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "516",
+      "path": [
+        "Gourmet"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "517",
+      "path": [
+        "Gourmet",
+        "Frescos"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "518",
+      "path": [
+        "Gourmet",
+        "Frescos",
+        "Quesos envasados gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "675",
+      "path": [
+        "Gourmet",
+        "Frescos",
+        "Charcutería envasada gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "676",
+      "path": [
+        "Gourmet",
+        "Frescos",
+        "Quesos al corte gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "549",
+      "path": [
+        "Gourmet",
+        "Alimentación"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "550",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Aceites gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "553",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Condimentos gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "554",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Conservas fruta y dulce gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "556",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Conservas vegetales gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "557",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Conservas platos preparados gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "558",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Conservas pescado gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "560",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Aperitivos gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "561",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Conservas carne gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "562",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Galletas gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "563",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Chocolate gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "564",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Salsas gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "566",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Cacao y café gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "650",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Panadería y pastelería gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "657",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Comida internacional gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "658",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Frutos secos gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "707",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Pasta gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "724",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Arroz gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "727",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Legumbres gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "932",
+      "path": [
+        "Gourmet",
+        "Alimentación",
+        "Golosinas gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "672",
+      "path": [
+        "Gourmet",
+        "Congelados"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "673",
+      "path": [
+        "Gourmet",
+        "Congelados",
+        "Congelados varios gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "715",
+      "path": [
+        "Gourmet",
+        "Bebidas"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "716",
+      "path": [
+        "Gourmet",
+        "Bebidas",
+        "Cervezas gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "738",
+      "path": [
+        "Gourmet",
+        "Bebidas",
+        "Vinos y espumosos gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "743",
+      "path": [
+        "Gourmet",
+        "Bebidas",
+        "Alcohólicas gourmet"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "252",
+      "path": [
+        "Tiempo libre"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "253",
+      "path": [
+        "Tiempo libre",
+        "Jardín"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "254",
+      "path": [
+        "Tiempo libre",
+        "Jardín",
+        "Mobiliario de jardín"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "923",
+      "path": [
+        "Tiempo libre",
+        "Jardín",
+        "Jardinería"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "313",
+      "path": [
+        "Tiempo libre",
+        "Tecnología y deporte"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "314",
+      "path": [
+        "Tiempo libre",
+        "Tecnología y deporte",
+        "Tecnología y deporte"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "623",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "624",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa",
+        "Acampada"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "915",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa",
+        "Hinchables y piscinas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "916",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa",
+        "Juegos"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "917",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa",
+        "Neveras"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "918",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa",
+        "Sombrillas y hamacas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "919",
+      "path": [
+        "Tiempo libre",
+        "Camping y playa",
+        "Barbacoas"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1214",
+      "path": [
+        "Tiempo libre",
+        "Celebraciones"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1215",
+      "path": [
+        "Tiempo libre",
+        "Celebraciones",
+        "Celebraciones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "894",
+      "path": [
+        "Regalos solidarios"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "997",
+      "path": [
+        "Regalos solidarios",
+        "Donaciones"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "998",
+      "path": [
+        "Regalos solidarios",
+        "Donaciones",
+        "Donaciones"
+      ],
+      "leaf": true,
+      "filter": true
+    },
+    {
+      "id": "1119",
+      "path": [
+        "Marca propia"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1120",
+      "path": [
+        "Marca propia",
+        "Marca propia"
+      ],
+      "leaf": false,
+      "filter": false
+    },
+    {
+      "id": "1121",
+      "path": [
+        "Marca propia",
+        "Marca propia",
+        "Marca propia"
+      ],
+      "leaf": true,
+      "filter": true
+    }
+  ]
+}
