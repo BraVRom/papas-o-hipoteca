@@ -122,7 +122,14 @@ def normalize(data,category_id,path,date,nodes=None):
           "multibuy_label":p.get("promotion") or None,"promotion_description":(p.get("promotion_description") or "").strip() or None})
     return rows
 
-def capture(ids,call=request,pause=time.sleep):
+def write_json(path,value):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_suffix(path.suffix+".tmp")
+    tmp.write_text(json.dumps(value,ensure_ascii=False),encoding="utf-8")
+    tmp.replace(path)
+
+
+def capture(ids,call=request,pause=time.sleep,checkpoint=None):
     nodes=category_tree(call())
     all_requested=ids is None
     if all_requested:
@@ -132,11 +139,33 @@ def capture(ids,call=request,pause=time.sleep):
     rows={}
     date=dt.datetime.now(dt.timezone.utc).date().isoformat()
     counts={}
+    if checkpoint is not None:
+        checkpoint=Path(checkpoint)
+        meta=checkpoint/"capture.json"
+        expected={"date":date,"zone":ZONE,"ids":ids,"schema":1}
+        if meta.exists():
+            if json.loads(meta.read_text(encoding="utf-8"))!=expected:
+                raise ValueError("Checkpoint belongs to another date or category set; use a new output filename")
+        else:
+            write_json(meta,expected)
     for key in ids:
         if key not in nodes:
             raise ValueError("Unknown category")
-        pause(3)
-        items=normalize(call(key),key,nodes[key]["path"],date,nodes)
+        saved=checkpoint/(key+".json") if checkpoint is not None else None
+        if saved is not None and saved.exists():
+            cached=json.loads(saved.read_text(encoding="utf-8"))
+            if cached.get("date")!=date or cached.get("category")!=key:
+                raise ValueError("Invalid checkpoint")
+            items=cached["rows"]
+            if not isinstance(items,list) or any(not isinstance(r,dict) or r.get("date")!=date or r.get("zone_id")!=ZONE or r.get("retailer")!="hiperdino" or not re.fullmatch(r"[0-9]{18}",str(r.get("sku",""))) for r in items):
+                raise ValueError("Invalid checkpoint rows")
+        else:
+            pause(3)
+            response=call(key)
+            items=normalize(response,key,nodes[key]["path"],date,nodes)
+            if saved is not None:
+                # Store only validated normalized catalogue fields, never session data.
+                write_json(saved,{"date":date,"category":key,"rows":items})
         counts[key]=len(items)
         for row in items:
             old=rows.get(row["sku"])
@@ -149,7 +178,7 @@ def capture(ids,call=request,pause=time.sleep):
     return {"schema":1,"source":"HiperDino public category API","source_url":BASE+"categories?apiVersion=",
             "postcode":POSTCODE,"zone_id":ZONE,"captured_on":date,"scope":"Selected categories; completeness not established",
             "complete_catalogue":False,"publication_permission_verified":False,
-            "report":{"unique_products":len(rows),"category_counts":counts,"tree_nodes":len(nodes),"all_intermediate_requested":all_requested,"leaf_categories_observed":len({r["category_id"] for r in rows}),"leaf_categories_in_tree":sum(n["leaf"] for n in nodes.values())},
+            "report":{"unique_products":len(rows),"category_counts":counts,"tree_nodes":len(nodes),"all_intermediate_requested":all_requested,"leaf_categories_observed":len({r["category_id"] for r in rows.values()}),"leaf_categories_in_tree":sum(n["leaf"] for n in nodes.values())},
             "observations":list(rows.values())}
 
 def main():
@@ -164,12 +193,10 @@ def main():
     try:
         if a.all and a.category:
             p.error("Choose --all or explicit categories")
-        result=capture(None if a.all else a.category or ["239"])
-    except (HTTPError,URLError,ValueError,TypeError,KeyError,InvalidOperation) as e:
-        raise SystemExit(f"Stopped: {e}; existing output untouched") from None
-    a.out.parent.mkdir(parents=True,exist_ok=True)
-    tmp=a.out.with_suffix(a.out.suffix+".tmp")
-    tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
-    tmp.replace(a.out)
+        result=capture(None if a.all else a.category or ["239"],checkpoint=a.out.with_suffix(a.out.suffix+".checkpoint"))
+    except (HTTPError,URLError,ValueError,TypeError,KeyError,InvalidOperation,OSError) as e:
+        raise SystemExit(f"Stopped: {e}; existing output untouched. Validated categories retained in checkpoint.") from None
+    write_json(a.out,result)
+    print(f"Saved {len(result['observations'])} products to {a.out}",flush=True)
 if __name__=="__main__":
     main()
