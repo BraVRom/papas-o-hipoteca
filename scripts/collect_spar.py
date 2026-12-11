@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import tempfile
+from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from uuid import UUID, uuid4
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -210,6 +211,25 @@ def category_path(ident, nodes):
     return names[::-1]
 
 
+def image_url(item):
+    candidates = []
+    for media in item.get("media") or []:
+        if not isinstance(media, dict) or media.get("mediaTypeCode") != "PICTURE":
+            continue
+        url = media.get("mediaStorageKey")
+        width = media.get("mediaDimensionWidth")
+        sequence = media.get("mediaSequence")
+        if not isinstance(url, str) or type(width) is not int or width <= 0:
+            continue
+        parts = urlsplit(url)
+        if parts.scheme != "https" or parts.netloc != "image.api.tisaone.net":
+            continue
+        if not parts.path.startswith(("/api/product/", "/api/productimage/")):
+            continue
+        candidates.append((sequence if type(sequence) is int else 999, abs(width - 320), url))
+    return min(candidates)[2] if candidates else None
+
+
 def observation(item, matched, nodes, store, postcode, date):
     ident = item["id"]
     name = item["name"]["es"]
@@ -226,7 +246,7 @@ def observation(item, matched, nodes, store, postcode, date):
         "sku_kind": "retailer_sku", "product_id": ident, "external_id": item.get("extId"),
         "barcode": barcode, "name": name.strip(), "category_id": category,
         "category_ids": sorted(matched), "category": category_path(category, nodes),
-        "price_eur": format(price, ".2f"), "brand": (item.get("brand") or {}).get("es"),
+        "price_eur": format(price, ".2f"), "image_url": image_url(item), "brand": (item.get("brand") or {}).get("es"),
         "offers": item.get("offers"), "availability_verified": False, "comparison_ready": False,
         "source_url": BASE + nodes[category]["route"],
     }
