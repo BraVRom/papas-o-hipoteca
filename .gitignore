@@ -6,3 +6,5 @@ data/open-prices-discovery.json
 data/reference/
 .env
 *.parquet
+data/spar-gc-catalog.json
+.spar-checkpoint/
