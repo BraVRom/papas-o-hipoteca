@@ -35,3 +35,14 @@ class CollectorTest(unittest.TestCase):
             return data,headers
         with self.assertRaises(RuntimeError):
             collect(conflict,lambda _:None)
+
+    def test_decimal_variant_sku(self):
+        def variant(path, body=None):
+            data, headers = fixture(path, body)
+            if path.startswith("categories/72/"):
+                data["categories"][0]["products"].extend([item("81649.1"), item("81649.2")])
+            return data, headers
+        result = collect(variant, lambda _: None)
+        self.assertIn("81649.1", {r["sku"] for r in result["observations"]})
+        self.assertIn("81649.2", {r["sku"] for r in result["observations"]})
+        self.assertEqual(len(result["report"]["rejected_rows"]), 0)
