@@ -45,3 +45,19 @@ Se ha vuelto a comprobar el SHA-256 y el contenido ZIP de la APK. Se identificar
 La consulta de la ruta de versión no pudo verificarse desde el entorno de investigación. No se asigna c9494 al CP 35001. Para una integración autorizada, obtener confirmación del proveedor del código de tienda, apiVersion, método HTTP, esquema de catálogo y derechos de publicación. La portada ya admite un futuro archivo `data/hiperdino-catalog.json` con esquema 1, observaciones normalizadas y código postal explícito. No se crea un fichero con precios ficticios ni se reutiliza el catálogo de otra zona.
 
 La tienda oficial y el observatorio de ofertas quedan enlazados mientras no exista un catálogo zonal confirmado.
+
+## Captura real 11/12/2026, 03:12 UTC
+
+El operador ejecutó GET https://www.hiperdino.es/rest/c9504/app/V1/catalog/categories?apiVersion= y recibió HTTP 200, application/json. Sin cabecera de autenticación en la petición facilitada. La respuesta incluye una cookie de sesión que no se conserva en el repositorio.
+
+La tienda web abierta mostraba «Comprando para 35010» bajo c9504. El árbol API contiene 22 raíces, 143 nodos de segundo nivel y 701 hojas, 866 identificadores únicos. Se conserva únicamente la taxonomía pública normalizada en data/hiperdino-category-tree.json.
+
+| ID | Categoría |
+|---|---|
+| 46 | Bebidas / Refrescos |
+| 239 | Bebidas / Refrescos / Bebidas energéticas |
+| 182 | Bebidas / Refrescos / Bebidas isotónicas |
+| 451 | Frescos / Verduras y Hortalizas / Papas y Tubérculos |
+| 126 | Derivados lácteos y huevos / Leches |
+
+Siguiente comprobación: GET /rest/c9504/app/V1/catalog/categories/239?apiVersion= (ruta candidata, no validada). Determinar si contiene productos y cómo pagina. No ejecutar recorridos masivos hasta conocer el contrato, las condiciones de uso y la cobertura real. El árbol de categorías no equivale a un catálogo de precios.
