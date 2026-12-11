@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""HiperDino public catalogue pilot. No authentication, redirects or retries.
+Capture only when automated access and intended reuse are permitted.
+The API schema has been observed for leaf 239, not all categories or pagination.
+"""
+import argparse
+import datetime as dt
+import json
+import re
+import time
+import urllib.request
+from urllib.error import HTTPError, URLError
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+from urllib.parse import urlsplit
+
+BASE="https://www.hiperdino.es/rest/c9504/app/V1/catalog/"
+POSTCODE="35010"
+ZONE="c9504"
+MAX_REQUESTS=150
+MAX_BODY=20*1024*1024
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise HTTPError(req.full_url,code,"Unexpected redirect",headers,fp)
+
+def request(category_id=None):
+    if category_id is not None and not re.fullmatch(r"[0-9]{1,8}",str(category_id)):
+        raise ValueError("Invalid category identifier")
+    url=BASE+"categories"+("/"+str(category_id) if category_id is not None else "")+"?apiVersion="
+    req=urllib.request.Request(url,headers={"Accept":"application/json","User-Agent":"PapasOHipoteca/0.4 (catalogue pilot)"})
+    with urllib.request.build_opener(NoRedirect()).open(req,timeout=30) as res:
+        if res.headers.get_content_type()!="application/json":
+            raise ValueError("Unexpected content type")
+        raw=res.read(MAX_BODY+1)
+        if len(raw)>MAX_BODY:
+            raise ValueError("Oversized response")
+        return json.loads(raw)
+
+def category_tree(data):
+    nodes={}
+    def walk(node,parents=()):
+        key=str(node["category_id"])
+        if not re.fullmatch(r"[0-9]{1,8}",key) or key in nodes:
+            raise ValueError("Invalid or duplicate category")
+        path=(*parents,node["name"].strip())
+        children=node["children"]
+        if not path[-1] or not isinstance(children,list) or len(path)>10:
+            raise ValueError("Invalid tree")
+        nodes[key]={"path":path,"leaf":not children}
+        for c in children:
+            walk(c,path)
+    for root in data["categories"]:
+        walk(root)
+    if not nodes or len(nodes)>2000:
+        raise ValueError("Unexpected category tree")
+    return nodes
+
+def money(value):
+    d=Decimal(str(value).replace("€","").replace("\xa0","").replace(" ","").replace(",","."))
+    if not d.is_finite() or not 0<d<=10000 or d!=d.quantize(Decimal("0.01")):
+        raise ValueError("Invalid money")
+    return d
+
+def format_name(name):
+    m=re.search(r"(?:(\d+)\s*x\s*)?(\d+(?:[.,]\d+)?)\s*(ml|cl|l|kg|g)\s*$",name,re.I)
+    if not m:
+        return None,None,None,None
+    n=int(m[1] or 1)
+    if n<1:
+        return None,None,None,None
+    unit=m[3].lower()
+    qty=Decimal(m[2].replace(",","."))*n*{"ml":Decimal(".001"),"cl":Decimal(".01"),"l":Decimal(1),"kg":Decimal(1),"g":Decimal(".001")}[unit]
+    return m[0],qty,"l" if unit in ("ml","cl","l") else "kg",n
+
+def normalize(data,category_id,path,date):
+    if set(data)!={"products"} or not isinstance(data["products"],list):
+        raise ValueError("Unverified response or pagination contract")
+    rows=[]
+    for p in data["products"]:
+        sku=p["sku"]
+        if not re.fullmatch(r"[0-9]{18}",sku) or not re.fullmatch(r"[0-9]+",str(p["product_id"])):
+            raise ValueError("Unexpected SKU or product ID")
+        if p.get("code") is not None:
+            raise ValueError("Product error response")
+        price=money(p["numeric_price"])
+        regular=money(p["price"])
+        special=money(p["special_price"])
+        if price!=special:
+            raise ValueError("Effective price inconsistent")
+        name=p["name"].strip()
+        if not name or len(name)>350:
+            raise ValueError("Invalid product name")
+        fmt,qty,unit,n=format_name(name)
+        by_unit=p.get("measure_unit")=="UN" and p.get("has_options") is False
+        image=None
+        if p.get("main_image"):
+            u=urlsplit(p["main_image"])
+            if u.scheme=="https" and u.hostname in {"www.hiperdino.es","cdn.hiperdino.es"} and not u.username and not u.password:
+                image=p["main_image"]
+        rows.append({"retailer":"hiperdino","channel":"online","postcode":POSTCODE,"zone_id":ZONE,"island":"Gran Canaria",
+          "date":date,"sku":sku,"sku_kind":"retailer_sku","product_id":str(p["product_id"]),"category_id":str(p["category_id"]),
+          "name":name,"category":list(path),"price_eur":str(price.quantize(Decimal(".01"))),
+          "previous_price_eur":str(regular.quantize(Decimal(".01"))) if regular>price else None,
+          "display_format":fmt,"unit_size":str(qty) if qty else None,"size_format":unit,
+          "reference_price_eur":str((price/qty).quantize(Decimal(".001"))) if qty and by_unit else None,
+          "reference_format":unit if qty and by_unit else None,"reference_price_origin":"calculated_from_display_name" if qty and by_unit else None,
+          "is_pack":bool(n and n>1),"total_units":n,"approx_size":not by_unit,"selling_method":0 if by_unit else None,
+          "measure_unit":p.get("measure_unit"),"availability_verified":False,"status":None,
+          "barcode":None,"comparison_ready":False,"source_url":BASE+"categories/"+str(category_id)+"?apiVersion=",
+          "image_sku":p.get("image_sku"),"images_count":p.get("images_count"),"image_url":image,
+          "multibuy_label":p.get("promotion") or None,"promotion_description":(p.get("promotion_description") or "").strip() or None})
+    return rows
+
+def capture(ids,call=request,pause=time.sleep):
+    if not 1<=len(ids)<MAX_REQUESTS or len(set(ids))!=len(ids):
+        raise ValueError("Unexpected request count")
+    nodes=category_tree(call())
+    rows={}
+    date=dt.datetime.now(dt.timezone.utc).date().isoformat()
+    counts={}
+    for key in ids:
+        if key not in nodes:
+            raise ValueError("Unknown category")
+        pause(3)
+        items=normalize(call(key),key,nodes[key]["path"],date)
+        counts[key]=len(items)
+        for row in items:
+            old=rows.get(row["sku"])
+            if old and any(old[k]!=row[k] for k in ("price_eur","name","measure_unit")):
+                raise ValueError("Conflicting SKU")
+            rows.setdefault(row["sku"],row)
+        print(f"Category {key}: {len(items)} products; {len(rows)} unique",flush=True)
+    if not rows:
+        raise ValueError("No products")
+    return {"schema":1,"source":"HiperDino public category API","source_url":BASE+"categories?apiVersion=",
+            "postcode":POSTCODE,"zone_id":ZONE,"captured_on":date,"scope":"Selected categories; completeness not established",
+            "complete_catalogue":False,"publication_permission_verified":False,
+            "report":{"unique_products":len(rows),"category_counts":counts,"tree_nodes":len(nodes)},
+            "observations":list(rows.values())}
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--authorized-access",action="store_true")
+    p.add_argument("--category",action="append",default=[])
+    p.add_argument("--out",type=Path,required=True)
+    a=p.parse_args()
+    if not a.authorized_access:
+        p.error("Confirm automated access is permitted")
+    try:
+        result=capture(a.category or ["239"])
+    except (HTTPError,URLError,ValueError,TypeError,KeyError,InvalidOperation) as e:
+        raise SystemExit(f"Stopped: {e}; existing output untouched") from None
+    a.out.parent.mkdir(parents=True,exist_ok=True)
+    tmp=a.out.with_suffix(a.out.suffix+".tmp")
+    tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
+    tmp.replace(a.out)
+if __name__=="__main__":
+    main()
