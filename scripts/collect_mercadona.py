@@ -17,14 +17,37 @@ from normalize_mercadona import normalize, CP, WH, ZONES
 
 BASE = "https://tienda.mercadona.es/api/"
 MAX_CATEGORIES = 250
+MAX_REQUESTS = 400
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise HTTPError(req.full_url, code, 'Unexpected redirect', headers, fp)
+
+def bounded_request(call, limit=MAX_REQUESTS):
+    count = 0
+    def run(path, body=None):
+        nonlocal count
+        if count >= limit:
+            raise ValueError('Daily request budget exceeded')
+        count += 1
+        return call(path, body)
+    return run
 
 def request(path, body=None):
+    if body is not None:
+        if path != 'postal-codes/actions/change-pc/' or body not in [{'new_postal_code': cp} for cp in ZONES]:
+            raise ValueError('Unexpected postcode operation')
+    elif not re.fullmatch(r'categories/(?:[0-9]+/)?\?wh=(?:4701|3544)', path):
+        raise ValueError('Unexpected catalogue route')
     req = urllib.request.Request(BASE + path,
         data=json.dumps(body).encode("utf-8") if body is not None else None,
         method="PUT" if body is not None else "GET",
         headers={"Accept":"application/json","Content-Type":"application/json",
                  "User-Agent":"PapasOHipoteca/0.4 (local catalogue validation)"})
-    with urllib.request.urlopen(req, timeout=30) as response:
+    opener = urllib.request.build_opener(NoRedirect())
+    with opener.open(req, timeout=30) as response:
+        if response.headers.get_content_type() != 'application/json':
+            raise ValueError('Unexpected content type')
         raw = response.read(15_000_001)
         if len(raw) > 15_000_000:
             raise ValueError("Oversized response")
@@ -105,12 +128,16 @@ def main():
     parser.add_argument("--postcode", choices=sorted(ZONES), action="append", help="Repeat for multiple confirmed areas; defaults to both")
     parser.add_argument("--authorized-access",action="store_true",help="Confirm automated access is permitted")
     parser.add_argument("--publication-reference",help="Reference documenting permission to publish; omit for private use")
+    parser.add_argument('--delay',type=float,default=3.0,help='Seconds between requests (minimum 2)')
     args = parser.parse_args()
+    if not 2 <= args.delay <= 10:
+        parser.error('Delay must be between 2 and 10 seconds')
     if not args.authorized_access:
         parser.error("Confirm permission before using automated acquisition")
     try:
         requested = list(dict.fromkeys(args.postcode or ZONES))
-        captures = [collect(postcode=cp) for cp in requested]
+        call = bounded_request(request)
+        captures = [collect(call=call, delay=args.delay, postcode=cp) for cp in requested]
         payload = captures[0]
         if len(captures) > 1:
             # Keep one representative price per SKU; newest first, then stable postal priority.
@@ -125,6 +152,12 @@ def main():
     except (HTTPError, URLError, ValueError, RuntimeError) as exc:
         raise SystemExit(f"Stopped: {exc}. Existing snapshot untouched.") from None
     if args.publication_reference:
+        from prepare_mercadona_snapshot import check_snapshot
+        check_snapshot(payload)
+        if set(requested) != set(ZONES):
+            raise SystemExit('Public catalogue requires both confirmed zones')
+        if any(c['report']['categories_fetched'] < 100 or c['report']['categories_without_valid_products'] for c in captures):
+            raise SystemExit('Unexpected category coverage; public snapshot unchanged')
         if payload["report"]["categories_fetched"] < 100:
             raise SystemExit("Unexpectedly small category tree; public snapshot unchanged")
         if args.out.exists():
