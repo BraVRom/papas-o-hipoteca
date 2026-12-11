@@ -109,6 +109,9 @@ jobs:
           for f in data/feed.json data/public-observations.json data/hiperdino-catalog.json data/spar-gc-catalog.json data/lidl-catalog.json data/aldi-catalog.json data/mercadona-refresh-status.json data/hiperdino-refresh-status.json; do
             if [ -f "$f" ]; then cp "$f" _site/data/; fi
           done
+          if [ -f data/spar-gc-catalog.json.gz ]; then
+            gzip -dc data/spar-gc-catalog.json.gz > _site/data/spar-gc-catalog.json
+          fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         if: steps.persist.outputs.superseded != 'true'
