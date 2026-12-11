@@ -73,7 +73,7 @@ def format_name(name):
     qty=Decimal(m[2].replace(",","."))*n*{"ml":Decimal(".001"),"cl":Decimal(".01"),"l":Decimal(1),"kg":Decimal(1),"g":Decimal(".001")}[unit]
     return m[0],qty,"l" if unit in ("ml","cl","l") else "kg",n
 
-def normalize(data,category_id,path,date):
+def normalize(data,category_id,path,date,nodes=None):
     if set(data)!={"products"} or not isinstance(data["products"],list):
         raise ValueError("Unverified response or pagination contract")
     rows=[]
@@ -88,6 +88,14 @@ def normalize(data,category_id,path,date):
         special=money(p["special_price"])
         if price!=special:
             raise ValueError("Effective price inconsistent")
+        product_category=str(p["category_id"])
+        actual_path=path
+        if nodes is not None:
+            if product_category not in nodes:
+                raise ValueError("Unknown product category")
+            actual_path=nodes[product_category]["path"]
+            if tuple(actual_path[:len(path)])!=tuple(path):
+                raise ValueError("Product outside requested category")
         name=p["name"].strip()
         if not name or len(name)>350:
             raise ValueError("Invalid product name")
@@ -100,7 +108,7 @@ def normalize(data,category_id,path,date):
                 image=p["main_image"]
         rows.append({"retailer":"hiperdino","channel":"online","postcode":POSTCODE,"zone_id":ZONE,"island":"Gran Canaria",
           "date":date,"sku":sku,"sku_kind":"retailer_sku","product_id":str(p["product_id"]),"category_id":str(p["category_id"]),
-          "name":name,"category":list(path),"price_eur":str(price.quantize(Decimal(".01"))),
+          "name":name,"category":list(actual_path),"price_eur":str(price.quantize(Decimal(".01"))),
           "previous_price_eur":str(regular.quantize(Decimal(".01"))) if regular>price else None,
           "display_format":fmt,"unit_size":str(qty) if qty else None,"size_format":unit,
           "reference_price_eur":str((price/qty).quantize(Decimal(".001"))) if qty and by_unit else None,
@@ -113,9 +121,12 @@ def normalize(data,category_id,path,date):
     return rows
 
 def capture(ids,call=request,pause=time.sleep):
+    nodes=category_tree(call())
+    all_requested=ids is None
+    if all_requested:
+        ids=[k for k,n in nodes.items() if len(n["path"])==2 or (len(n["path"])==1 and n["leaf"])]
     if not 1<=len(ids)<MAX_REQUESTS or len(set(ids))!=len(ids):
         raise ValueError("Unexpected request count")
-    nodes=category_tree(call())
     rows={}
     date=dt.datetime.now(dt.timezone.utc).date().isoformat()
     counts={}
@@ -123,7 +134,7 @@ def capture(ids,call=request,pause=time.sleep):
         if key not in nodes:
             raise ValueError("Unknown category")
         pause(3)
-        items=normalize(call(key),key,nodes[key]["path"],date)
+        items=normalize(call(key),key,nodes[key]["path"],date,nodes)
         counts[key]=len(items)
         for row in items:
             old=rows.get(row["sku"])
@@ -136,19 +147,22 @@ def capture(ids,call=request,pause=time.sleep):
     return {"schema":1,"source":"HiperDino public category API","source_url":BASE+"categories?apiVersion=",
             "postcode":POSTCODE,"zone_id":ZONE,"captured_on":date,"scope":"Selected categories; completeness not established",
             "complete_catalogue":False,"publication_permission_verified":False,
-            "report":{"unique_products":len(rows),"category_counts":counts,"tree_nodes":len(nodes)},
+            "report":{"unique_products":len(rows),"category_counts":counts,"tree_nodes":len(nodes),"all_intermediate_requested":all_requested,"leaf_categories_observed":len({r["category_id"] for r in rows}),"leaf_categories_in_tree":sum(n["leaf"] for n in nodes.values())},
             "observations":list(rows.values())}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--authorized-access",action="store_true")
     p.add_argument("--category",action="append",default=[])
+    p.add_argument("--all",action="store_true",help="Request each intermediate category once; coverage remains subject to validation")
     p.add_argument("--out",type=Path,required=True)
     a=p.parse_args()
     if not a.authorized_access:
         p.error("Confirm automated access is permitted")
     try:
-        result=capture(a.category or ["239"])
+        if a.all and a.category:
+            p.error("Choose --all or explicit categories")
+        result=capture(None if a.all else a.category or ["239"])
     except (HTTPError,URLError,ValueError,TypeError,KeyError,InvalidOperation) as e:
         raise SystemExit(f"Stopped: {e}; existing output untouched") from None
     a.out.parent.mkdir(parents=True,exist_ok=True)
