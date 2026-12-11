@@ -1,4 +1,24 @@
-# Papas o Hipoteca v0.2
+# Papas o Hipoteca
+
+**Proyecto independiente, no comercial y sin afiliación a supermercados.** Observatorio de precios para Canarias y herramienta de ayuda a la compra. [Web pública](https://bravrom.github.io/papas-o-hipoteca/).
+
+## Estado actual (diciembre de 2026)
+
+- Catálogo de Mercadona: 4.188 referencias de los almacenes 4701 (35001) y 3544 (35010), captura del 10/12/2026. Se conserva fecha, zona, SKU, formato, precio y enlace original.
+- Fotografías enlazadas al servidor de Mercadona con carga diferida; no se alojan copias. Los nombres, marcas y fotografías corresponden a sus respectivos titulares.
+- Actualización programada una vez al día, a las 06:21 UTC (06:21 en Canarias en invierno, 07:21 en verano). Solo el evento schedule realiza la consulta directa; los pushes y lanzamientos manuales no la repiten.
+- Hasta 400 peticiones por ejecución, sin concurrencia de consultas, al menos 3 segundos entre categorías, sin credenciales, proxies, redirecciones ni reintentos. Un 401, 403, 429 o 451 pausa las consultas posteriores mediante el estado persistido; no se sortean restricciones.
+- Se conserva el último catálogo válido si falla una captura. Los precios son observaciones online, no disponibilidad ni precios físicos garantizados.
+- La decisión de operar el proyecto no equivale a autorización del titular para reutilizar su base de datos. No consta autorización expresa de Mercadona; sus [condiciones de uso](https://tienda.mercadona.es/legal/terms/es/) siguen siendo relevantes. No se afirma que la automatización esté aprobada por la cadena. El código abierto no concede licencias sobre contenidos de terceros.
+- HiperDino: análisis técnico, sin catálogo directo confirmado.
+
+El estado de actualización se publica en `data/mercadona-refresh-status.json`. Si se produce una restricción de acceso, no se reanuda automáticamente: corresponde revisar las condiciones y resolver la restricción por una vía legítima antes de considerar cualquier reanudación.
+
+## Documentación histórica
+
+Las secciones siguientes describen versiones anteriores y no sustituyen el estado actual de producción.
+
+### v0.2
 
 Observatorio de precios de Canarias, comparador de cestas y poder adquisitivo. Conserva el comparador, simulador de sueldo y tarjetas compartibles de v0.1.
 
