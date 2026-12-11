@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """HiperDino public catalogue pilot. No authentication, redirects or retries.
 Capture only when automated access and intended reuse are permitted.
-The API schema has been observed for leaf 239, not all categories or pagination.
+The API schema has been observed across 143 intermediate categories.
+A complete traversal does not guarantee every possible product or availability.
 """
 import argparse
 import datetime as dt
@@ -29,7 +30,7 @@ def request(category_id=None):
         raise ValueError("Invalid category identifier")
     url=BASE+"categories"+("/"+str(category_id) if category_id is not None else "")+"?apiVersion="
     req=urllib.request.Request(url,headers={"Accept":"application/json","User-Agent":"PapasOHipoteca/0.4 (catalogue pilot)"})
-    with urllib.request.build_opener(NoRedirect()).open(req,timeout=30) as res:
+    with urllib.request.build_opener(NoRedirect()).open(req,timeout=60) as res:
         if res.headers.get_content_type()!="application/json":
             raise ValueError("Unexpected content type")
         raw=res.read(MAX_BODY+1)
@@ -171,7 +172,15 @@ def capture(ids,call=request,pause=time.sleep,checkpoint=None):
             old=rows.get(row["sku"])
             if old and any(old[k]!=row[k] for k in ("price_eur","name","measure_unit")):
                 raise ValueError("Conflicting SKU")
-            rows.setdefault(row["sku"],row)
+            # Prefer ordinary taxonomy over promotional cross-listings.
+            promotional={"Ofertas folleto","Navidad","La Recesta","Especial AirFryer","Viral en redes","Marca propia"}
+            if old is None:
+                rows[row["sku"]]=row
+            elif old["category"][0] in promotional and row["category"][0] not in promotional:
+                for field in ("multibuy_label","promotion_description"):
+                    if not row.get(field) and old.get(field):
+                        row[field]=old[field]
+                rows[row["sku"]]=row
         print(f"Category {key}: {len(items)} products; {len(rows)} unique",flush=True)
     if not rows:
         raise ValueError("No products")
@@ -181,22 +190,75 @@ def capture(ids,call=request,pause=time.sleep,checkpoint=None):
             "report":{"unique_products":len(rows),"category_counts":counts,"tree_nodes":len(nodes),"all_intermediate_requested":all_requested,"leaf_categories_observed":len({r["category_id"] for r in rows.values()}),"leaf_categories_in_tree":sum(n["leaf"] for n in nodes.values())},
             "observations":list(rows.values())}
 
+PACKED_COLUMNS=("sku","product_id","category_id","source_category_id","name","price_eur","previous_price_eur",
+                "display_format","unit_size","size_format","reference_price_eur","is_pack","total_units",
+                "approx_size","selling_method","measure_unit","image_sku","images_count","multibuy_label","promotion_description")
+
+def pack_snapshot(payload):
+    rows=payload["observations"]
+    if len(rows)!=len({r["sku"] for r in rows}):
+        raise ValueError("Duplicate SKU")
+    records=[]
+    paths={}
+    for r in rows:
+        key=r["category_id"]
+        if key in paths and paths[key]!=r["category"]:
+            raise ValueError("Inconsistent category path")
+        paths[key]=r["category"]
+        route=re.fullmatch(re.escape(BASE)+r"categories/(\d+)\?apiVersion=",r["source_url"])
+        if not route:
+            raise ValueError("Unexpected product source")
+        record={**r,"source_category_id":route[1],
+                "image_sku":None if r["image_sku"]==r["sku"] else r["image_sku"]}
+        records.append([record.get(k) for k in PACKED_COLUMNS])
+    return {**{k:v for k,v in payload.items() if k!="observations"},
+            "schema":2,"encoding":"hiperdino-columns-v1","columns":list(PACKED_COLUMNS),
+            "category_paths":paths,"records":records,
+            "image_link_template":"https://cdn.hiperdino.es/catalog/product/200x200/{image_sku}_1.jpg",
+            "image_attribution":"HiperDino; original CDN links; individual availability not verified.",
+            "report":{**payload["report"],
+                      "images_with_identifier":sum(bool(re.fullmatch(r"[0-9]{18}",str(r.get("image_sku","")))) and str(r.get("images_count","")).isdigit() and int(r["images_count"])>0 for r in rows),
+                      "direct_discounts":sum(bool(r.get("previous_price_eur")) for r in rows),
+                      "multibuy_promotions":sum(bool(r.get("promotion_description")) for r in rows)}}
+
+def validate_public_snapshot(result,prior=None):
+    report=result["report"]
+    counts=report["category_counts"]
+    if not report["all_intermediate_requested"] or len(counts)<120 or report["unique_products"]<10000:
+        raise ValueError("Unexpected catalogue coverage; previous snapshot preserved")
+    if report["leaf_categories_observed"]<600:
+        raise ValueError("Unexpected leaf category coverage")
+    if prior:
+        old=prior["report"]
+        if report["unique_products"]<0.8*old["unique_products"] or len(counts)<0.9*len(old["category_counts"]):
+            raise ValueError("Unexpected drop in catalogue coverage")
+    return pack_snapshot(result)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--authorized-access",action="store_true")
+    p.add_argument("--scheduled-public-snapshot",action="store_true",help="Operator-approved public snapshot; no retailer permission asserted")
     p.add_argument("--category",action="append",default=[])
     p.add_argument("--all",action="store_true",help="Request each intermediate category once; coverage remains subject to validation")
     p.add_argument("--out",type=Path,required=True)
     a=p.parse_args()
-    if not a.authorized_access:
-        p.error("Confirm automated access is permitted")
+    if not (a.authorized_access or a.scheduled_public_snapshot):
+        p.error("Explicit operator approval required")
+    if a.scheduled_public_snapshot and (not a.all or a.category):
+        p.error("Scheduled mode requires --all")
     try:
         if a.all and a.category:
             p.error("Choose --all or explicit categories")
-        result=capture(None if a.all else a.category or ["239"],checkpoint=a.out.with_suffix(a.out.suffix+".checkpoint"))
-    except (HTTPError,URLError,ValueError,TypeError,KeyError,InvalidOperation,OSError) as e:
+        result=capture(None if a.all else a.category or ["239"],checkpoint=None if a.scheduled_public_snapshot else a.out.with_suffix(a.out.suffix+".checkpoint"))
+        if a.scheduled_public_snapshot:
+            prior=json.loads(a.out.read_text(encoding="utf-8")) if a.out.exists() else None
+            result=validate_public_snapshot(result,prior)
+    except HTTPError as e:
+        print(f"Stopped: HTTP {e.code}; previous output untouched")
+        raise SystemExit(73 if e.code in (401,403,429,451) else 1) from None
+    except (URLError,ValueError,TypeError,KeyError,InvalidOperation,OSError) as e:
         raise SystemExit(f"Stopped: {e}; existing output untouched. Validated categories retained in checkpoint.") from None
     write_json(a.out,result)
-    print(f"Saved {len(result['observations'])} products to {a.out}",flush=True)
+    print(f"Saved {result['report']['unique_products']} products to {a.out}",flush=True)
 if __name__=="__main__":
     main()
