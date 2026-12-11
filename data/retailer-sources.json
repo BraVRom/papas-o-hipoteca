@@ -20,10 +20,10 @@
       "id": "mercadona",
       "name": "Mercadona",
       "homepage": "https://tienda.mercadona.es/",
-      "coverage": "CP 35001 maps to warehouse 4701 per operator HTTP response; category 72 returned 112 unique products on 2026-12-10; delivery and physical store stock not established",
+      "coverage": "35001/4701 and 35010/3544: 152 published subcategories queried in each zone, union 4188 distinct references; stock not verified",
       "coverage_evidence": "https://ayuda.tienda.mercadona.es/hc/es/articles/360001935371--El-nuevo-servicio-de-compra-online-llega-a-mi-c%C3%B3digo-postal",
       "technical_reference": "https://github.com/datania/mercadona-catalog/blob/main/api.md",
-      "state": "direct_sample_verified_permission_pending",
+      "state": "two_zone_capture_validated_publication_permission_pending",
       "enabled": false,
       "pilot_evidence": {
         "date": "2026-12-10",
@@ -34,6 +34,31 @@
         "source": "https://tienda.mercadona.es/api/categories/72/?wh=4701",
         "method": "operator-supplied HTTP capture",
         "prior_price_fields": 6
+      },
+      "capture_evidence": {
+        "date": "2026-12-10",
+        "zones": [
+          {
+            "postcode": "35001",
+            "warehouse": "4701",
+            "unique_products": 4167,
+            "categories_fetched": 152,
+            "rejected_rows": 42
+          },
+          {
+            "postcode": "35010",
+            "warehouse": "3544",
+            "unique_products": 4152,
+            "categories_fetched": 152,
+            "rejected_rows": 42
+          }
+        ],
+        "unique_products": 4188,
+        "image_links": 4188,
+        "distinct_rejected_skus": 42,
+        "dotted_variant_skus": 41,
+        "publication_authorized": false,
+        "source": "operator-provided mercadona-completo.json; private capture validated"
       }
     },
     {
