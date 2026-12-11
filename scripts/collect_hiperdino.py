@@ -94,7 +94,9 @@ def normalize(data,category_id,path,date,nodes=None):
             if product_category not in nodes:
                 raise ValueError("Unknown product category")
             actual_path=nodes[product_category]["path"]
-            if tuple(actual_path[:len(path)])!=tuple(path):
+            # Promotional collections may reference SKUs from regular taxonomy.
+            promotional = {"Ofertas folleto","Navidad","La Recesta","Especial AirFryer","Viral en redes","Marca propia"}
+            if tuple(actual_path[:len(path)])!=tuple(path) and path[0] not in promotional:
                 raise ValueError("Product outside requested category")
         name=p["name"].strip()
         if not name or len(name)>350:
