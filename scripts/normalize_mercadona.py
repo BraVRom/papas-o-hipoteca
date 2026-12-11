@@ -43,7 +43,7 @@ def normalize(category, postcode, warehouse, observed_date):
             if p.get("published") is not True:
                 continue
             sku = str(p["id"])
-            if not re.fullmatch(r"[0-9]+", sku):
+            if not re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", sku):
                 raise ValueError("Invalid SKU")
             info = p["price_instructions"]
             url = p["share_url"]
