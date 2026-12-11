@@ -1,5 +1,5 @@
 import unittest
-from collect_mercadona import collect, category_ids
+from collect_mercadona import collect, category_ids, bounded_request, request
 
 def item(sku="123", price="1.25"):
     return {"id":sku,"published":True,"display_name":"Fixture only","share_url":"https://tienda.mercadona.es/product/"+sku+"/fixture",
@@ -46,3 +46,27 @@ class CollectorTest(unittest.TestCase):
         self.assertIn("81649.1", {r["sku"] for r in result["observations"]})
         self.assertIn("81649.2", {r["sku"] for r in result["observations"]})
         self.assertEqual(len(result["report"]["rejected_rows"]), 0)
+
+    def test_request_budget(self):
+        calls = []
+        def dummy(path, body=None):
+            calls.append(path)
+            return {}, {}
+        run = bounded_request(dummy, limit=2)
+        run("one")
+        run("two")
+        with self.assertRaisesRegex(ValueError, "budget"):
+            run("three")
+        self.assertEqual(calls, ["one", "two"])
+
+    def test_disallowed_routes_rejected_before_network(self):
+        for path, body in [
+            ("users/me/", None),
+            ("categories/?wh=1234", None),
+            ("../admin/", None),
+            ("postal-codes/actions/change-pc/", {"new_postal_code":"28001"}),
+            ("categories/?wh=4701", {"anything": True}),
+        ]:
+            with self.subTest(path=path, body=body):
+                with self.assertRaises(ValueError):
+                    request(path, body)
