@@ -101,7 +101,7 @@ jobs:
           cp index.html advanced.html _site/
           cp status/index.html _site/status/
           cp data/official-statistics.json data/status.json data/mercadona-catalog.json _site/data/
-          for f in data/feed.json data/public-observations.json data/hiperdino-catalog.json data/mercadona-refresh-status.json; do
+          for f in data/feed.json data/public-observations.json data/hiperdino-catalog.json data/spar-gc-catalog.json data/lidl-catalog.json data/aldi-catalog.json data/mercadona-refresh-status.json; do
             if [ -f "$f" ]; then cp "$f" _site/data/; fi
           done
           touch _site/.nojekyll
