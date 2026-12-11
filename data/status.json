@@ -1,9 +1,9 @@
 {
-  "attempted_at": "2026-12-10T23:03:33.241303+00:00",
+  "attempted_at": "2026-12-11T02:24:35.936302+00:00",
   "discovery": "success",
   "reviewed_feed": "success",
-  "references": "failure",
-  "last_successful_snapshot": "2026-12-10",
+  "references": "success",
+  "last_successful_snapshot": "2026-12-11",
   "coverage": {
     "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
     "license": "ODbL",
@@ -17,7 +17,7 @@
       "Tenerife": 26,
       "Fuerteventura": 1
     },
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "publishable_comparison_records": 0
   }
 }
