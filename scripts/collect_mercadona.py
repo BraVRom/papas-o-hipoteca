@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Local Mercadona 35001 catalogue snapshot, using the public shop interface.
-
-Run only where automated access is permitted. No credentials, evasion,
-publication or scheduled requests. Output stays outside the public feed.
+"""Mercadona catalogue snapshots using the unauthenticated shop interface.
+No credentials, block bypass, retries or redirects. Scheduled public snapshots
+are an explicit operator decision, not a claim of retailer permission.
 """
 import argparse
 import datetime as dt
@@ -128,12 +127,15 @@ def main():
     parser.add_argument("--postcode", choices=sorted(ZONES), action="append", help="Repeat for multiple confirmed areas; defaults to both")
     parser.add_argument("--authorized-access",action="store_true",help="Confirm automated access is permitted")
     parser.add_argument("--publication-reference",help="Reference documenting permission to publish; omit for private use")
+    parser.add_argument("--scheduled-public-snapshot",action="store_true",help="Operator-approved public snapshot; retailer permission not asserted")
     parser.add_argument('--delay',type=float,default=3.0,help='Seconds between requests (minimum 2)')
     args = parser.parse_args()
     if not 2 <= args.delay <= 10:
         parser.error('Delay must be between 2 and 10 seconds')
-    if not args.authorized_access:
-        parser.error("Confirm permission before using automated acquisition")
+    if args.scheduled_public_snapshot and args.publication_reference:
+        parser.error("Choose either documented permission or operator-approved mode")
+    if not (args.authorized_access or args.scheduled_public_snapshot):
+        parser.error("Explicit operator approval required before automated acquisition")
     try:
         requested = list(dict.fromkeys(args.postcode or ZONES))
         call = bounded_request(request)
@@ -149,9 +151,12 @@ def main():
                         by_sku[row['sku']] = row
             payload = dict(payload, observations=list(by_sku.values()), zones=[{'postcode': c['postcode'], 'warehouse': c['warehouse']} for c in captures], scope='Unión de catálogos de Gran Canaria de las zonas indicadas', complete_catalogue=all(c['complete_catalogue'] for c in captures), zone_reports=[c['report'] for c in captures])
             payload['report'] = dict(payload['report'], unique_products=len(by_sku), categories_fetched=min(c['report']['categories_fetched'] for c in captures), rejected_rows=[r for c in captures for r in c['report']['rejected_rows']])
-    except (HTTPError, URLError, ValueError, RuntimeError) as exc:
+    except HTTPError as exc:
+        print(f"Stopped: HTTP {exc.code}. Existing snapshot untouched.")
+        raise SystemExit(73 if exc.code in (401, 403, 429, 451) else 1) from None
+    except (URLError, ValueError, RuntimeError) as exc:
         raise SystemExit(f"Stopped: {exc}. Existing snapshot untouched.") from None
-    if args.publication_reference:
+    if args.publication_reference or args.scheduled_public_snapshot:
         from prepare_mercadona_snapshot import check_snapshot
         check_snapshot(payload)
         if set(requested) != set(ZONES):
@@ -164,13 +169,17 @@ def main():
             prior = json.loads(args.out.read_text(encoding="utf-8-sig"))
             if len(payload["observations"]) < len(prior.get("observations", [])) * 0.8:
                 raise SystemExit("Catalogue shrank by more than 20%; public snapshot unchanged")
-        payload["publication_authorized"] = True
-        payload["publication_permission_reference"] = args.publication_reference
+        payload["publication_authorized"] = bool(args.publication_reference)
+        payload["publication_permission_verified"] = False
+        payload["publication_basis"] = "operator-approved independent non-commercial project"
+        if args.publication_reference:
+            payload["publication_permission_reference"] = args.publication_reference
+        payload["image_attribution"] = "Mercadona; original image URLs only, no copies hosted by this project"
     args.out.parent.mkdir(parents=True,exist_ok=True)
     tmp=args.out.with_suffix(args.out.suffix+".tmp")
     tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
     tmp.replace(args.out)
-    print(f"Saved {len(payload['observations'])} products; {len(payload['report']['rejected_rows'])} rejected rows. Publication approved by operator: {bool(args.publication_reference)}")
+    print(f"Saved {len(payload['observations'])} products; {len(payload['report']['rejected_rows'])} rejected rows. Public snapshot requested: {bool(args.publication_reference or args.scheduled_public_snapshot)}")
 
 if __name__=="__main__":
     main()
