@@ -102,20 +102,24 @@ footer{border-top:1px solid var(--line);margin-top:25px;padding-top:16px}
  .compare-table td small{grid-column:2}.compare-table td:last-child button,.compare-suggestions button{min-height:44px}
  .compare-suggestions li{align-items:center}.compare-head{gap:4px}
 }
+
+.cart-store{margin-top:12px}.cart-store h3{font-size:14px;margin:0;padding:7px 8px;background:#edf2fa;border-radius:8px;display:flex;justify-content:space-between;gap:8px}
+.suggestion-actions{display:flex;flex-wrap:wrap;gap:6px}.suggestion-actions button{font-size:13px}.save-notice{position:fixed;right:14px;bottom:14px;z-index:21;max-width:calc(100% - 28px);padding:10px 14px;background:#101f36;color:white;border-radius:10px}.save-notice:empty{display:none}
+@media(max-width:700px){.save-notice{bottom:calc(68px + env(safe-area-inset-bottom))}.compare-suggestions li{display:block}.suggestion-actions{margin-top:7px}.product .foot [data-compare]{font-size:13px}}
 </style></head>
 <body><header><div class="inside"><a class="brand" href="./"><span class="logo">🥔</span>Papas o Hipoteca</a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
-<main><section class="hero" aria-labelledby="page-title"><div><div class="area">Gran Canaria</div><h1 id="page-title">Compara tu compra</h1><p>Busca un producto, compara precios y añade lo que te interesa a la cesta.</p></div><form class="search" id="searchForm" role="search"><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Leche, huevos, papas…" autocomplete="off"><button type="submit" class="primary mobile-search-submit">Buscar</button></form></section>
+<main><section class="hero" aria-labelledby="page-title"><div><div class="area">Gran Canaria</div><h1 id="page-title">Compara tu compra</h1><p>Escribe lo que tienes delante y mira cuánto cuesta en otros supermercados.</p></div><form class="search" id="searchForm" role="search"><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. Pepsi, Monster, leche…" autocomplete="off"><button type="submit" class="primary mobile-search-submit">Buscar</button></form></section>
 <section class="compare-panel" id="comparar" aria-labelledby="compareTitle" hidden>
 <div class="compare-head"><div><h2 id="compareTitle" tabindex="-1">Comparar precios</h2><p class="small">Añade hasta seis referencias. Revisa el formato y el precio por medida antes de decidir.</p></div><button id="compareClear" class="secondary" type="button" disabled>Vaciar comparación</button></div>
-<p id="compareStatus" class="small compare-hint" role="status">Pulsa «Comparar» en el primer producto y añade otro para verlos juntos.</p><button id="compareBack" class="secondary compare-back" type="button">Volver a los productos</button>
+<p id="compareStatus" class="small compare-hint" role="status">Pulsa «Ver otros precios» en un producto para buscarlo en otras tiendas.</p><button id="compareBack" class="secondary compare-back" type="button">Volver a los productos</button>
 <div class="compare-scroll"><table class="compare-table" id="compareTable" hidden><thead><tr><th scope="col">Producto</th><th scope="col">Supermercado</th><th scope="col">Formato</th><th scope="col">Precio observado</th><th scope="col">Precio por medida</th><th scope="col">Fecha y zona</th><th scope="col">Acciones</th></tr></thead><tbody id="compareRows"></tbody></table></div><div class="compare-suggestions" id="compareSuggestions" hidden><h3>Otras tiendas</h3><ul id="compareCandidates"></ul></div>
 </section>
 <div class="layout"><aside class="filters" aria-label="Filtros del catálogo"><h2>Supermercados</h2><button type="button" class="secondary mobile-filters" id="mobileFilters" aria-expanded="false" aria-controls="filterContent"><span id="mobileFilterLabel">Filtrar por tienda o categoría</span><span aria-hidden="true">⌄</span></button><div class="filter-content" id="filterContent"><div class="storetabs" aria-label="Supermercados"><button data-store="all" class="active" aria-pressed="true"><span>Todos</span><span class="store-count" data-count="all"></span></button><button data-store="mercadona" aria-pressed="false"><span>Mercadona</span><span class="store-count" data-count="mercadona"></span></button><button data-store="hiperdino" aria-pressed="false"><span>HiperDino</span><span class="store-count" data-count="hiperdino"></span></button><button data-store="spar-gc" aria-pressed="false"><span>SPAR Gran Canaria</span><span class="store-count" data-count="spar-gc"></span></button><button data-store="lidl" aria-pressed="false" hidden><span>Lidl</span><span class="store-count" data-count="lidl"></span></button><button data-store="aldi" aria-pressed="false" hidden><span>Aldi</span><span class="store-count" data-count="aldi"></span></button></div><div class="flyer-links" id="flyerLinks"><h3>Folletos de Canarias</h3><a data-flyer="lidl" href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Lidl <span>↗</span></a><a data-flyer="aldi" href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Aldi <span>↗</span></a></div><div class="filter-fields"><div><label for="cat">Categoría</label><select id="cat"><option value="">Todas</option></select></div><div><label for="sort">Ordenar</label><select id="sort"><option value="name">Nombre</option><option value="asc">Precio más bajo</option><option value="desc">Precio más alto</option></select></div><button id="resetFilters" class="secondary" type="button">Limpiar filtros</button></div></div></aside>
 <section aria-labelledby="catalogTitle"><div class="results-head"><h2 id="catalogTitle" tabindex="-1">Todos los supermercados</h2><span class="meta" id="results" role="status"></span></div><p id="status" class="status">Cargando catálogos…</p><div class="cards" id="products"></div><button id="more" class="secondary" hidden>Mostrar más productos</button></section>
-<aside class="cart" id="cart"><div class="carthead"><h2>Mi cesta</h2><button class="secondary" id="clear">Vaciar</button></div><p class="small">Estimación de referencias de distintas zonas, no pedido real. El precio y surtido pueden variar según tienda.</p><div id="cartlist" class="cartlist"></div><div id="storeTotals" class="small"></div><div class="total"><span>Total</span><strong id="total">0,00 €</strong></div><div class="cartactions"><button id="copy" class="primary">Copiar lista</button></div><p id="feedback" class="small" role="status"></p></aside></div>
+<aside class="cart" id="cart"><div class="carthead"><h2>Mi lista por tienda</h2><button class="secondary" id="clear">Vaciar</button></div><p class="small">Guarda lo que quieres comprar después. Los precios pueden variar según tienda.</p><div id="cartlist" class="cartlist"></div><div class="total"><span>Total</span><strong id="total">0,00 €</strong></div><div class="cartactions"><button id="copy" class="primary">Copiar lista</button></div><p id="feedback" class="small" role="status"></p></aside></div>
 <details class="sources"><summary>Cobertura y fuentes de precios</summary><section class="coverage" aria-label="Cobertura de datos"><article><h3>Mercadona</h3><p id="mcCoverage">Consultando captura…</p><p id="mcRefreshStatus">Actualización diaria programada; consultando estado…</p><a href="https://tienda.mercadona.es/categories/72" target="_blank" rel="noopener noreferrer">Tienda oficial</a></article><article><h3>HiperDino</h3><p id="hdCoverage">Consultando captura de Gran Canaria…</p><p id="hdRefreshStatus">Actualización diaria programada; consultando estado…</p><a href="https://www.hiperdino.es/" target="_blank" rel="noopener noreferrer">Tienda oficial</a> · <a href="status/#catalogos">Ofertas observadas</a></article><article><h3>SPAR Gran Canaria</h3><p id="sparCoverage">Consultando catálogo de SPAR…</p><a href="https://www.spargrancanariaonline.es/products" target="_blank" rel="noopener noreferrer">Catálogo oficial</a></article><article><h3>Lidl</h3><p id="lidlCoverage">Folletos por tienda. Todavía no hay precios de Lidl importados al comparador.</p><a href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Elegir tienda y consultar folleto</a></article><article><h3>Aldi</h3><p id="aldiCoverage">Folleto regional. Todavía no hay precios de Aldi importados al comparador.</p><a href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Consultar folleto de Canarias</a></article></section></details>
 <footer>Proyecto independiente y no comercial, sin afiliación a supermercados. Precios observados de la tienda online de cada cadena; no garantizan stock ni precio en caja. Fotografías de sus respectivos titulares, enlazadas al servidor original. <a href="https://tienda.mercadona.es/legal/terms/es/" target="_blank" rel="noopener noreferrer">Condiciones de Mercadona</a> · <a href="status/">Datos y fuentes</a> · <a href="advanced.html">Comparador avanzado, recetas y presupuesto</a> · <a href="https://github.com/BraVRom/papas-o-hipoteca">Código abierto</a></footer>
-</main><nav class="mobile-nav" aria-label="Accesos rápidos"><button type="button" id="mobileSearch">Buscar</button><button type="button" id="mobileCompare">Comparar</button><button type="button" id="mobileCart">Cesta</button></nav><script>
+</main><div class="save-notice" id="saveNotice" role="status"></div><nav class="mobile-nav" aria-label="Accesos rápidos"><button type="button" id="mobileSearch">Buscar</button><button type="button" id="mobileCompare">Comparar</button><button type="button" id="mobileCart">Cesta</button></nav><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -138,17 +142,47 @@ const eligible=r=>!stale(r)&&(r.channel!=='flyer'||(r.valid_from<=new Date().toI
 function checked(r,retailer){return r&&r.retailer===retailer&&/^35\d{3}$/.test(r.postcode)&&r.island==='Gran Canaria'&&((['mercadona','hiperdino','spar-gc'].includes(retailer)&&r.channel==='online')||(['lidl','aldi'].includes(retailer)&&r.channel==='flyer'&&r.region_verified===true&&dateValid(r.valid_from)&&typeof r.valid_until==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(r.valid_until)&&r.valid_from<=r.valid_until))&&typeof r.sku==='string'&&/^[A-Za-z0-9._-]{1,60}$/.test(r.sku)&&typeof r.name==='string'&&r.name.length>0&&r.name.length<350&&Array.isArray(r.category)&&r.category.length&&r.category.every(x=>typeof x==='string')&&positive(r.price_eur)&&Math.abs(Number(r.price_eur)*100-cents(r))<1e-6&&dateValid(r.date)&&href(r)&&((retailer==='mercadona'&&({'35001':'4701','35010':'3544'}[r.postcode]===r.zone_id))||(['hiperdino','spar-gc','lidl','aldi'].includes(retailer)&&typeof r.zone_id==='string'&&r.zone_id.length>0))}
 function unpackHiperdino(d){if(d.schema!==2||d.encoding!=='hiperdino-columns-v1'||d.postcode!=='35010'||d.zone_id!=='c9504'||!dateValid(d.captured_on)||!Array.isArray(d.records)||d.records.length>30000||!d.category_paths)throw Error('Formato compacto incorrecto');let rows=d.records.map(a=>{if(!Array.isArray(a)||a.length!==20)throw Error('Registro compacto incorrecto');let [sku,product_id,category_id,source_category_id,name,price_eur,previous_price_eur,display_format,unit_size,size_format,reference_price_eur,is_pack,total_units,approx_size,selling_method,measure_unit,image_sku,images_count,multibuy_label,promotion_description]=a;let category=d.category_paths[category_id];if(!/^\d{18}$/.test(sku)||!/^\d+$/.test(source_category_id)||!Array.isArray(category))throw Error('SKU o categoría incorrectos');return {retailer:'hiperdino',channel:'online',postcode:d.postcode,zone_id:d.zone_id,island:'Gran Canaria',date:d.captured_on,sku,sku_kind:'retailer_sku',product_id,category_id,name,category,price_eur,previous_price_eur,display_format,unit_size,size_format,reference_price_eur,reference_format:reference_price_eur?size_format:null,reference_price_origin:reference_price_eur?'calculated_from_display_name':null,is_pack,total_units,approx_size,selling_method,measure_unit,availability_verified:false,comparison_ready:false,barcode:null,source_url:'https://www.hiperdino.es/rest/c9504/app/V1/catalog/categories/'+source_category_id+'?apiVersion=',image_sku:image_sku||sku,images_count,multibuy_label,promotion_description}});return {...d,schema:1,observations:rows}}
 async function load(retailer){const file='data/'+retailer+'-catalog.json';let d;if(LOCAL&&retailer==='mercadona'){d=JSON.parse(document.getElementById('private-mercadona-snapshot').textContent)}else{if(LOCAL)throw Error('Sin fuente local');let res=await fetch(file,{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);d=await res.json()}if(retailer==='hiperdino'&&d.schema===2)d=unpackHiperdino(d);if(d.schema!==1||!Array.isArray(d.observations)||!d.observations.length||d.observations.length>30000||!d.observations.every(r=>checked(r,retailer)))throw Error('Formato o zona incorrectos');let m=new Map();for(let r of d.observations){if(retailer==='spar-gc')r={...r,category_labels:sparCategoryLabels(r,d.categories)};let p=m.get(identity(r));if(p&&p.date===r.date&&p.zone_id===r.zone_id&&JSON.stringify(p)!==JSON.stringify(r))throw Error('SKU duplicado en la misma zona');if(!p||p.date<r.date||(p.date===r.date&&r.postcode<p.postcode))m.set(identity(r),r)}return {data:d,rows:[...m.values()]}}
+let saveNoticeTimer;
 function save(){try{localStorage.setItem(key,JSON.stringify(basket))}catch{$('feedback').textContent='No se pudo guardar la cesta.'}}
 function restore(){try{let stored=localStorage.getItem(key),x=JSON.parse(stored||'{}'),legacy=stored===null?JSON.parse(localStorage.getItem('papas-mercadona-local-v1')||'{}').basket||{}:{};for(let r of rows){let n=x[identity(r)]??(r.retailer==='mercadona'?legacy[r.sku]:null);if(Number.isInteger(n)&&n>0&&n<=99)basket[identity(r)]=n}}catch{}}
 function refreshCats(){let old=$('cat').value,cats=[...new Set(rows.filter(r=>store==='all'||r.retailer===store).flatMap(categoryLabels))].sort((a,b)=>a.localeCompare(b,'es'));$('cat').replaceChildren(new Option('Todas',''),...cats.map(c=>new Option(c,c)));if(cats.includes(old))$('cat').value=old}
-function productCard(r){let img=href(r,true),ref=positive(r.reference_price_eur)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:3}).format(Number(r.reference_price_eur))+' €/'+esc(r.reference_format):'',old=positive(r.previous_price_eur)&&Number(r.previous_price_eur)>Number(r.price_eur)?'<del>'+money(Math.round(Number(r.previous_price_eur)*100))+'</del>':'';return '<article class="product" data-retailer="'+esc(r.retailer)+'"><div class="photo">'+(img?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(img)+'" alt="'+esc(r.name)+'">':'<span class="placeholder">Sin foto</span>')+'</div><div class="chain">'+labels[r.retailer]+' · '+(r.channel==='flyer'?'Folleto · ':'')+esc(catName(r))+'</div><div class="name">'+esc(r.name)+'</div><div class="format">'+esc(fmt(r))+'</div><div class="price">'+old+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?'':r.approx_size?'≈ ':'')+money(cents(r))+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?' / kg':'')+'</div><div class="reference">'+ref+'</div>'+(r.promotion_description?'<div class="small">'+esc(r.promotion_description)+'</div>':'')+'<div class="small">'+esc(r.date)+' · CP '+esc(r.postcode)+(r.channel==='flyer'?' · Hasta '+esc(r.valid_until):'')+(stale(r)?' · <span class="tag">Caducado</span>':'')+'</div><div class="foot"><a href="'+esc(href(r))+'" target="_blank" rel="noopener noreferrer">Fuente del precio</a><button class="primary" data-add="'+identity(r)+'" '+(eligible(r)?'':'disabled')+'>Añadir</button><button type="button" class="secondary" data-compare="'+identity(r)+'">Comparar</button></div></article>'}
+function productCard(r){let img=href(r,true),ref=positive(r.reference_price_eur)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:3}).format(Number(r.reference_price_eur))+' €/'+esc(r.reference_format):'',old=positive(r.previous_price_eur)&&Number(r.previous_price_eur)>Number(r.price_eur)?'<del>'+money(Math.round(Number(r.previous_price_eur)*100))+'</del>':'';return '<article class="product" data-retailer="'+esc(r.retailer)+'"><div class="photo">'+(img?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(img)+'" alt="'+esc(r.name)+'">':'<span class="placeholder">Sin foto</span>')+'</div><div class="chain">'+labels[r.retailer]+' · '+(r.channel==='flyer'?'Folleto · ':'')+esc(catName(r))+'</div><div class="name">'+esc(r.name)+'</div><div class="format">'+esc(fmt(r))+'</div><div class="price">'+old+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?'':r.approx_size?'≈ ':'')+money(cents(r))+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?' / kg':'')+'</div><div class="reference">'+ref+'</div>'+(r.promotion_description?'<div class="small">'+esc(r.promotion_description)+'</div>':'')+'<div class="small">'+esc(r.date)+' · CP '+esc(r.postcode)+(r.channel==='flyer'?' · Hasta '+esc(r.valid_until):'')+(stale(r)?' · <span class="tag">Caducado</span>':'')+'</div><div class="foot"><a href="'+esc(href(r))+'" target="_blank" rel="noopener noreferrer">Fuente del precio</a><button class="primary" data-add="'+identity(r)+'" '+(eligible(r)?'':'disabled')+'>Guardar</button><button type="button" class="secondary" data-compare="'+identity(r)+'">Ver otros precios</button></div></article>'}
 const number=new Intl.NumberFormat('es-ES');
 function renderProducts(){
   $('mobileFilterLabel').textContent=store==='all'&&!$('cat').value?'Filtrar por tienda o categoría':[store!=='all'?labels[store]:'', $('cat').value].filter(Boolean).join(' · ');
   $('catalogTitle').textContent=store==='all'?'Todos los supermercados':labels[store];let q=searchKey($('q').value.trim()),cat=$('cat').value,filtered=rows.filter(r=>(store==='all'||r.retailer===store)&&(!cat||categoryLabels(r).includes(cat))&&(searchIndex.get(identity(r))||'').includes(q));filtered.sort((a,b)=>$('sort').value==='asc'?cents(a)-cents(b):$('sort').value==='desc'?cents(b)-cents(a):a.name.localeCompare(b.name,'es'));$('results').textContent=number.format(filtered.length)+(filtered.length===1?' producto':' productos')+(filtered.length>limit?' · '+number.format(limit)+' visibles':'');$('products').innerHTML=filtered.length?filtered.slice(0,limit).map(productCard).join(''):'<div class="empty">'+(loading?'Cargando…':store!=='all'&&!rows.some(r=>r.retailer===store)?'Todavía no hay datos verificados de '+labels[store]+' para Gran Canaria.':'No hay coincidencias en los datos disponibles. Prueba otro término o categoría.')+'</div>';$('more').hidden=filtered.length<=limit;for(const img of $('products').querySelectorAll('img')){const fallback=()=>{let span=document.createElement('span');span.className='placeholder';span.textContent='Sin foto';img.replaceWith(span)};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback()}}
-function renderCart(){let chosen=rows.filter(r=>basket[identity(r)]>0),total=0,invalid=0,units=0,by={};$('cartlist').innerHTML=chosen.map(r=>{let id=identity(r),n=basket[id],ok=eligible(r),sum=cents(r)*n;units+=n;if(ok){total+=sum;by[r.retailer]=(by[r.retailer]||0)+sum}else invalid++;return '<div class="cartrow"><strong>'+esc(r.name)+'</strong><div class="small">'+labels[r.retailer]+' · '+esc(fmt(r))+(r.approx_size?' · peso estimado':'')+'</div><div class="controls"><div class="qty"><button data-remove="'+id+'" aria-label="Quitar unidad">−</button><span>'+n+'</span><button data-add="'+id+'" aria-label="Añadir unidad" '+(ok?'':'disabled')+'>+</button></div><b>'+(ok?(r.approx_size?'≈ ':'')+money(sum):'No utilizable')+'</b></div></div>'}).join('')||'<p class="small">Tu cesta está vacía.</p>';$('storeTotals').textContent=Object.entries(by).map(([k,v])=>labels[k]+': '+money(v)).join(' · ');$('total').textContent=invalid?'—':(chosen.some(r=>r.approx_size)?'≈ ':'')+money(total);$('cartJump').textContent='Cesta · '+units;$('mobileCart').textContent=units?'Cesta ('+units+')':'Cesta';$('copy').disabled=!chosen.length||!!invalid;$('clear').disabled=!chosen.length}
-
+function renderCart(){
+  const groups=new Map();
+  let total=0,units=0,invalid=false,approximate=false;
+  for(const row of rows){
+    const id=identity(row), count=basket[id];
+    if(!count)continue;
+    if(!groups.has(row.retailer))groups.set(row.retailer,{items:[],sum:0,invalid:false,approximate:false});
+    const group=groups.get(row.retailer), ok=eligible(row), sum=cents(row)*count;
+    group.items.push({row,id,count,ok,sum});
+    units+=count;
+    if(ok){total+=sum;group.sum+=sum}else{invalid=true;group.invalid=true;}
+    if(row.approx_size){approximate=true;group.approximate=true;}
+  }
+  const subtotal=(value,estimate)=> (estimate?'≈ ':'')+money(value);
+  $('cartlist').innerHTML=Object.keys(labels).filter(retailer=>groups.has(retailer)).map(retailer=>{
+    const group=groups.get(retailer);
+    const items=group.items.map(({row,id,count,ok,sum})=>'<div class="cartrow"><strong>'+esc(row.name)
+      +'</strong><div class="small">'+esc(fmt(row))+'</div><div class="controls"><div class="qty"><button data-remove="'
+      +esc(id)+'" aria-label="Quitar unidad">−</button><span>'+count+'</span><button data-add="'+esc(id)
+      +'" aria-label="Añadir unidad" '+(ok?'':'disabled')+'>+</button></div><b>'
+      +(ok?subtotal(sum,row.approx_size):'Precio no disponible')+'</b></div></div>').join('');
+    return '<section class="cart-store"><h3><span>'+esc(labels[retailer])+'</span><span>'
+      +(group.invalid?'—':subtotal(group.sum,group.approximate))+'</span></h3>'+items+'</section>';
+  }).join('')||'<p class="small">Todavía no has guardado productos.</p>';
+  $('total').textContent=invalid?'—':subtotal(total,approximate);
+  $('cartJump').textContent='Cesta · '+units;
+  $('mobileCart').textContent=units?'Cesta ('+units+')':'Cesta';
+  $('copy').disabled=!units||invalid;
+  $('clear').disabled=!units;
+}
 const comparison=new Map();
+let comparisonAnchor=null;
 const comparisonLimit=6;
 function comparisonCode(row){
   const value=typeof (row.gtin??row.barcode)==='string'?(row.gtin??row.barcode).trim():'';
@@ -193,7 +227,7 @@ function matchLevel(a,b){
 }
 function renderSuggestions(anchor){
   const suggestions=[];
-  if(anchor&&comparison.size<comparisonLimit){
+  if(anchor){
     for(const row of rows){
       if(row.retailer===anchor.retailer||comparison.has(identity(row))||!eligible(row))continue;
       const level=matchLevel(anchor,row);
@@ -202,10 +236,17 @@ function renderSuggestions(anchor){
     suggestions.sort((a,b)=>b.level-a.level||cents(a.row)-cents(b.row));
   }
   $('compareSuggestions').hidden=!suggestions.length;
-  $('compareCandidates').innerHTML=suggestions.slice(0,5).map(({row,level})=>
-    '<li><div><strong>'+esc(row.name)+'</strong><small>'+esc(labels[row.retailer])+' · '+esc(comparisonPrice(row))
-    +' · '+(level===2?'Mismo GTIN':'Posible coincidencia')+'</small></div><button type="button" class="secondary" data-compare="'
-    +esc(identity(row))+'">Añadir</button></li>').join('');
+  $('compareCandidates').innerHTML=suggestions.slice(0,5).map(({row,level})=>{
+    const left=comparisonFormat(anchor),right=comparisonFormat(row);
+    const comparable=eligible(anchor)&&left&&left.key===right?.key;
+    const difference=comparable?cents(row)-cents(anchor):0;
+    const delta=comparable?(difference===0?' · Mismo precio':' · '+money(Math.abs(difference))+(difference<0?' menos':' más')):'';
+    const id=esc(identity(row));
+    return '<li><div><strong>'+esc(labels[row.retailer])+' · '+esc(comparisonPrice(row))+'</strong><small>'
+      +esc(row.name)+' · '+esc(fmt(row))+' · '+(level===2?'Mismo GTIN':'Posible coincidencia')
+      +esc(delta)+'</small></div><div class="suggestion-actions"><button type="button" class="primary" data-add="'+id
+      +'">Guardar</button><button type="button" class="secondary" data-compare="'+id+'" '+(comparison.size>=comparisonLimit?'disabled':'')+'>Ver lado a lado</button></div></li>';
+  }).join('');
 }
 
 function comparisonPrice(row){
@@ -231,8 +272,8 @@ function renderComparison(message=''){
   $('compareStatus').textContent=message||(picked.length
     ?(exact?'Mismo GTIN.':possible?'Posible coincidencia por nombre y formato.':sameFormat?'Mismo formato. Revisa si son el mismo producto.':'Selección manual. Comprueba los formatos.')
       +(spread?' Diferencia entre el precio más bajo y el más alto: '+money(spread)+perItem+'.':'')
-    :'Pulsa «Comparar» en el primer producto y añade otro para verlos juntos.');
-  renderSuggestions(picked[0]);
+    :'Pulsa «Ver otros precios» en un producto para buscarlo en otras tiendas.');
+  renderSuggestions(comparisonAnchor??picked[0]);
   $('compareRows').innerHTML=picked.map(row=>{
     const ref=positive(row.reference_price_eur)&&row.reference_format
       ?number.format(Number(row.reference_price_eur))+' €/'+String(row.reference_format).toLowerCase():'—';
@@ -242,7 +283,7 @@ function renderComparison(message=''){
       +'<td data-label="Tienda">'+esc(labels[row.retailer])+'</td><td data-label="Formato">'+esc(fmt(row)||(kg?'A granel':'—'))+'</td>'
       +'<td data-label="Precio"'+priceClass+'>'+esc(comparisonPrice(row))+(minimum===cents(row)?'<small>'+ (exact?'Menor precio':'Menor precio observado') +'</small>':'')+'</td>'
       +'<td data-label="Precio por medida">'+esc(ref)+'</td><td data-label="Fecha y zona">'+esc(row.date)+'<small>CP '+esc(row.postcode)+(stale(row)?' · Precio antiguo':'')+'</small></td>'
-      +'<td><button type="button" class="secondary" data-uncompare="'+esc(identity(row))+'" aria-label="Quitar '+esc(row.name)+' de la comparación">Quitar</button></td></tr>';
+      +'<td><div class="suggestion-actions"><button type="button" class="primary" data-add="'+esc(identity(row))+'" '+(eligible(row)?'':'disabled')+'>Guardar</button><button type="button" class="secondary" data-uncompare="'+esc(identity(row))+'" aria-label="Quitar '+esc(row.name)+' de la comparación">Quitar</button></div></td></tr>';
   }).join('');
 }
 const mobileView=window.matchMedia('(max-width:700px)');
@@ -279,15 +320,15 @@ function showComparison(){
 if(location.hash==='#comparar')showComparison();
 window.addEventListener('hashchange',()=>{if(location.hash==='#comparar'){showComparison();$('comparar').scrollIntoView()}});
 document.querySelector('a[href="#comparar"]').addEventListener('click',showComparison);
-$('compareClear').onclick=()=>{comparison.clear();renderComparison()};
+$('compareClear').onclick=()=>{comparison.clear();comparisonAnchor=null;renderComparison()};
 document.addEventListener('click',event=>{
   const button=event.target.closest('button');
   const add=button?.dataset.compare,remove=button?.dataset.uncompare;
-  if(remove){comparison.delete(remove);renderComparison();return}
+  if(remove){comparison.delete(remove);if(comparisonAnchor&&identity(comparisonAnchor)===remove)comparisonAnchor=null;renderComparison();return}
   if(!add)return;
   const row=rows.find(item=>identity(item)===add);
   if(!row)return;
-  if(button.closest('.product'))comparedFrom=button;
+  if(button.closest('.product')){comparedFrom=button;comparisonAnchor=row;}
   showComparison();
   let message='';
   if(comparison.has(add))message='Este producto ya está en la comparación.';
@@ -302,7 +343,13 @@ document.querySelectorAll('[data-store]').forEach(b=>b.onclick=()=>{store=b.data
 $('resetFilters').onclick=()=>{$('q').value='';$('cat').value='';$('sort').value='name';document.querySelector('[data-store="all"]').click()};
 for(let id of ['cat','sort'])$(id).addEventListener('input',()=>{limit=48;renderProducts()});$('q').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{limit=48;renderProducts()},120)});
 $('more').onclick=()=>{limit+=48;renderProducts()};
-document.addEventListener('click',e=>{let b=e.target.closest('button'),id=b?.dataset.add||b?.dataset.remove;if(!id)return;let r=rows.find(x=>identity(x)===id);if(!r||(b.dataset.add&&!eligible(r)))return;let n=Math.max(0,Math.min(99,(basket[id]||0)+(b.dataset.add?1:-1)));if(n)basket[id]=n;else delete basket[id];save();renderCart()});
+document.addEventListener('click',e=>{let b=e.target.closest('button'),id=b?.dataset.add||b?.dataset.remove;if(!id)return;let r=rows.find(x=>identity(x)===id);if(!r||(b.dataset.add&&!eligible(r)))return;let n=Math.max(0,Math.min(99,(basket[id]||0)+(b.dataset.add?1:-1)));if(n)basket[id]=n;else delete basket[id];save();renderCart();
+if(b.dataset.add&&b.textContent==='Guardar'){
+  $('saveNotice').textContent='Guardado en tu lista de '+labels[r.retailer];
+  clearTimeout(saveNoticeTimer);
+  saveNoticeTimer=setTimeout(()=>$('saveNotice').textContent='',3200);
+}
+});
 $('clear').onclick=()=>{basket={};save();renderCart()};$('cartJump').onclick=()=>$('cart').scrollIntoView({behavior:'smooth',block:'start'});$('copy').onclick=async()=>{let chosen=rows.filter(r=>basket[identity(r)]>0&&eligible(r)),txt=chosen.map(r=>basket[identity(r)]+' × '+r.name+' ('+fmt(r)+') · '+labels[r.retailer]).join('\n')+'\nTotal: '+$('total').textContent;try{await navigator.clipboard.writeText(txt);$('feedback').textContent='Lista copiada.'}catch{$('feedback').textContent='No se pudo copiar. Selecciona la lista manualmente.'}};
 (async()=>{let retailers=Object.keys(labels);let results=await Promise.allSettled(retailers.map(load));for(let i=0;i<results.length;i++){let x=results[i],retailer=retailers[i];if(x.status==='fulfilled'){rows.push(...x.value.rows);let d=x.value.data;coverage.push({name:labels[retailer],complete:d.complete_catalogue===true,fetched:d.report?.categories_fetched??(d.report?.category_counts?Object.keys(d.report.category_counts).length:null),discovered:d.report?.categories_discovered??(d.report?.all_intermediate_requested?Object.keys(d.report.category_counts||{}).length:null),rejected:new Set((d.report?.rejected_rows||[]).map(r=>r.sku)).size});$(coverageIds[retailer]).textContent=x.value.rows.length+' referencias · '+(d.report?.all_intermediate_requested?'recorrido de categorías realizado; cobertura de surtido no garantizada':d.complete_catalogue?'catálogo capturado':'muestra parcial')+' · '+String(d.scope||'')+' · '+String(d.captured_on||'');}else{errors.push(labels[retailer]);$(coverageIds[retailer]).textContent='Sin catálogo disponible.'}}
 loading=false;for(const r of rows)searchIndex.set(identity(r),searchKey([r.name,r.sku,...categoryLabels(r),fmt(r),...(/energ[eé]tic|isot[oó]nic/i.test(r.category.join(' '))?['energy','energética','energético','bebidas','refrescos']:[])].join(' ')));const counts=new Map();
