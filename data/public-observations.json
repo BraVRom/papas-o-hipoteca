@@ -1,6 +1,6 @@
 {
   "attribution": "Open Prices / Open Food Facts (ODbL)",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "report": {
     "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
     "license": "ODbL",
