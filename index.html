@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);margin-top:25px;padding-top:16px}
 .compare-suggestions{margin-top:16px}.compare-suggestions h3{margin:0 0 6px;font-size:16px}.compare-suggestions ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}.compare-suggestions li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;background:#f4f6fb;border-radius:9px}.compare-suggestions small{display:block;color:var(--muted)}
 
 .mobile-nav,.mobile-filters,.mobile-search-submit,.compare-back{display:none}
-@media(max-width:700px){
+@media(max-width:850px){
  body{padding-bottom:calc(79px + env(safe-area-inset-bottom))}
  header .inside{min-height:54px;padding-block:6px;flex-wrap:nowrap}
  header nav{display:none}
@@ -105,7 +105,7 @@ footer{border-top:1px solid var(--line);margin-top:25px;padding-top:16px}
 
 .cart-store{margin-top:12px}.cart-store h3{font-size:14px;margin:0;padding:7px 8px;background:#edf2fa;border-radius:8px;display:flex;justify-content:space-between;gap:8px}
 .suggestion-actions{display:flex;flex-wrap:wrap;gap:6px}.suggestion-actions button{font-size:13px}.save-notice{position:fixed;right:14px;bottom:14px;z-index:21;max-width:calc(100% - 28px);padding:10px 14px;background:#101f36;color:white;border-radius:10px}.save-notice:empty{display:none}
-@media(max-width:700px){.save-notice{bottom:calc(68px + env(safe-area-inset-bottom))}.compare-suggestions li{display:block}.suggestion-actions{margin-top:7px}.product .foot [data-compare]{font-size:13px}}
+@media(max-width:850px){.save-notice{bottom:calc(68px + env(safe-area-inset-bottom))}.compare-suggestions li{display:block}.suggestion-actions{margin-top:7px}.product .foot [data-compare]{font-size:13px}}
 .best-deal{background:#e2f5e9;border:1px solid #a6dcb9;color:#14482d;border-radius:14px;padding:14px;margin:12px 0;overflow-wrap:anywhere}
 .best-deal strong,.best-deal span{display:block}.best-deal strong{font-size:20px;line-height:1.3}.best-deal span{margin-top:5px}
 .best-deal button{margin-top:10px;min-height:44px;background:#15653e}
@@ -133,7 +133,7 @@ dialog video,#photoLarge{width:100%;max-height:50dvh;object-fit:contain}
 .simple .product .foot button,.simple .mobile-nav button{font-size:16px;min-height:52px}
 .simple .small,.simple .reference,.simple .format,.simple .chain,.simple .compare-table,.simple .compare-suggestions small{font-size:15px;color:#304258}
 .simple .price{font-size:26px}
-@media(max-width:700px){
+@media(max-width:850px){
  .product .photo,.product .photo img{width:100px;height:110px}
  .product{grid-template-columns:100px minmax(0,1fr)}
  .hero{padding:12px}.hero h1{font-size:26px}.hero .area{display:none}
@@ -143,10 +143,80 @@ dialog video,#photoLarge{width:100%;max-height:50dvh;object-fit:contain}
  .simple .product .foot{grid-template-columns:1.25fr 1fr}
  .simple .product .foot button{padding:6px}
 }
+
+.islands{margin:0 0 6px;padding:0;border:0;min-width:0;grid-column:1/-1}
+.islands legend{font-weight:750;margin:0 0 6px;padding:0}
+.islands div{display:grid;grid-template-columns:1.15fr 1fr;border-radius:14px;background:white;padding:4px;gap:4px}
+.islands button{border:0;background:white;color:#233e67;min-height:48px;font-weight:750;border-radius:10px;padding:6px;overflow-wrap:anywhere}
+.islands button[aria-pressed=true]{background:#1644bf;color:white}
+html{scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+main,main *{min-width:0}
+button,select,input:not([type=checkbox]){min-height:48px}
+button,.name,.compare-panel,.cartrow,.cart-store,.mobile-filters,.status{overflow-wrap:anywhere}
+@media(max-width:850px),(max-height:500px) and (pointer:coarse){
+ html{font-size:16px}
+ main{padding:10px clamp(10px,3vw,20px) 24px}
+ .hero{grid-template-columns:minmax(0,1fr);padding:14px;gap:10px}
+ .hero h1{font-size:clamp(22px,6vw,32px)}
+ .search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+ .search label,.quick-actions,.search-message{grid-column:1/-1}
+ .mobile-search-submit{display:block}
+ .filters,.cart{position:static}
+ .layout{grid-template-columns:minmax(0,1fr);gap:12px}
+ .product .foot button,.cart button,.compare-table td button,.compare-suggestions button,.mobile-filters,.storetabs button,.filter-fields select{min-height:48px}
+ .product .foot button{white-space:normal}
+ .compare-panel{padding:12px}
+ .compare-head .small{margin:5px 0}
+ .compare-back{display:block;width:100%;margin-bottom:10px}
+ .compare-table tr{background:white}
+ .compare-table td small{display:block}
+ .cartlist{max-height:none}
+ .save-notice{pointer-events:none}
+ .cart-store h3{flex-wrap:wrap}
+ .cartactions,.suggestion-actions{gap:8px}
+ .cartactions button{flex:1 1 190px}
+ .compare-suggestions li{display:block}
+ .suggestion-actions button{flex:1 1 124px}
+ .mobile-nav button{min-height:52px}
+ body.typing .mobile-nav{display:none}
+ .cart-store h3{position:sticky;top:0;z-index:1}
+ .cartrow,.product{scroll-margin-block:14px}
+ .compare-suggestions li{overflow-wrap:anywhere}
+ .compare-scroll{overflow:visible}
+ .compare-table tr{max-width:100%}
+}
+@media(max-width:420px){
+ .easy-tools{gap:4px}.easy-tools label,.easy-tools button,.simple .easy-tools button{font-size:15px}
+ .easy-tools button{padding-inline:7px}
+ .simple .islands button{font-size:16px}
+ .mobile-nav,.simple .mobile-nav{gap:4px;padding-inline:5px}
+ .simple .mobile-nav button{font-size:15px}
+ .product,.simple .product{grid-template-columns:82px minmax(0,1fr)}
+ .product .photo,.product .photo img{width:82px;height:98px}
+ .quick-actions button{font-size:16px}
+ .compare-table td{grid-template-columns:minmax(0,40%) minmax(0,1fr)}
+}
+@media(max-width:350px){
+ .hero{padding:10px}
+ .simple .product .foot,.product .foot{grid-template-columns:1fr}
+ .product .foot a{grid-row:3}
+ .product .foot button.primary{grid-row:2}
+ .search{grid-template-columns:1fr}
+ .mobile-nav button,.simple .mobile-nav button{font-size:14px}
+ .islands div{grid-template-columns:1fr}
+ .carthead,.controls,.total,.compare-head{flex-wrap:wrap}
+}
+@media(max-width:270px){
+ .product,.simple .product{display:flex;align-items:stretch}
+ .product .photo,.product .photo img{width:100%}
+ .inside{padding-inline:6px}.brand{white-space:normal}
+ .compare-table td,.compare-table td:first-child{display:block}
+ .compare-table td::before{display:block}
+}
 </style></head>
 <body><header><div class="inside"><a class="brand" href="./"><span class="logo">🥔</span>Papas o Hipoteca</a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
 <main><div class="easy-tools"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="help">Cómo se usa</button></div>
-<section class="hero" aria-labelledby="page-title"><div><div class="area">Gran Canaria</div><h1 id="page-title">Compara tu compra</h1><p>Escribe lo que tienes delante y mira cuánto cuesta en otros supermercados.</p></div><form class="search" id="searchForm" role="search"><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. Pepsi, Monster, leche…" autocomplete="off"><button type="submit" class="primary mobile-search-submit">Buscar</button>
+<section class="hero" aria-labelledby="page-title"><div><h1 id="page-title">Compara tu compra</h1><p>Escribe lo que tienes delante y mira cuánto cuesta en otros supermercados.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. Pepsi, Monster, leche…" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
 <div class="quick-actions"><button type="button" class="secondary" id="voice">Hablar</button><button type="button" class="secondary" id="scan">Escanear código</button></div>
 <div class="search-message" role="status" id="searchMessage"></div></form></section>
 <section class="compare-panel" id="comparar" aria-labelledby="compareTitle" hidden>
@@ -180,6 +250,8 @@ function normalizeSearch(value){
 function searchTerms(value){
   return normalizeSearch(value).replace(/\bcoca\b/g,'cocacola').split(' ').filter(Boolean);
 }
+let island=!document.getElementById('private-mercadona-snapshot')&&preference('papas-island','')==='Tenerife'?'Tenerife':'Gran Canaria';
+function islandKey(name){return island==='Gran Canaria'?name:name+'-tf'}
 const labels={mercadona:'Mercadona',hiperdino:'HiperDino','spar-gc':'SPAR Gran Canaria',lidl:'Lidl',aldi:'Aldi'},coverageIds={mercadona:'mcCoverage',hiperdino:'hdCoverage','spar-gc':'sparCoverage',lidl:'lidlCoverage',aldi:'aldiCoverage'},key='papas-catalog-basket-v2';
 let rows=[],basket={},store='all',limit=48,loading=true,errors=[],coverage=[],searchIndex=new Map(),searchTimer;const LOCAL=!!document.getElementById('private-mercadona-snapshot');
 const today=()=>new Date().toISOString().slice(0,10);
@@ -194,25 +266,34 @@ const cents=r=>Math.round(Number(r.price_eur)*100);
 const fmt=r=>r.display_format||(r.is_pack&&r.total_units&&r.pack_size?String(r.total_units)+' × '+r.pack_size+' '+(r.size_format||''):[r.unit_size,r.size_format].filter(v=>v!=null).join(' '));
 const catName=r=>r.category?.[0]||'Otros';
 const eligible=r=>!stale(r)&&(r.channel!=='flyer'||(r.valid_from<=new Date().toISOString().slice(0,10)&&r.valid_until>=new Date().toISOString().slice(0,10)))&&typeof r.approx_size==='boolean'&&r.selling_method===0&&!r.status&&(!r.unavailable_from||(Number.isFinite(Date.parse(r.unavailable_from))&&Date.parse(r.unavailable_from)>Date.now()));
-function checked(r,retailer){return r&&r.retailer===retailer&&/^35\d{3}$/.test(r.postcode)&&r.island==='Gran Canaria'&&((['mercadona','hiperdino','spar-gc'].includes(retailer)&&r.channel==='online')||(['lidl','aldi'].includes(retailer)&&r.channel==='flyer'&&r.region_verified===true&&dateValid(r.valid_from)&&typeof r.valid_until==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(r.valid_until)&&r.valid_from<=r.valid_until))&&typeof r.sku==='string'&&/^[A-Za-z0-9._-]{1,60}$/.test(r.sku)&&typeof r.name==='string'&&r.name.length>0&&r.name.length<350&&Array.isArray(r.category)&&r.category.length&&r.category.every(x=>typeof x==='string')&&positive(r.price_eur)&&Math.abs(Number(r.price_eur)*100-cents(r))<1e-6&&dateValid(r.date)&&href(r)&&((retailer==='mercadona'&&({'35001':'4701','35010':'3544'}[r.postcode]===r.zone_id))||(['hiperdino','spar-gc','lidl','aldi'].includes(retailer)&&typeof r.zone_id==='string'&&r.zone_id.length>0))}
+function checked(r,retailer,area,catalog){
+  if(!r||r.retailer!==retailer||r.island!==area)return false;
+  if(area==='Tenerife'){
+    if(retailer!=='mercadona'||r.postcode!=='38001'||catalog.postcode!==r.postcode||
+      !/^\d{4}$/.test(catalog.warehouse)||r.zone_id!==catalog.warehouse||['4701','3544'].includes(r.zone_id))return false;
+  }else if(!/^35\d{3}$/.test(r.postcode))return false;
+  return ((['mercadona','hiperdino','spar-gc'].includes(retailer)&&r.channel==='online')||(['lidl','aldi'].includes(retailer)&&r.channel==='flyer'&&r.region_verified===true&&dateValid(r.valid_from)&&typeof r.valid_until==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(r.valid_until)&&r.valid_from<=r.valid_until))&&typeof r.sku==='string'&&/^[A-Za-z0-9._-]{1,60}$/.test(r.sku)&&typeof r.name==='string'&&r.name.length>0&&r.name.length<350&&Array.isArray(r.category)&&r.category.length&&r.category.every(x=>typeof x==='string')&&positive(r.price_eur)&&Math.abs(Number(r.price_eur)*100-cents(r))<1e-6&&dateValid(r.date)&&href(r)&&((retailer==='mercadona'&&(area==='Tenerife'||{'35001':'4701','35010':'3544'}[r.postcode]===r.zone_id))||(['hiperdino','spar-gc','lidl','aldi'].includes(retailer)&&typeof r.zone_id==='string'&&r.zone_id.length>0))}
 function unpackHiperdino(d){if(d.schema!==2||d.encoding!=='hiperdino-columns-v1'||d.postcode!=='35010'||d.zone_id!=='c9504'||!dateValid(d.captured_on)||!Array.isArray(d.records)||d.records.length>30000||!d.category_paths)throw Error('Formato compacto incorrecto');let rows=d.records.map(a=>{if(!Array.isArray(a)||a.length!==20)throw Error('Registro compacto incorrecto');let [sku,product_id,category_id,source_category_id,name,price_eur,previous_price_eur,display_format,unit_size,size_format,reference_price_eur,is_pack,total_units,approx_size,selling_method,measure_unit,image_sku,images_count,multibuy_label,promotion_description]=a;let category=d.category_paths[category_id];if(!/^\d{18}$/.test(sku)||!/^\d+$/.test(source_category_id)||!Array.isArray(category))throw Error('SKU o categoría incorrectos');return {retailer:'hiperdino',channel:'online',postcode:d.postcode,zone_id:d.zone_id,island:'Gran Canaria',date:d.captured_on,sku,sku_kind:'retailer_sku',product_id,category_id,name,category,price_eur,previous_price_eur,display_format,unit_size,size_format,reference_price_eur,reference_format:reference_price_eur?size_format:null,reference_price_origin:reference_price_eur?'calculated_from_display_name':null,is_pack,total_units,approx_size,selling_method,measure_unit,availability_verified:false,comparison_ready:false,barcode:null,source_url:'https://www.hiperdino.es/rest/c9504/app/V1/catalog/categories/'+source_category_id+'?apiVersion=',image_sku:image_sku||sku,images_count,multibuy_label,promotion_description}});return {...d,schema:1,observations:rows}}
-async function load(retailer){const file='data/'+retailer+'-catalog.json';let d;if(LOCAL&&retailer==='mercadona'){d=JSON.parse(document.getElementById('private-mercadona-snapshot').textContent)}else{if(LOCAL)throw Error('Sin fuente local');let res=await fetch(file,{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);d=await res.json()}if(retailer==='hiperdino'&&d.schema===2)d=unpackHiperdino(d);if(d.schema!==1||!Array.isArray(d.observations)||!d.observations.length||d.observations.length>30000||!d.observations.every(r=>checked(r,retailer)))throw Error('Formato o zona incorrectos');let m=new Map();for(let r of d.observations){if(retailer==='spar-gc')r={...r,category_labels:sparCategoryLabels(r,d.categories)};let p=m.get(identity(r));if(p&&p.date===r.date&&p.zone_id===r.zone_id&&JSON.stringify(p)!==JSON.stringify(r))throw Error('SKU duplicado en la misma zona');if(!p||p.date<r.date||(p.date===r.date&&r.postcode<p.postcode))m.set(identity(r),r)}return {data:d,rows:[...m.values()]}}
+async function load(retailer,area){const file='data/'+retailer+(area==='Tenerife'?'-tenerife':'')+'-catalog.json';let d;if(LOCAL&&retailer==='mercadona'){d=JSON.parse(document.getElementById('private-mercadona-snapshot').textContent)}else{if(LOCAL)throw Error('Sin fuente local');let res=await fetch(file,{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);d=await res.json()}if(retailer==='hiperdino'&&d.schema===2)d=unpackHiperdino(d);if(d.schema!==1||!Array.isArray(d.observations)||!d.observations.length||d.observations.length>30000||!d.observations.every(r=>checked(r,retailer,area,d)))throw Error('Formato o zona incorrectos');let m=new Map();for(let r of d.observations){if(retailer==='spar-gc')r={...r,category_labels:sparCategoryLabels(r,d.categories)};let p=m.get(identity(r));if(p&&p.date===r.date&&p.zone_id===r.zone_id&&JSON.stringify(p)!==JSON.stringify(r))throw Error('SKU duplicado en la misma zona');if(!p||p.date<r.date||(p.date===r.date&&r.postcode<p.postcode))m.set(identity(r),r)}return {data:d,rows:[...m.values()]}}
 let saveNoticeTimer;
-function save(){try{localStorage.setItem(key,JSON.stringify(basket))}catch{$('feedback').textContent='No se pudo guardar la cesta.'}}
-function restore(){try{let stored=localStorage.getItem(key),x=JSON.parse(stored||'{}'),legacy=stored===null?JSON.parse(localStorage.getItem('papas-mercadona-local-v1')||'{}').basket||{}:{};for(let r of rows){let n=x[identity(r)]??(r.retailer==='mercadona'?legacy[r.sku]:null);if(Number.isInteger(n)&&n>0&&n<=99)basket[identity(r)]=n}}catch{}}
+function save(){try{localStorage.setItem(islandKey(key),JSON.stringify(basket))}catch{$('feedback').textContent='No se pudo guardar la cesta.'}}
+function restore(){try{let stored=localStorage.getItem(islandKey(key)),x=JSON.parse(stored||'{}'),legacy=stored===null&&island==='Gran Canaria'?JSON.parse(localStorage.getItem('papas-mercadona-local-v1')||'{}').basket||{}:{};for(let r of rows){let n=x[identity(r)]??(r.retailer==='mercadona'?legacy[r.sku]:null);if(Number.isInteger(n)&&n>0&&n<=99)basket[identity(r)]=n}}catch{}}
 function refreshCats(){let old=$('cat').value,cats=[...new Set(rows.filter(r=>store==='all'||r.retailer===store).flatMap(categoryLabels))].sort((a,b)=>a.localeCompare(b,'es'));$('cat').replaceChildren(new Option('Todas',''),...cats.map(c=>new Option(c,c)));if(cats.includes(old))$('cat').value=old}
 function productCard(r){let img=href(r,true),ref=positive(r.reference_price_eur)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:3}).format(Number(r.reference_price_eur))+' €/'+esc(r.reference_format):'',old=positive(r.previous_price_eur)&&Number(r.previous_price_eur)>Number(r.price_eur)?'<del>'+money(Math.round(Number(r.previous_price_eur)*100))+'</del>':'';return '<article class="product" data-retailer="'+esc(r.retailer)+'"><button type="button" class="photo" aria-label="Ampliar foto de '+esc(r.name)+'" '+(img?'':'disabled')+'>'+(img?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(img)+'" alt="'+esc(r.name)+'">':'<span class="placeholder">Sin foto</span>')+'</button><div class="chain">'+labels[r.retailer]+' · '+(r.channel==='flyer'?'Folleto · ':'')+esc(catName(r))+'</div><div class="name">'+esc(r.name)+'</div><div class="format">'+esc(fmt(r))+'</div><div class="price">'+old+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?'':r.approx_size?'≈ ':'')+money(cents(r))+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?' / kg':'')+'</div><div class="reference">'+ref+'</div>'+(r.promotion_description?'<div class="small">'+esc(r.promotion_description)+'</div>':'')+'<div class="small">'+esc(r.date)+' · CP '+esc(r.postcode)+(r.channel==='flyer'?' · Hasta '+esc(r.valid_until):'')+(stale(r)?' · <span class="tag">Caducado</span>':'')+'</div><div class="foot"><a href="'+esc(href(r))+'" target="_blank" rel="noopener noreferrer">Fuente del precio</a><button class="primary" data-add="'+identity(r)+'" '+(eligible(r)?'':'disabled')+'>Guardar</button><button type="button" class="secondary" data-compare="'+identity(r)+'">Ver otros precios</button></div></article>'}
 const number=new Intl.NumberFormat('es-ES');
 function renderProducts(){
   $('mobileFilterLabel').textContent=store==='all'&&!$('cat').value?'Filtrar por tienda o categoría':[store!=='all'?labels[store]:'', $('cat').value].filter(Boolean).join(' · ');
-  $('catalogTitle').textContent=store==='all'?'Todos los supermercados':labels[store];const terms=searchTerms($('q').value);const scanCode=comparisonCode({gtin:$('q').value.trim()});let cat=$('cat').value,filtered=rows.filter(r=>(store==='all'||r.retailer===store)&&(!cat||categoryLabels(r).includes(cat))&&(scanCode?comparisonCode(r)===scanCode:terms.every(term=>searchIndex.get(identity(r))?.includes(term))));filtered.sort((a,b)=>$('sort').value==='asc'?cents(a)-cents(b):$('sort').value==='desc'?cents(b)-cents(a):a.name.localeCompare(b.name,'es'));$('results').textContent=number.format(filtered.length)+(filtered.length===1?' producto':' productos')+(filtered.length>limit?' · '+number.format(limit)+' visibles':'');$('products').innerHTML=filtered.length?filtered.slice(0,limit).map(productCard).join(''):'<div class="empty">'+(loading?'Cargando…':scanCode?'Código sin coincidencias. Algunas tiendas no facilitan códigos de barras. <button class="secondary" id="byName">Buscar por nombre</button>':store!=='all'&&!rows.some(r=>r.retailer===store)?'Todavía no hay datos verificados de '+labels[store]+' para Gran Canaria.':'No hay coincidencias en los datos disponibles. Prueba otro término o categoría.')+'</div>';$('more').hidden=filtered.length<=limit;for(const img of $('products').querySelectorAll('img')){const fallback=()=>{let span=document.createElement('span');span.className='placeholder';span.textContent='Sin foto';img.parentElement.disabled=true;img.replaceWith(span)};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback()}}
+  $('catalogTitle').textContent=store==='all'?island:labels[store];const terms=searchTerms($('q').value);const scanCode=comparisonCode({gtin:$('q').value.trim()});let cat=$('cat').value,filtered=rows.filter(r=>(store==='all'||r.retailer===store)&&(!cat||categoryLabels(r).includes(cat))&&(scanCode?comparisonCode(r)===scanCode:terms.every(term=>searchIndex.get(identity(r))?.includes(term))));filtered.sort((a,b)=>$('sort').value==='asc'?cents(a)-cents(b):$('sort').value==='desc'?cents(b)-cents(a):a.name.localeCompare(b.name,'es'));$('results').textContent=number.format(filtered.length)+(filtered.length===1?' producto':' productos')+(filtered.length>limit?' · '+number.format(limit)+' visibles':'');$('products').innerHTML=filtered.length?filtered.slice(0,limit).map(productCard).join(''):'<div class="empty">'+(loading?'Cargando…':!rows.length?'Sin precios disponibles en '+island+'.':scanCode?'Código sin coincidencias. Algunas tiendas no facilitan códigos de barras. <button class="secondary" id="byName">Buscar por nombre</button>':store!=='all'&&!rows.some(r=>r.retailer===store)?'Todavía no hay datos verificados de '+labels[store]+' para Gran Canaria.':'No hay coincidencias en los datos disponibles. Prueba otro término o categoría.')+'</div>';$('more').hidden=filtered.length<=limit;for(const img of $('products').querySelectorAll('img')){const fallback=()=>{let span=document.createElement('span');span.className='placeholder';span.textContent='Sin foto';img.parentElement.disabled=true;img.replaceWith(span)};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback()}}
 const purchased=new Set();
+function restorePurchased(){
+  purchased.clear();
 try{
-  const saved=JSON.parse(localStorage.getItem('papas-purchased')||'[]');
+  const saved=JSON.parse(localStorage.getItem(islandKey('papas-purchased'))||'[]');
   if(Array.isArray(saved))saved.forEach(id=>purchased.add(id));
 }catch{}
+}
 function savePurchased(){
-  try{localStorage.setItem('papas-purchased',JSON.stringify([...purchased]))}
+  try{localStorage.setItem(islandKey('papas-purchased'),JSON.stringify([...purchased]))}
   catch{$('feedback').textContent='Las marcas solo se guardarán durante esta visita.'}
 }
 $('cartlist').addEventListener('change',event=>{
@@ -380,7 +461,7 @@ function renderComparison(message=''){
       +(spread?' Diferencia entre el precio más bajo y el más alto: '+money(spread)+perItem+'.':'')
     :'Pulsa «Ver otros precios» en un producto para buscarlo en otras tiendas.');
   renderSuggestions(comparisonAnchor??picked[0]);
-  if(!message&&picked.length===1)$('compareStatus').textContent=$('compareSuggestions').hidden?'Sin coincidencias en otras tiendas. Prueba a buscar por nombre.':'Comprueba el formato antes de guardar.';
+  if(!message&&picked.length===1)$('compareStatus').textContent=$('compareSuggestions').hidden?(island==='Tenerife'?'Por ahora solo hay precios de una cadena en Tenerife.':'Sin coincidencias en otras tiendas. Prueba a buscar por nombre.'):'Comprueba el formato antes de guardar.';
   $('compareRows').innerHTML=picked.map(row=>{
     const ref=positive(row.reference_price_eur)&&row.reference_format
       ?number.format(Number(row.reference_price_eur))+' €/'+String(row.reference_format).toLowerCase():'—';
@@ -396,7 +477,7 @@ function renderComparison(message=''){
 if('serviceWorker' in navigator&&location.protocol==='https:'&&!LOCAL){
   navigator.serviceWorker.register('./photos.js').catch(()=>{});
 }
-const mobileView=window.matchMedia('(max-width:700px)');
+const mobileView=window.matchMedia('(max-width:850px)');
 let comparedFrom=null;
 
 function preference(key,fallback){
@@ -412,7 +493,7 @@ $('simpleMode').onchange=()=>{
   setPreference('papas-simple',$('simpleMode').checked?'yes':'no');
 };
 const guideSteps=[
-  ['Busca un producto','Escribe su nombre, pulsa Hablar o escanea el código de barras. Prueba con «leche».'],
+  ['Busca un producto','Elige la isla. Escribe el nombre, pulsa Hablar o escanea el código de barras. Prueba con «leche».'],
   ['Compara precios','Toca Ver otros precios. Comprueba el tamaño y la variedad antes de elegir una oferta.'],
   ['Guárdalo para después','Pulsa Guardar y abre Cesta. Marca cada producto al comprarlo o comparte la lista por WhatsApp.']
 ];
@@ -554,6 +635,7 @@ $('searchForm').addEventListener('submit',event=>{
 $('mobileFilters').onclick=()=>{
   const toggle=$('mobileFilters');
   toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'));
+  toggle.lastElementChild.textContent=toggle.getAttribute('aria-expanded')==='true'?'⌃':'⌄';
 };
 $('mobileSearch').onclick=()=>$('q').focus();
 $('mobileCompare').onclick=()=>{
@@ -606,7 +688,7 @@ if(b.dataset.add&&b.textContent.startsWith('Guardar')){
 });
 $('clear').onclick=()=>{basket={};purchased.clear();savePurchased();save();renderCart()};$('cartJump').onclick=()=>$('cart').scrollIntoView({behavior:'smooth',block:'start'});
 function shoppingText(){
-  const lines=['Mi compra'];
+  const lines=['Mi compra · '+island];
   for(const retailer of Object.keys(labels)){
     const items=rows.filter(row=>row.retailer===retailer&&basket[identity(row)]);
     if(!items.length)continue;
@@ -623,16 +705,76 @@ $('copy').onclick=async()=>{
   catch{$('feedback').textContent=shoppingText()}
 };
 $('shareList').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent(shoppingText()),'_blank','noopener,noreferrer');
-(async()=>{let retailers=Object.keys(labels);let results=await Promise.allSettled(retailers.map(load));for(let i=0;i<results.length;i++){let x=results[i],retailer=retailers[i];if(x.status==='fulfilled'){rows.push(...x.value.rows);let d=x.value.data;coverage.push({name:labels[retailer],complete:d.complete_catalogue===true,fetched:d.report?.categories_fetched??(d.report?.category_counts?Object.keys(d.report.category_counts).length:null),discovered:d.report?.categories_discovered??(d.report?.all_intermediate_requested?Object.keys(d.report.category_counts||{}).length:null),rejected:new Set((d.report?.rejected_rows||[]).map(r=>r.sku)).size});$(coverageIds[retailer]).textContent=x.value.rows.length+' referencias · '+(d.report?.all_intermediate_requested?'recorrido de categorías realizado; cobertura de surtido no garantizada':d.complete_catalogue?'catálogo capturado':'muestra parcial')+' · '+String(d.scope||'')+' · '+String(d.captured_on||'');}else{errors.push(labels[retailer]);$(coverageIds[retailer]).textContent='Sin catálogo disponible.'}}
+let islandRequest=0;
+async function switchIsland(area){
+  const requestId=++islandRequest;
+  island=area;
+  if(!LOCAL)setPreference('papas-island',area);
+  $('cart').querySelector('h2').textContent='Mi lista · '+area;
+  for(const button of document.querySelectorAll('[data-island]')){
+    button.setAttribute('aria-pressed',String(button.dataset.island===area));
+    button.disabled=LOCAL;
+  }
+  loading=true;
+  store='all';
+  rows=[];
+  basket={};
+  errors=[];
+  coverage=[];
+  limit=48;
+  searchIndex.clear();
+  comparisonProfiles.clear();
+  comparison.clear();
+  comparisonAnchor=null;
+  comparedFrom=null;
+  renderComparison();
+  $('comparar').hidden=location.hash!=='#comparar';
+  $('feedback').textContent='';
+  $('saveNotice').textContent='';
+  $('searchMessage').textContent='';
+  $('cat').value='';
+  $('mobileFilters').setAttribute('aria-expanded','false');
+  $('mobileFilters').lastElementChild.textContent='⌄';
+  for(const button of document.querySelectorAll('[data-store]')){
+    button.hidden=button.dataset.store!=='all';
+    button.classList.toggle('active',!button.hidden);
+    button.setAttribute('aria-pressed',String(!button.hidden));
+  }
+  $('status').textContent='Cargando precios de '+area+'…';
+  $('mcRefreshStatus').hidden=area==='Tenerife';
+  for(const retailer of Object.keys(labels)){
+    const section=$(coverageIds[retailer]);
+    section.closest('article').hidden=area==='Tenerife'&&retailer!=='mercadona';
+    section.textContent='Consultando precios…';
+  }
+  refreshCats();
+  render();
+  const retailers=area==='Tenerife'?['mercadona']:Object.keys(labels);
+  const results=await Promise.allSettled(retailers.map(retailer=>load(retailer,area)));
+  if(requestId!==islandRequest)return;
+  for(let i=0;i<results.length;i++){let x=results[i],retailer=retailers[i];if(x.status==='fulfilled'){rows.push(...x.value.rows);let d=x.value.data;coverage.push({name:labels[retailer],complete:d.complete_catalogue===true,fetched:d.report?.categories_fetched??(d.report?.category_counts?Object.keys(d.report.category_counts).length:null),discovered:d.report?.categories_discovered??(d.report?.all_intermediate_requested?Object.keys(d.report.category_counts||{}).length:null),rejected:new Set((d.report?.rejected_rows||[]).map(r=>r.sku)).size});$(coverageIds[retailer]).textContent=x.value.rows.length+' referencias · '+(d.report?.all_intermediate_requested?'recorrido de categorías realizado; cobertura de surtido no garantizada':d.complete_catalogue?'catálogo capturado':'muestra parcial')+' · '+String(d.scope||'')+' · '+String(d.captured_on||'');}else{errors.push(labels[retailer]);$(coverageIds[retailer]).textContent='Sin catálogo disponible.'}}
 loading=false;for(const r of rows)searchIndex.set(identity(r),normalizeSearch([r.name,r.sku,...categoryLabels(r),fmt(r),...(/energ[eé]tic|isot[oó]nic/i.test(r.category.join(' '))?['energy','energética','energético','bebidas','refrescos']:[])].join(' ')));const counts=new Map();
 for(const row of rows)counts.set(row.retailer,(counts.get(row.retailer)||0)+1);
 for(const badge of document.querySelectorAll('[data-count]')){
   const retailer=badge.dataset.count;
   badge.textContent=retailer==='all'?number.format(rows.length):counts.has(retailer)?number.format(counts.get(retailer)):'Sin datos';
   const flyer=document.querySelector('[data-flyer="'+retailer+'"]');
-  if(flyer){flyer.hidden=counts.has(retailer);badge.parentElement.hidden=!counts.has(retailer)}
+  if(flyer)flyer.hidden=counts.has(retailer);
+  badge.parentElement.hidden=retailer!=='all'&&!counts.has(retailer);
 }
 $('flyerLinks').hidden=!$('flyerLinks').querySelector('a:not([hidden])');
 $('status').textContent=rows.length?(LOCAL?'Captura local · ':'')+'Precios observados por tienda y zona. El envío no está incluido.':'No se han podido cargar los catálogos. Consulta la cobertura y las fuentes.';
-restore();refreshCats();render();if(!LOCAL){try{let response=await fetch('data/mercadona-refresh-status.json',{cache:'no-cache'});if(!response.ok)throw Error('Sin estado');let state=await response.json();$('mcRefreshStatus').textContent=state.blocked?'Actualización pausada por restricción de acceso. Se conserva la última captura.':state.outcome==='failed'?'Último intento fallido: '+String(state.last_attempt||'')+'. Se conserva la última captura.':state.last_success?'Última actualización correcta: '+String(state.last_success)+'. Próxima consulta diaria a las 06:21 UTC.':'Actualización diaria a las 06:21 UTC; primera ejecución pendiente.'}catch{$('mcRefreshStatus').textContent='Actualización diaria prevista a las 06:21 UTC; estado no disponible.'}try{let response=await fetch('data/hiperdino-refresh-status.json',{cache:'no-cache'});if(!response.ok)throw Error('Sin estado');let state=await response.json();$('hdRefreshStatus').textContent=state.blocked?'Consultas pausadas por restricción de acceso; última captura conservada.':state.outcome==='failed'?'Último intento fallido: '+String(state.last_attempt||'')+'. Última captura conservada.':state.last_success?'Última actualización registrada: '+String(state.last_success)+'. Consulta diaria programada.':'Actualización diaria programada.'}catch{$('hdRefreshStatus').textContent='Actualización diaria programada; primera ejecución automática pendiente.'}}})();
+if(area==='Tenerife')$('status').textContent=rows.length?'Santa Cruz de Tenerife · CP 38001 · Solo Mercadona. Para comparar entre tiendas hacen falta más catálogos locales.':'Aún no hay precios verificados para Tenerife.';
+restorePurchased();restore();refreshCats();render();if(!LOCAL&&area==='Gran Canaria'){try{let response=await fetch('data/mercadona-refresh-status.json',{cache:'no-cache'});if(!response.ok)throw Error('Sin estado');let state=await response.json();$('mcRefreshStatus').textContent=state.blocked?'Actualización pausada por restricción de acceso. Se conserva la última captura.':state.outcome==='failed'?'Último intento fallido: '+String(state.last_attempt||'')+'. Se conserva la última captura.':state.last_success?'Última actualización correcta: '+String(state.last_success)+'. Próxima consulta diaria a las 06:21 UTC.':'Actualización diaria a las 06:21 UTC; primera ejecución pendiente.'}catch{$('mcRefreshStatus').textContent='Actualización diaria prevista a las 06:21 UTC; estado no disponible.'}try{let response=await fetch('data/hiperdino-refresh-status.json',{cache:'no-cache'});if(!response.ok)throw Error('Sin estado');let state=await response.json();$('hdRefreshStatus').textContent=state.blocked?'Consultas pausadas por restricción de acceso; última captura conservada.':state.outcome==='failed'?'Último intento fallido: '+String(state.last_attempt||'')+'. Última captura conservada.':state.last_success?'Última actualización registrada: '+String(state.last_success)+'. Consulta diaria programada.':'Actualización diaria programada.'}catch{$('hdRefreshStatus').textContent='Actualización diaria programada; primera ejecución automática pendiente.'}}}
+for(const button of document.querySelectorAll('[data-island]')){
+  button.onclick=()=>{if(button.dataset.island!==island)switchIsland(button.dataset.island)};
+}
+function adaptKeyboard(){
+  const keyboardOpen=document.activeElement===$('q')&&window.visualViewport&&window.innerHeight-window.visualViewport.height>120;
+  document.body.classList.toggle('typing',Boolean(keyboardOpen));
+}
+window.visualViewport?.addEventListener('resize',adaptKeyboard);
+$('q').addEventListener('focus',adaptKeyboard);
+$('q').addEventListener('blur',()=>document.body.classList.remove('typing'));
+switchIsland(island);
 </script></body></html>
