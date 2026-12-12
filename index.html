@@ -288,7 +288,8 @@ function indexOffers(){
   groupedOffers.clear();
   const buckets=new Map();
   for(const row of rows){
-    if(!eligible(row)||row.approx_size||row.measure_unit==='KG')continue;
+    // Separar los precios observados de los artículos que admite la cesta.
+    if(stale(row)||row.approx_size||row.measure_unit==='KG'||(!eligible(row)&&row.retailer!=='spar-gc'))continue;
     const {code,name,format}=comparisonProfile(row);
     const keys=[];
     if(code)keys.push('code:'+code);
@@ -314,13 +315,13 @@ function indexOffers(){
 function offerSummary(best,list){
   if(!list)return '';
   const possible=list.some(r=>!comparisonProfile(r).code);
-  return '<div class="other-prices"><strong>'+(possible?'Posible coincidencia · revisa el envase':'Mismo código de barras')+'</strong>'+
+  return '<div class="other-prices">'+(list.some(r=>!eligible(r))?'<div>Precios observados · disponibilidad sin confirmar</div>':'')+'<strong>'+(possible?'Posible coincidencia · revisa el envase':'Mismo código de barras')+'</strong>'+
     list.slice(1).map(r=>{
       const delta=cents(r)-cents(best);
       return '<details><summary>'+esc(labels[r.retailer])+' · '+money(cents(r))+'<br><b>'+
         (delta?money(delta)+' menos en '+esc(labels[best.retailer]):'Mismo precio')+'</b></summary>'+
         esc(r.name)+' · '+esc(r.date)+' · CP '+esc(r.postcode)+'<br><a href="'+esc(href(r))+'" target="_blank" rel="noopener noreferrer">Fuente del precio</a> '+
-        '<button class="secondary" data-add="'+esc(identity(r))+'">Guardar en '+esc(labels[r.retailer])+'</button></details>';
+        (eligible(r)?'<button class="secondary" data-add="'+esc(identity(r))+'">Guardar en '+esc(labels[r.retailer])+'</button>':'<p>Solo consulta. No se puede guardar en la cesta.</p>')+'</details>';
     }).join('')+'</div>';
 }
 function productCard(r,offers){let img=href(r,true),ref=positive(r.reference_price_eur)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:3}).format(Number(r.reference_price_eur))+' €/'+esc(r.reference_format):'',old=positive(r.previous_price_eur)&&Number(r.previous_price_eur)>Number(r.price_eur)?'<del>'+money(Math.round(Number(r.previous_price_eur)*100))+'</del>':'';return '<article class="product" data-retailer="'+esc(r.retailer)+'"><button type="button" class="photo" aria-label="Ampliar foto de '+esc(r.name)+'" '+(img?'':'disabled')+'>'+(img?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(img)+'" alt="'+esc(r.name)+'">':'<span class="placeholder">Sin foto</span>')+'</button><div class="chain">'+labels[r.retailer]+' · '+(r.channel==='flyer'?'Folleto · ':'')+esc(catName(r))+'</div><div class="name">'+esc(r.name)+'</div><div class="format">'+esc(fmt(r))+'</div><div class="price">'+old+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?'':r.approx_size?'≈ ':'')+money(cents(r))+(r.retailer==='hiperdino'&&r.measure_unit==='KG'?' / kg':'')+'</div><div class="reference">'+ref+'</div>'+(r.promotion_description?'<div class="small">'+esc(r.promotion_description)+'</div>':'')+'<div class="small">'+esc(r.date)+' · CP '+esc(r.postcode)+(r.channel==='flyer'?' · Hasta '+esc(r.valid_until):'')+(stale(r)?' · <span class="tag">Caducado</span>':'')+'</div>'+offerSummary(r,offers)+'<div class="foot"><a href="'+esc(href(r))+'" target="_blank" rel="noopener noreferrer">Fuente del precio</a><button class="primary" data-add="'+identity(r)+'" '+(eligible(r)?'':'disabled')+'>Guardar</button><button type="button" class="secondary" data-compare="'+identity(r)+'">Ver otros precios</button></div></article>'}
