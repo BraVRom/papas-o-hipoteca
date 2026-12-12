@@ -34,9 +34,9 @@ def bounded_request(call, limit=MAX_REQUESTS):
 
 def request(path, body=None):
     if body is not None:
-        if path != 'postal-codes/actions/change-pc/' or body not in [{'new_postal_code': cp} for cp in ZONES]:
+        if path != 'postal-codes/actions/change-pc/' or body not in [{'new_postal_code': cp} for cp in (*ZONES, "38001")]:
             raise ValueError('Unexpected postcode operation')
-    elif not re.fullmatch(r'categories/(?:[0-9]+/)?\?wh=(?:4701|3544)', path):
+    elif not re.fullmatch(r'categories/(?:[0-9]+/)?\?wh=[0-9]{4}', path) or path.split('=')[-1] not in ZONES.values():
         raise ValueError('Unexpected catalogue route')
     req = urllib.request.Request(BASE + path,
         data=json.dumps(body).encode("utf-8") if body is not None else None,

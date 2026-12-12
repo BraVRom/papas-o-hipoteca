@@ -38,6 +38,10 @@ jobs:
         if: github.event_name == 'schedule'
         continue-on-error: true
         run: python scripts/refresh_hiperdino_daily.py
+      - name: Actualizar Mercadona en Santa Cruz de Tenerife
+        if: github.event_name == 'schedule' || hashFiles('data/mercadona-tenerife-catalog.json') == ''
+        continue-on-error: true
+        run: python scripts/refresh_tenerife.py
       - id: discover
         continue-on-error: true
         run: python scripts/discover_prices.py
@@ -61,7 +65,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/status.json data/mercadona-catalog.json
           if [ -f data/mercadona-refresh-status.json ]; then git add data/mercadona-refresh-status.json; fi
-          for f in data/feed.json data/public-observations.json data/hiperdino-catalog.json data/hiperdino-refresh-status.json; do
+          for f in data/mercadona-tenerife-catalog.json data/feed.json data/public-observations.json data/hiperdino-catalog.json data/hiperdino-refresh-status.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           git diff --cached --quiet || git commit -m 'data: actualizar observaciones y estado'
@@ -106,7 +110,7 @@ jobs:
           cp index.html advanced.html photos.js _site/
           cp status/index.html _site/status/
           cp data/official-statistics.json data/status.json data/mercadona-catalog.json _site/data/
-          for f in data/feed.json data/public-observations.json data/hiperdino-catalog.json data/spar-gc-catalog.json data/lidl-catalog.json data/aldi-catalog.json data/mercadona-refresh-status.json data/hiperdino-refresh-status.json; do
+          for f in data/mercadona-tenerife-catalog.json data/feed.json data/public-observations.json data/hiperdino-catalog.json data/spar-gc-catalog.json data/lidl-catalog.json data/aldi-catalog.json data/mercadona-refresh-status.json data/hiperdino-refresh-status.json; do
             if [ -f "$f" ]; then cp "$f" _site/data/; fi
           done
           if [ -f data/spar-gc-catalog.json.gz ]; then

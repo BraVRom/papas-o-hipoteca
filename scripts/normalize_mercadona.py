@@ -57,7 +57,7 @@ def normalize(category, postcode, warehouse, observed_date):
                     image = None
             row = {
                 "retailer": "mercadona", "channel": "online",
-                "postcode": postcode, "zone_id": warehouse, "island": "Gran Canaria",
+                "postcode": postcode, "zone_id": warehouse, "island": "Tenerife" if postcode == "38001" else "Gran Canaria",
                 "date": date.isoformat(), "sku": sku,
                 "name": clean_text(p["display_name"]), "category": list(path),
                 "price_eur": decimal(info["unit_price"]),
