@@ -11,7 +11,7 @@ header{background:#101f36;color:white}
 .inside{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
 .brand,nav a{color:white;text-decoration:none}.brand{font-size:clamp(1.0625rem,2.1vw,1.375rem);font-weight:850;display:flex;align-items:center;gap:9px;white-space:nowrap}
 .brand-mark{display:block;width:38px;height:38px;flex:none;border-radius:11px;box-shadow:0 2px 8px #0002}
-.brand{letter-spacing:-.025em}
+.brand{letter-spacing:-.025em}.brand-copy{display:grid;gap:3px;line-height:1.05}.brand-copy strong{font-size:1em}.brand-copy small{font-size:.68rem;letter-spacing:.015em;color:#d4deed;font-weight:550}
 header{box-shadow:0 2px 14px #10263c18}
 nav a[aria-current=page]{color:#ffdc81}
 .logo{display:grid;place-items:center;background:#ffdc81;color:var(--ink);width:36px;height:36px;border-radius:11px}
@@ -22,9 +22,9 @@ nav a:hover{text-decoration:underline}
 .secondary,.qty button,.product a{background:#eef2fa;color:var(--ink);text-decoration:none}
 #cartJump{background:#ffdc81;color:#17263a;white-space:nowrap}
 main{padding-block:26px 40px}
-.hero{background:#dce7ff;border:1px solid #ceddfa;border-radius:24px;padding:clamp(22px,4vw,48px);display:grid;grid-template-columns:1fr minmax(270px,.8fr);gap:24px;align-items:end}
+.hero{background:#dce7ff;border:1px solid #ceddfa;border-radius:24px;padding:clamp(22px,4vw,48px);display:grid;grid-template-columns:1fr minmax(270px,.8fr);gap:24px;align-items:center;min-height:270px}
 .area{font-size:0.875rem;font-weight:750;color:#234579}
-h1{font-size:clamp(2.0625rem,4.2vw,3.9375rem);letter-spacing:-.055em;line-height:1.04;margin:7px 0 0}
+.hero-kicker{font-size:.75rem;font-weight:850;letter-spacing:.11em;color:#234579;margin-bottom:10px}h1{font-size:clamp(2.0625rem,4.2vw,3.9375rem);letter-spacing:-.055em;line-height:1.04;margin:7px 0 0}
 .hero p{margin:10px 0 0;color:#344a67}
 .search label,.filters label{display:block;font-weight:750;margin:0 0 5px}
 input,select{width:100%;min-width:0;border:1px solid #bac7d9;background:#fff;color:var(--ink);border-radius:10px;padding:11px 12px}
@@ -70,9 +70,9 @@ footer{border-top:1px solid var(--line);margin-top:25px;padding-top:16px}
 .mobile-nav,.mobile-filters,.mobile-search-submit,.compare-back{display:none}
 @media(max-width:53.125em){
  body{padding-bottom:calc(79px + env(safe-area-inset-bottom))}
- header .inside{min-height:54px;padding-block:6px;flex-wrap:nowrap}
+ header .inside{min-height:60px;padding-block:6px;flex-wrap:nowrap}
  header nav{display:none}
- .brand{font-size:1.125rem}.brand-mark{width:34px;height:34px}
+ .brand{font-size:1.0625rem}.brand-mark{width:38px;height:38px}.brand-copy small{font-size:.6rem}
  main{padding-block:12px 20px}
  .hero{grid-template-columns:1fr;padding:16px;gap:12px;border-radius:16px}
  .hero h1{font-size:2rem}.hero p{font-size:0.875rem}.area{font-size:0.75rem}
@@ -279,9 +279,9 @@ dialog{overflow:auto}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav a,footer a,.coverage a,.flyer-links a,.sources summary{display:inline-block;min-height:24px}
 </style></head>
-<body><header><div class="inside"><a class="brand" href="./"><img class="brand-mark" src="assets/logo.svg" alt="" width="38" height="38">Papas o Hipoteca</a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
+<body><header><div class="inside"><a class="brand" href="./" aria-label="Papas o Hipoteca, inicio"><img class="brand-mark" src="assets/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>Papas o Hipoteca</strong><small>Precios de supermercados en Canarias</small></span></a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
 <main><div class="easy-tools"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="largePrint" aria-pressed="false">Letra grande</button><button class="secondary" id="help">Ayuda</button></div>
-<section class="hero" aria-labelledby="page-title"><div><h1 id="page-title">¿Qué quieres comprar?</h1><p>Escribe lo que tienes delante y mira cuánto cuesta en otros supermercados.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
+<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><div class="hero-kicker">COMPARA TU COMPRA EN CANARIAS</div><h1 id="page-title">¿Qué quieres comprar?</h1><p>Escribe lo que tienes delante y mira cuánto cuesta en otros supermercados.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
 <div class="quick-actions"><button type="button" class="secondary" id="voice">Hablar</button><button type="button" class="secondary" id="scan">Escanear código</button></div>
 <div class="search-message" role="status" id="searchMessage"></div></form></section>
 <section class="compare-panel" id="comparar" aria-labelledby="compareTitle" hidden>
