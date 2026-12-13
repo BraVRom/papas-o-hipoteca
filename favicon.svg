@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+<title id="title">Papas o Hipoteca</title><desc id="desc">Una papa sonriente dentro de una cesta azul con una etiqueta amarilla de precio.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#173f35"/><stop offset="1" stop-color="#10263c"/></linearGradient><linearGradient id="potato" x2=".8" y2="1"><stop stop-color="#ffe4a0"/><stop offset="1" stop-color="#d89a4e"/></linearGradient></defs>
+<rect x="8" y="8" width="204" height="204" rx="54" fill="url(#bg)"/>
+<path d="M43 101c5-18 25-27 53-26l33 2c28 2 47 19 47 45v30c0 11-9 20-20 20H64c-12 0-22-9-22-21z" fill="#ffda74"/>
+<path d="M55 114c1-26 20-47 47-49l22-1c30-1 48 20 47 49-1 24-19 41-47 42l-23 1c-29 1-47-16-46-42z" fill="url(#potato)" stroke="#b87738" stroke-width="4"/>
+<ellipse cx="92" cy="111" rx="5" ry="7" fill="#18372e"/><ellipse cx="131" cy="109" rx="5" ry="7" fill="#18372e"/>
+<path d="M98 128c8 9 19 9 27-1" fill="none" stroke="#18372e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="72" cy="94" r="3" fill="#bb7c3e"/><circle cx="148" cy="132" r="3" fill="#bb7c3e"/><circle cx="112" cy="82" r="2.5" fill="#bb7c3e"/>
+<path d="M32 81h39" stroke="#ffda74" stroke-width="7" stroke-linecap="round"/><path d="M159 68h28" stroke="#ffda74" stroke-width="7" stroke-linecap="round"/>
+</svg>
