@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-labelledby="t d">
+<title id="t">Cómo ayuda Papas o Hipoteca a comparar la compra</title><desc id="d">Esquema ilustrativo del flujo: buscar un producto, revisar precios por tienda y zona, y guardarlo en la cesta.</desc>
+<rect width="1200" height="510" rx="28" fill="#f3f6fb"/>
+<text x="60" y="58" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#456">UN FLUJO SENCILLO PARA COMPRAR MEJOR</text>
+<g font-family="system-ui,sans-serif">
+<rect x="52" y="88" width="320" height="362" rx="24" fill="#fff" stroke="#dce4ef" stroke-width="2"/>
+<rect x="52" y="88" width="320" height="51" rx="24" fill="#11253d"/><path d="M52 115h320v24H52" fill="#11253d"/>
+<circle cx="80" cy="113" r="11" fill="#ffdc81"/><text x="102" y="120" font-size="16" font-weight="700" fill="#fff">Papas o Hipoteca</text>
+<text x="76" y="174" font-size="24" font-weight="800" fill="#17263a">¿Qué quieres comprar?</text>
+<rect x="76" y="194" width="272" height="58" rx="13" fill="#eaf0ff"/><text x="94" y="230" font-size="18" fill="#536176">Coca-Cola 33 cl</text>
+<rect x="76" y="270" width="272" height="54" rx="12" fill="#1748d8"/><text x="162" y="304" font-size="18" font-weight="700" fill="#fff">Buscar producto</text>
+<text x="76" y="367" font-size="16" fill="#546275">Buscar por nombre, marca</text><text x="76" y="393" font-size="16" fill="#546275">o formato, desde el móvil.</text>
+<path d="M395 268h72" stroke="#9eacc1" stroke-width="4" stroke-linecap="round"/><path d="m454 254 15 14-15 14" fill="none" stroke="#9eacc1" stroke-width="4"/>
+<rect x="490" y="88" width="320" height="362" rx="24" fill="#fff" stroke="#dce4ef" stroke-width="2"/>
+<text x="518" y="133" font-size="21" font-weight="800" fill="#17263a">Precios observados</text>
+<rect x="514" y="158" width="272" height="105" rx="15" fill="#f7f8fb" stroke="#e0e5ed"/>
+<rect x="530" y="177" width="52" height="62" rx="8" fill="#e5edff"/><text x="594" y="190" font-size="15" font-weight="700" fill="#21344c">Mercadona · 35001</text><text x="594" y="224" font-size="24" font-weight="800" fill="#17263a">1,20 €</text>
+<rect x="514" y="278" width="272" height="105" rx="15" fill="#f7f8fb" stroke="#e0e5ed"/>
+<rect x="530" y="297" width="52" height="62" rx="8" fill="#e5edff"/><text x="594" y="310" font-size="15" font-weight="700" fill="#21344c">HiperDino · 35010</text><text x="594" y="344" font-size="24" font-weight="800" fill="#17263a">1,35 €</text>
+<text x="518" y="416" font-size="14" fill="#657186">La zona y la fecha acompañan al precio.</text>
+<path d="M833 268h72" stroke="#9eacc1" stroke-width="4" stroke-linecap="round"/><path d="m892 254 15 14-15 14" fill="none" stroke="#9eacc1" stroke-width="4"/>
+<rect x="928" y="88" width="220" height="362" rx="24" fill="#fff" stroke="#dce4ef" stroke-width="2"/>
+<text x="954" y="133" font-size="21" font-weight="800" fill="#17263a">Tu cesta</text>
+<circle cx="965" cy="184" r="11" fill="#eaf0ff" stroke="#1748d8" stroke-width="2"/><path d="m960 184 4 4 7-9" fill="none" stroke="#1748d8" stroke-width="2"/><text x="987" y="190" font-size="16" fill="#26394f">Coca-Cola</text>
+<circle cx="965" cy="226" r="11" fill="#fff" stroke="#9caabd" stroke-width="2"/><text x="987" y="232" font-size="16" fill="#26394f">Leche</text>
+<circle cx="965" cy="268" r="11" fill="#fff" stroke="#9caabd" stroke-width="2"/><text x="987" y="274" font-size="16" fill="#26394f">Pan</text>
+<path d="M952 315h172" stroke="#e2e7ee" stroke-width="2"/><text x="952" y="350" font-size="15" fill="#5a677b">Lista guardada</text><text x="952" y="378" font-size="15" fill="#5a677b">para tu compra.</text>
+<rect x="952" y="400" width="172" height="32" rx="9" fill="#ffdc81"/><text x="981" y="421" font-size="14" font-weight="700" fill="#17263a">Marcar al comprar</text>
+</g></svg>
