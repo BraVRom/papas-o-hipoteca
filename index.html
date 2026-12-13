@@ -110,7 +110,7 @@ footer{border-top:1px solid var(--line);margin-top:25px;padding-top:16px}
 .cart-store{margin-top:12px}.cart-store h3{font-size:0.875rem;margin:0;padding:7px 8px;background:#edf2fa;border-radius:8px;display:flex;justify-content:space-between;gap:8px}
 .suggestion-actions{display:flex;flex-wrap:wrap;gap:6px}.suggestion-actions button{font-size:0.8125rem}.save-notice{position:fixed;right:14px;bottom:14px;z-index:21;max-width:calc(100% - 28px);padding:10px 14px;background:#101f36;color:white;border-radius:10px}.save-notice:empty{display:none}
 @media(max-width:53.125em){.quick-searches{margin:8px 0 0;padding:3px 0}.trust-note{font-size:.8125rem;padding:8px 10px}.save-notice{bottom:calc(68px + env(safe-area-inset-bottom))}.compare-suggestions li{display:block}.suggestion-actions{margin-top:7px}.product .foot [data-compare]{font-size:0.8125rem}}
-.best-deal{background:#e2f5e9;border:1px solid #a6dcb9;color:#14482d;border-radius:14px;padding:14px;margin:12px 0;overflow-wrap:anywhere}.basket-savings{display:grid;gap:5px;margin:12px 0;padding:14px;border:1px solid #a6dcb9;border-radius:14px;background:#e2f5e9;color:#14482d}.basket-savings strong{font-size:1.2rem}.deal-badge{align-self:flex-start;margin:3px 0;padding:5px 8px;border-radius:8px;background:#e2f5e9;color:#14482d;font-size:.8rem;font-weight:800}.report-match{font-size:.875rem;font-weight:700}
+.best-deal{background:#e2f5e9;border:1px solid #a6dcb9;color:#14482d;border-radius:14px;padding:14px;margin:12px 0;overflow-wrap:anywhere}.basket-savings{display:grid;gap:5px;margin:12px 0;padding:14px;border:1px solid #a6dcb9;border-radius:14px;background:#e2f5e9;color:#14482d}.basket-savings strong{font-size:1.2rem}.deal-badge{align-self:flex-start;margin:3px 0;padding:5px 8px;border-radius:8px;background:#e2f5e9;color:#14482d;font-size:.8rem;font-weight:800}.report-match{font-size:.875rem;font-weight:700}.trust-note{position:sticky;top:0;z-index:5}.basket-travel{margin:8px 0 12px;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff}.basket-travel summary{cursor:pointer;min-height:44px;font-weight:750}.basket-travel label{display:block;font-weight:700;margin:5px 0}.basket-travel input{max-width:180px}
 .best-deal strong,.best-deal span{display:block}.best-deal strong{font-size:1.25rem;line-height:1.3}.best-deal span{margin-top:5px}
 .best-deal button{margin-top:10px;min-height:44px;background:#15653e}
 button,input,select{min-height:46px}
@@ -292,7 +292,7 @@ nav a,footer a,.coverage a,.flyer-links a,.sources summary{display:inline-block;
 </section>
 <div class="layout"><aside class="filters" aria-label="Filtros del catálogo"><h2>Supermercados</h2><button type="button" class="secondary mobile-filters" id="mobileFilters" aria-expanded="false" aria-controls="filterContent"><span id="mobileFilterLabel">Filtrar por tienda o categoría</span><span aria-hidden="true">⌄</span></button><div class="filter-content" id="filterContent"><div class="storetabs" aria-label="Supermercados"><button data-store="all" class="active" aria-pressed="true"><span>Todos</span><span class="store-count" data-count="all"></span></button><button data-store="mercadona" aria-pressed="false"><span>Mercadona</span><span class="store-count" data-count="mercadona"></span></button><button data-store="hiperdino" aria-pressed="false"><span>HiperDino</span><span class="store-count" data-count="hiperdino"></span></button><button data-store="spar-gc" aria-pressed="false"><span>SPAR Gran Canaria</span><span class="store-count" data-count="spar-gc"></span></button><button data-store="lidl" aria-pressed="false" hidden><span>Lidl</span><span class="store-count" data-count="lidl"></span></button><button data-store="aldi" aria-pressed="false" hidden><span>Aldi</span><span class="store-count" data-count="aldi"></span></button></div><div class="flyer-links" id="flyerLinks"><h3>Folletos de Canarias</h3><a data-flyer="lidl" href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Lidl <span>↗</span></a><a data-flyer="aldi" href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Aldi <span>↗</span></a></div><div class="filter-fields"><label class="comparable-filter"><input id="onlyComparable" type="checkbox"> Solo comparables (2+ tiendas)</label><div><label for="cat">Categoría</label><select id="cat"><option value="">Todas</option></select></div><div><label for="sort">Ordenar</label><select id="sort"><option value="name">Comparables primero</option><option value="asc">Precio más bajo</option><option value="desc">Precio más alto</option></select></div><button id="resetFilters" class="secondary" type="button">Limpiar filtros</button></div></div></aside>
 <section aria-labelledby="catalogTitle"><div class="results-head"><h2 id="catalogTitle" tabindex="-1">Todos los supermercados</h2><span class="meta" id="results" role="status"></span></div><p id="trustNote" class="trust-note"><strong>Precios observados, no garantizados;</strong> pueden variar en tienda. El envío no está incluido. ¿Tienes una etiqueta o un ticket? <a href="https://prices.openfoodfacts.org/" target="_blank" rel="noopener noreferrer">Aporta una observación en Open Prices ↗</a></p><p id="status" class="status">Cargando catálogos…</p><div class="cards" id="products"></div><button id="more" class="secondary" hidden>Mostrar más productos</button></section>
-<aside class="cart" id="cart"><div class="carthead"><h2>Mi lista por tienda</h2><button class="secondary" id="clear">Vaciar</button></div><p class="small">Guarda lo que quieres comprar después. Los precios pueden variar según tienda.</p><div id="cartlist" class="cartlist"></div><div id="basketSavings" class="basket-savings" role="status" hidden></div><div class="total"><span>Total</span><strong id="total">0,00 €</strong></div><div class="cartactions"><button id="copy" class="primary">Copiar lista</button><button class="primary" id="shareList">Compartir lista</button></div><p id="feedback" class="small" role="status"></p></aside></div>
+<aside class="cart" id="cart"><div class="carthead"><h2>Mi lista por tienda</h2><button class="secondary" id="clear">Vaciar</button></div><p class="small">Guarda lo que quieres comprar después. Los precios pueden variar según tienda.</p><div id="cartlist" class="cartlist"></div><div id="basketSavings" class="basket-savings" role="status" hidden></div><details id="basketTravel" class="basket-travel" hidden><summary>¿Compensa comprar en dos tiendas?</summary><p>Solo usaré productos con el mismo código de barras. Indica cuánto te costaría el desplazamiento extra.</p><label for="travelCost">Coste extra del viaje (€)</label><input id="travelCost" type="number" min="0" step="0.25" inputmode="decimal" placeholder="Ej. 2,00"><div id="splitDeal" role="status" class="small"></div></details><div class="total"><span>Total</span><strong id="total">0,00 €</strong></div><div class="cartactions"><button id="copy" class="primary">Copiar lista</button><button class="primary" id="shareList">Compartir lista</button></div><p id="feedback" class="small" role="status"></p></aside></div>
 <details class="sources"><summary>Cobertura y fuentes de precios</summary><section class="coverage" aria-label="Cobertura de datos"><article><h3>Mercadona</h3><p id="mcCoverage">Consultando captura…</p><p id="mcRefreshStatus">Actualización diaria programada; consultando estado…</p><a href="https://tienda.mercadona.es/categories/72" target="_blank" rel="noopener noreferrer">Tienda oficial</a></article><article><h3>HiperDino</h3><p id="hdCoverage">Consultando captura de Gran Canaria…</p><p id="hdRefreshStatus">Actualización diaria programada; consultando estado…</p><a href="https://www.hiperdino.es/" target="_blank" rel="noopener noreferrer">Tienda oficial</a> · <a href="status/#catalogos">Ofertas observadas</a></article><article><h3>SPAR Gran Canaria</h3><p id="sparCoverage">Consultando catálogo de SPAR…</p><a href="https://www.spargrancanariaonline.es/products" target="_blank" rel="noopener noreferrer">Catálogo oficial</a></article><article><h3>Lidl</h3><p id="lidlCoverage">Folletos por tienda. Todavía no hay precios de Lidl importados al comparador.</p><a href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Elegir tienda y consultar folleto</a></article><article><h3>Aldi</h3><p id="aldiCoverage">Folleto regional. Todavía no hay precios de Aldi importados al comparador.</p><a href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Consultar folleto de Canarias</a></article></section></details>
 <footer>Proyecto independiente y no comercial, sin afiliación a supermercados. Precios observados de la tienda online de cada cadena; no garantizan stock ni precio en caja. Fotografías de sus respectivos titulares, enlazadas al servidor original. <a href="https://tienda.mercadona.es/legal/terms/es/" target="_blank" rel="noopener noreferrer">Condiciones de Mercadona</a> · <a href="status/">Datos y fuentes</a> · <a href="advanced.html">Comparador avanzado, recetas y presupuesto</a> · <a href="https://github.com/BraVRom/papas-o-hipoteca">Código abierto</a></footer>
 </main>
@@ -526,18 +526,43 @@ function basketSavings(){
     seen.add(code);items.push({row,quantity,byStore});
   }
   if(!items.length)return null;
-  const stores=Object.keys(labels).filter(retailer=>items.every(item=>item.byStore.has(retailer)));
+  const stores=Object.keys(labels).filter(retailer=>items.some(item=>item.byStore.has(retailer)));
   if(stores.length<2)return null;
-  const totals=stores.map(retailer=>({retailer,total:items.reduce((sum,item)=>sum+cents(item.byStore.get(retailer))*item.quantity,0)})).sort((a,b)=>a.total-b.total);
   const selectedTotal=items.reduce((sum,item)=>sum+cents(item.row)*item.quantity,0);
-  const saving=selectedTotal-totals[0].total;
-  return saving>0?{saving,best:totals[0],items,selectedTotal}:null;
+  const single=stores.filter(retailer=>items.every(item=>item.byStore.has(retailer)))
+    .map(retailer=>({retailer,total:items.reduce((sum,item)=>sum+cents(item.byStore.get(retailer))*item.quantity,0)}))
+    .sort((a,b)=>a.total-b.total);
+  if(!single.length)return null;
+  let split=null;
+  for(let i=0;i<stores.length;i++)for(let j=i+1;j<stores.length;j++){
+    const pair=[stores[i],stores[j]],used=new Set();let total=0,complete=true;
+    for(const item of items){
+      const available=pair.map(retailer=>item.byStore.get(retailer)).filter(Boolean);
+      if(!available.length){complete=false;break}
+      available.sort((a,b)=>cents(a)-cents(b));
+      const chosen=available[0];used.add(chosen.retailer);total+=cents(chosen)*item.quantity;
+    }
+    if(complete&&used.size===2&&(!split||total<split.total))split={stores:pair,total};
+  }
+  const saving=selectedTotal-single[0].total;
+  return saving>0?{saving,bestSingle:single[0],items,selectedTotal,bestSplit:split}:null;
 }
 function renderBasketSavings(){
-  const panel=$('basketSavings'),summary=basketSavings();
-  panel.hidden=!summary;
-  if(!summary){panel.innerHTML='';return}
-  panel.innerHTML='<strong>Podrías ahorrar '+money(summary.saving)+' en '+summary.items.length+' productos</strong><span>Comprándolos en '+esc(labels[summary.best.retailer])+' en vez de las tiendas seleccionadas. Mismo código de barras · no incluye envío ni desplazamiento.</span>';
+  const panel=$('basketSavings'),travel=$('basketTravel'),split=$('splitDeal'),summary=basketSavings();
+  panel.hidden=!summary;travel.hidden=!summary;
+  if(!summary){panel.innerHTML='';split.textContent='';return}
+  panel.innerHTML='<strong>Podrías ahorrar '+money(summary.saving)+' en '+summary.items.length+' productos</strong><span>Comprándolos en '+esc(labels[summary.bestSingle.retailer])+' en vez de las tiendas seleccionadas. Mismo código de barras · no incluye envío ni desplazamiento.</span>';
+  const entered=$('travelCost').value.trim(),cost=entered===''?null:Number(entered);
+  const improvement=summary.bestSplit?summary.bestSingle.total-summary.bestSplit.total:0;
+  if(summary.bestSplit&&Number.isFinite(cost)&&cost>=0&&improvement>cost){
+    split.innerHTML='<strong>Repartir sí compensa:</strong> '+esc(labels[summary.bestSplit.stores[0]])+' y '+esc(labels[summary.bestSplit.stores[1]])+' ahorrarían '+money(improvement)+'; descontando '+money(Math.round(cost*100))+' de desplazamiento, quedarían '+money(improvement-Math.round(cost*100))+' de ahorro.';
+  }else if(summary.bestSplit&&entered===''){
+    split.textContent='Hay una combinación en dos tiendas más barata. Indica el coste del viaje para saber si compensa.';
+  }else if(summary.bestSplit){
+    split.textContent='Con ese coste de viaje no compensa repartir la compra.';
+  }else{
+    split.textContent='No hay cobertura exacta suficiente para valorar una compra dividida.';
+  }
 }
 function renderCart(){
   const groups=new Map();
@@ -937,7 +962,7 @@ $('clear').onclick=()=>{basket={};purchased.clear();savePurchased();save();rende
 function shoppingText(){
   const lines=['Mi compra · '+island];
   const saving=basketSavings();
-  if(saving)lines.push('Ahorro potencial: '+money(saving.saving)+' en '+saving.items.length+' productos comparables si los compras en '+labels[saving.best.retailer]+' · '+today()+'.');
+  if(saving)lines.push('Ahorro potencial: '+money(saving.saving)+' en '+saving.items.length+' productos comparables si los compras en '+labels[saving.bestSingle.retailer]+' · '+today()+'.');
   for(const retailer of Object.keys(labels)){
     const items=rows.filter(row=>row.retailer===retailer&&basket[identity(row)]);
     if(!items.length)continue;
@@ -962,13 +987,14 @@ async function createShareImage(summary){
   context.fillStyle='#17263a';context.font='700 38px system-ui';context.fillText('🥔 Papas o Hipoteca',92,126);
   context.font='500 24px system-ui';context.fillStyle='#526074';context.fillText('Compra en '+island+' · '+today(),92,174);
   context.fillStyle='#1748d8';context.font='800 61px system-ui';context.fillText('Podrías ahorrar '+money(summary.saving),92,282);
-  context.fillStyle='#17263a';context.font='700 40px system-ui';context.fillText('En '+labels[summary.best.retailer],92,360);
+  context.fillStyle='#17263a';context.font='700 40px system-ui';context.fillText('En '+labels[summary.bestSingle.retailer],92,360);
   context.fillStyle='#344a67';context.font='500 27px system-ui';context.fillText(summary.items.length+' productos con el mismo código de barras',92,416);
   context.font='500 22px system-ui';context.fillText('Precios observados · sin envío ni desplazamiento',92,488);
   context.fillText('bravrom.github.io/papas-o-hipoteca',92,535);
   const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
   return blob?new File([blob],'papas-o-hipoteca-ahorro.png',{type:'image/png'}):null;
 }
+$('travelCost').addEventListener('input',renderBasketSavings);
 $('shareList').onclick=async()=>{
   const text=shoppingText(),summary=basketSavings();
   if(navigator.share){
