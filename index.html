@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101f36"><title>Papas o Hipoteca · Compra canaria</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101f36"><meta name="description" content="Compara precios observados de supermercados en Gran Canaria y Tenerife. Busca productos y prepara tu cesta."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="favicon.svg"><title>Papas o Hipoteca · Compra canaria</title>
 <style>
 :root{color-scheme:light;--ink:#17263a;--muted:#526074;--blue:#1748d8;--line:#dde3ed;--paper:#fff;--bg:#f4f6fb;--radius:18px}
 *{box-sizing:border-box}
@@ -10,6 +10,10 @@ header{background:#101f36;color:white}
 .inside,main{max-width:1512px;margin:auto;padding-inline:clamp(16px,3vw,48px)}
 .inside{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
 .brand,nav a{color:white;text-decoration:none}.brand{font-size:clamp(1.0625rem,2.1vw,1.375rem);font-weight:850;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.brand-mark{display:block;width:38px;height:38px;flex:none;border-radius:11px;box-shadow:0 2px 8px #0002}
+.brand{letter-spacing:-.025em}
+header{box-shadow:0 2px 14px #10263c18}
+nav a[aria-current=page]{color:#ffdc81}
 .logo{display:grid;place-items:center;background:#ffdc81;color:var(--ink);width:36px;height:36px;border-radius:11px}
 nav{display:flex;align-items:center;gap:clamp(8px,2vw,24px);font-size:0.875rem;flex-wrap:wrap}
 nav a:hover{text-decoration:underline}
@@ -68,7 +72,7 @@ footer{border-top:1px solid var(--line);margin-top:25px;padding-top:16px}
  body{padding-bottom:calc(79px + env(safe-area-inset-bottom))}
  header .inside{min-height:54px;padding-block:6px;flex-wrap:nowrap}
  header nav{display:none}
- .brand{font-size:1.125rem}.logo{width:32px;height:32px}
+ .brand{font-size:1.125rem}.brand-mark{width:34px;height:34px}
  main{padding-block:12px 20px}
  .hero{grid-template-columns:1fr;padding:16px;gap:12px;border-radius:16px}
  .hero h1{font-size:2rem}.hero p{font-size:0.875rem}.area{font-size:0.75rem}
@@ -275,7 +279,7 @@ dialog{overflow:auto}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav a,footer a,.coverage a,.flyer-links a,.sources summary{display:inline-block;min-height:24px}
 </style></head>
-<body><header><div class="inside"><a class="brand" href="./"><span class="logo">🥔</span>Papas o Hipoteca</a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
+<body><header><div class="inside"><a class="brand" href="./"><img class="brand-mark" src="assets/logo.svg" alt="" width="38" height="38">Papas o Hipoteca</a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
 <main><div class="easy-tools"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="largePrint" aria-pressed="false">Letra grande</button><button class="secondary" id="help">Ayuda</button></div>
 <section class="hero" aria-labelledby="page-title"><div><h1 id="page-title">¿Qué quieres comprar?</h1><p>Escribe lo que tienes delante y mira cuánto cuesta en otros supermercados.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
 <div class="quick-actions"><button type="button" class="secondary" id="voice">Hablar</button><button type="button" class="secondary" id="scan">Escanear código</button></div>
