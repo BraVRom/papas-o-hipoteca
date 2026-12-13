@@ -273,6 +273,7 @@ dialog{overflow:auto}
  body:has(.mobile-nav.tight){padding-bottom:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav a,footer a,.coverage a,.flyer-links a,.sources summary{display:inline-block;min-height:24px}
 </style></head>
 <body><header><div class="inside"><a class="brand" href="./"><span class="logo">🥔</span>Papas o Hipoteca</a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
 <main><div class="easy-tools"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="largePrint" aria-pressed="false">Letra grande</button><button class="secondary" id="help">Ayuda</button></div>
@@ -316,6 +317,9 @@ function lookupText(value){
     .replace(/\b(?:papas?|patatas?)\b/g,'papas')
     .replace(/\bdeslactosad[oa]s?\b/g,'sin lactosa')
     .replace(/\b(?:monstrer|monsteer)\b/g,'monster')
+    .replace(/\bkilogramos?\b/g,'kg')
+    .replace(/\bkilos?\b/g,'kg')
+    .replace(/\bgramos?\b/g,'g')
     .replace(/(\d+(?:\.\d+)?)(ml|cl|litros?|l|kg|gr|g)\b/g,(_,n,u)=>{
       const [unit,factor]=packUnits[u];
       return Math.round(Number(n)*factor*1000)/1000+unit;
@@ -325,31 +329,33 @@ function searchTerms(value){
   return lookupText(value).replace(/\bcoca\b/g,'cocacola').split(' ').filter(Boolean);
 }
 const families=[
- ['Mascotas',/mascotas|^perro$|^gato$/],
+ ['Mascotas',/mascotas|^perro$|^gato$|conejo|pajaro/],
  ['Bebé',/^bebe$|^infantil$|panales|biberon|alimentacion infantil|^higiene y cuidado$/],
  ['Hogar y limpieza',/drogueria|hogar|limpie|limpia|detergente|lejia|estropajo|papel higienico|pilas|insecticida|menaje|bazar|jardineria|velas|tiempo libre/],
- ['Higiene y cuidado',/higiene|perfumeria|cuidado|gel y jabon|desodorante|depilacion|afeitado|manicura|perfume|solar|champu|acondicionador|cabello|maquillaje|colorete|labios|ojos|pinceles|fitoterapia|parafarmacia/],
+ ['Higiene y cuidado',/higiene|perfumeria|cuidado|gel y jabon|desodorante|depilacion|afeitado|manicura|perfume|solar|champu|acondicionador|cabello|maquillaje|colorete|labios|ojos|pinceles|fitoterapia|parafarmacia|skincare|martinelia|neceser/],
  ['Congelados y helados',/congelad|helados|^hielo$|tartas y churros/],
  ['Bebidas',/^(bebidas|bodega|agua|refresco|tonica|isotonico|cerveza|tinto|vino|sidra|licores|zumos|naranja$|fruta variada|melocoton y pina|tomate y otros sabores)/],
  ['Fruta y verdura',/^fruta|^verdura|lechuga|hortalizas/],
- ['Pescado y marisco',/^pescado|^marisco|salazones/],
- ['Carne y charcutería',/carne|cerdo|aves y|vacuno|conejo|embutido|hamburguesa|empanados|arreglos|charcuteria|chopped|jamon|bacon|pate y|rebozados/],
- ['Lácteos y huevos',/lacteos|queso|leche|huevos|mantequilla|yogur|bifidus|postres|flan|gelatina/],
+ ['Pescado y marisco',/^pescado|^marisco|salazones|cherne|caballa|mejillon|corvina|lubina|dorada|pulpo|calamar|langostino|almeja/],
+ ['Carne y charcutería',/carne|cerdo|aves y|vacuno|conejo|embutido|hamburguesa|empanados|arreglos|charcuteria|chopped|jamon|bacon|pate y|rebozados|salami|salchichon|anojo|fuet|paleta|nuggets/],
+ ['Lácteos y huevos',/lacteos|queso|leche|huevos|mantequilla|yogur|bifidus|postres|flan|gelatina|mozzarella|nata|requeson|semicurado|curado|kefir/],
  ['Pan y repostería',/^pan|picos|bolleria|tartas|harina|pasteleria/],
  ['Desayuno y café',/cafe|cacao|infusiones|cereales|galletas|mermelada|tortitas/],
- ['Dulces y aperitivos',/dulces navidenos|chocolate|chicle|golosinas|turrones|aperitivo|snack|frutos secos|aceitunas/],
- ['Platos preparados',/platos preparados|pizza|listo para comer|gazpacho/],
- ['Despensa',/alimentacion|alimentos|aceite|azucar|conservas|sopa|caldos|arroz|pasta|legumbres|especias|mayonesa|salsas|tomate|atun|berberechos|gourmet|ecologicos/]
+ ['Dulces y aperitivos',/dulces navidenos|dulces navidenos|chocolate|chicle|golosinas|turrones|aperitivo|snack|frutos secos|aceitunas|calendario de adviento|hojaldrad|pastel|marquesa|almendra|peladilla|pinon|lindor|lindt|ferrero|raffaello|mon cheri|kit ?kat|milka|lacasitos|caja roja|neulas|torta|mantecad/],
+ ['Platos preparados',/platos preparados|pizza|listo para comer|gazpacho|crunchy|churros|bocaditos/],
+ ['Despensa',/alimentacion|alimentos|aceite|azucar|conservas|sopa|caldos|arroz|pasta|legumbres|especias|mayonesa|salsas|tomate|atun|berberechos|gourmet|ecologicos|oregano|comino|pimienta|sal fina|lentejas|macarrones|miel|garbanzo|vinagre|sazonador/]
 ];
 function familyFor(row){
   const [top='',sub='',leaf='']=row.category.map(searchKey);
   let label=top;
   if(top==='otros'&&row.retailer==='mercadona'&&/pajaro|pez|roedor|tortuga/.test(sub))return 'Mascotas';
-  if(/^(ofertas folleto|navidad|la recesta|especial airfryer|viral en redes|gourmet|ecologicos|frescos|alimentacion)$/.test(top))label=sub||top;
+  const byName=()=>families.find(([,pattern])=>pattern.test(lookupText(row.name)))?.[0];
+  if(/^(ofertas folleto|navidad|la recesta|especial airfryer|viral en redes)$/.test(top))label='';
+  else if(/^(gourmet|ecologicos|frescos|alimentacion)$/.test(top))label=sub||top;
   if(top==='charcuteria y quesos'&&/queso/.test(sub))label='queso';
   if(/^(refresco|agua mineral|zumo |bebida energetica|coca.cola |pepsi )/.test(searchKey(row.name)))return 'Bebidas';
   const match=value=>families.find(([,pattern])=>pattern.test(value))?.[0];
-  return match(label)||match(top)||match(leaf)||'Otros';
+  return match(label)||match(top)||match(leaf)||byName()||'Otros';
 }
 function indexSearch(row){
   row.family=familyFor(row);
@@ -358,8 +364,9 @@ function indexSearch(row){
   searchIndex.set(identity(row),{title,extra});
 }
 function containsTerm(text,term){
-  if(/^\d+(?:\.\d+)?(?:ml|g)$/.test(term))return text.split(/[\s×x]+/).includes(term);
-  return text.includes(term);
+  const words=text.split(/[^a-z0-9.]+/).filter(Boolean);
+  if(/^\d+(?:\.\d+)?(?:ml|g|kg|l)$/.test(term))return words.includes(term);
+  return words.some(word=>word.startsWith(term));
 }
 function rankSearch(row,terms){
   const {title,extra}=searchIndex.get(identity(row));
@@ -397,7 +404,14 @@ function unpackHiperdino(d){if(d.schema!==2||d.encoding!=='hiperdino-columns-v1'
 async function load(retailer,area){const file='data/'+retailer+(area==='Tenerife'?'-tenerife':'')+'-catalog.json';let d;if(LOCAL&&retailer==='mercadona'){d=JSON.parse(document.getElementById('private-mercadona-snapshot').textContent)}else{if(LOCAL)throw Error('Sin fuente local');let res=await fetch(file,{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);d=await res.json()}if(retailer==='hiperdino'&&d.schema===2)d=unpackHiperdino(d);if(d.schema!==1||!Array.isArray(d.observations)||!d.observations.length||d.observations.length>30000||!d.observations.every(r=>checked(r,retailer,area,d)))throw Error('Formato o zona incorrectos');let m=new Map();for(let r of d.observations){if(retailer==='spar-gc')r={...r,category_labels:sparCategoryLabels(r,d.categories)};let p=m.get(identity(r));if(p&&p.date===r.date&&p.zone_id===r.zone_id&&JSON.stringify(p)!==JSON.stringify(r))throw Error('SKU duplicado en la misma zona');if(!p||p.date<r.date||(p.date===r.date&&r.postcode<p.postcode))m.set(identity(r),r)}return {data:d,rows:[...m.values()]}}
 let saveNoticeTimer;
 function save(){try{localStorage.setItem(islandKey(key),JSON.stringify(basket))}catch{$('feedback').textContent='No se pudo guardar la cesta.'}}
-function restore(){try{let stored=localStorage.getItem(islandKey(key)),x=JSON.parse(stored||'{}'),legacy=stored===null&&island==='Gran Canaria'?JSON.parse(localStorage.getItem('papas-mercadona-local-v1')||'{}').basket||{}:{};for(let r of rows){let n=x[identity(r)]??(r.retailer==='mercadona'?legacy[r.sku]:null);if(Number.isInteger(n)&&n>0&&n<=99)basket[identity(r)]=n}}catch{}}
+function restore(){try{let stored=localStorage.getItem(islandKey(key)),x=JSON.parse(stored||'{}'),legacy=stored===null&&island==='Gran Canaria'?JSON.parse(localStorage.getItem('papas-mercadona-local-v1')||'{}').basket||{}:{};for(let r of rows){let n=x[identity(r)]??(r.retailer==='mercadona'?legacy[r.sku]:null);if(Number.isInteger(n)&&n>0&&n<=99)basket[identity(r)]=n}
+  // Keep saved items for retailers whose catalog failed to load. save() rewrites the full basket.
+  const loaded=new Set(rows.map(r=>r.retailer));
+  for(const [id,n] of Object.entries(x)){
+    const match=id.match(/^([a-z-]+):([A-Za-z0-9._-]{1,60})$/);
+    if(match&&!loaded.has(match[1])&&Number.isInteger(n)&&n>0&&n<=99)basket[id]=n;
+  }
+}catch{}}
 function refreshCats(){let old=$('cat').value,cats=[...new Set(rows.filter(r=>store==='all'||r.retailer===store).map(r=>r.family))].sort((a,b)=>a.localeCompare(b,'es'));$('cat').replaceChildren(new Option('Todas',''),...cats.map(c=>new Option(c,c)));if(cats.includes(old))$('cat').value=old}
 const groupedOffers=new Map();
 function indexOffers(){
@@ -452,6 +466,7 @@ function renderProducts(){
     const score=scanCode?(comparisonCode(row)===scanCode?0:-1):terms.length?rankSearch(row,terms):0;
     if(score<0)continue;
     const item=combine?groupedOffers.get(row)?.[0]||row:row;
+    if(cat&&item.family!==cat)continue;
     scores.set(item,Math.max(score,scores.get(item)??-1));
   }
   const filtered=[...scores.keys()];
