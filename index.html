@@ -554,7 +554,7 @@ function renderBasketSavings(){
   panel.innerHTML='<strong>Podrías ahorrar '+money(summary.saving)+' en '+summary.items.length+' productos</strong><span>Comprándolos en '+esc(labels[summary.bestSingle.retailer])+' en vez de las tiendas seleccionadas. Mismo código de barras · no incluye envío ni desplazamiento.</span>';
   const entered=$('travelCost').value.trim(),cost=entered===''?null:Number(entered);
   const improvement=summary.bestSplit?summary.bestSingle.total-summary.bestSplit.total:0;
-  if(summary.bestSplit&&Number.isFinite(cost)&&cost>=0&&improvement>cost){
+  if(summary.bestSplit&&Number.isFinite(cost)&&cost>=0&&improvement>Math.round(cost*100)){
     split.innerHTML='<strong>Repartir sí compensa:</strong> '+esc(labels[summary.bestSplit.stores[0]])+' y '+esc(labels[summary.bestSplit.stores[1]])+' ahorrarían '+money(improvement)+'; descontando '+money(Math.round(cost*100))+' de desplazamiento, quedarían '+money(improvement-Math.round(cost*100))+' de ahorro.';
   }else if(summary.bestSplit&&entered===''){
     split.textContent='Hay una combinación en dos tiendas más barata. Indica el coste del viaje para saber si compensa.';
