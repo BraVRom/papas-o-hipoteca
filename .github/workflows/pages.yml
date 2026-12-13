@@ -106,8 +106,9 @@ jobs:
       - name: Preparar únicamente archivos públicos
         if: steps.persist.outputs.superseded != 'true'
         run: |
-          mkdir -p _site/status _site/data
-          cp index.html advanced.html photos.js _site/
+          mkdir -p _site/status _site/data _site/assets
+          cp index.html advanced.html photos.js favicon.svg _site/
+          cp assets/logo.svg _site/assets/
           cp status/index.html _site/status/
           cp data/official-statistics.json data/status.json data/mercadona-catalog.json _site/data/
           for f in data/mercadona-tenerife-catalog.json data/feed.json data/public-observations.json data/hiperdino-catalog.json data/spar-gc-catalog.json data/lidl-catalog.json data/aldi-catalog.json data/mercadona-refresh-status.json data/hiperdino-refresh-status.json; do
