@@ -15,19 +15,14 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    outputs:
-      base: ${{ steps.base.outputs.sha }}
     permissions:
       contents: read
       pages: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: main
+          ref: ${{ github.sha }}
           persist-credentials: false
-      - name: Record reviewed checkout
-        id: base
-        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12'
@@ -124,7 +119,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: ${{ needs.build.outputs.base }}
+          ref: ${{ github.sha }}
           persist-credentials: false
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
@@ -144,6 +139,8 @@ jobs:
             echo "superseded=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          test -d data && test ! -L data
+          test -d _persist && test ! -L _persist
           test -f _persist/status.json
           test -f _persist/mercadona-catalog.json
           git config user.name 'github-actions[bot]'
