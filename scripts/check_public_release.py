@@ -23,6 +23,8 @@ def sensitive_filename(path):
     name = path.name.lower()
     if name == '.env' or (name.startswith('.env.') and name != '.env.example'):
         return True
+    if name.endswith('.pub'):
+        return False
     if name in SENSITIVE_NAMES or path.suffix.lower() in SENSITIVE_SUFFIXES:
         return True
     if name.startswith(('id_rsa', 'id_ed25519', 'id_ecdsa', 'id_dsa')):
