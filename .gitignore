@@ -1,6 +1,11 @@
 __pycache__/
 *.pyc
 .venv/
+venv/
+node_modules/
+.pytest_cache/
+build/
+dist/
 .env
 .env.*
 !.env.example
