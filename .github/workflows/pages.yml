@@ -12,18 +12,22 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     outputs:
-      superseded: ${{ steps.persist.outputs.superseded }}
+      base: ${{ steps.base.outputs.sha }}
     permissions:
-      contents: write
+      contents: read
       pages: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: main
           persist-credentials: false
+      - name: Record reviewed checkout
+        id: base
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12'
@@ -59,39 +63,24 @@ jobs:
           DISCOVERY_OUTCOME: ${{ steps.discover.outcome }}
           PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
           REFERENCE_OUTCOME: ${{ steps.references.outcome }}
-      - name: Conservar histórico y estado
-        id: persist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Preparar datos para persistencia
         run: |
-          base=$(git rev-parse HEAD)
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/status.json data/mercadona-catalog.json
-          if [ -f data/mercadona-refresh-status.json ]; then git add data/mercadona-refresh-status.json; fi
-          for f in data/mercadona-tenerife-catalog.json data/feed.json data/public-observations.json data/hiperdino-catalog.json data/hiperdino-refresh-status.json; do
-            if [ -f "$f" ]; then git add "$f"; fi
-          done
-          git diff --cached --quiet || git commit -m 'data: actualizar observaciones y estado'
-          remote=$(git ls-remote origin refs/heads/main | cut -f1)
-          if [ -z "$remote" ]; then
-            echo "No se pudo determinar HEAD remoto" >&2
-            exit 1
-          fi
-          if [ "$remote" != "$base" ]; then
-            echo "Ejecución superada por una revisión nueva de main; no se publica una versión antigua."
-            echo "superseded=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          if ! git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)" push origin HEAD:main; then
-            remote=$(git ls-remote origin refs/heads/main | cut -f1)
-            if [ -n "$remote" ] && [ "$remote" != "$base" ]; then
-              echo "superseded=true" >> "$GITHUB_OUTPUT"
-              exit 0
+          mkdir -p _persist
+          for f in status.json mercadona-catalog.json mercadona-refresh-status.json mercadona-tenerife-catalog.json feed.json public-observations.json hiperdino-catalog.json hiperdino-refresh-status.json; do
+            if [ -f "data/$f" ]; then
+              test ! -L "data/$f"
+              cp "data/$f" "_persist/$f"
             fi
-            exit 1
-          fi
-          echo "superseded=false" >> "$GITHUB_OUTPUT"
+          done
+          test -f _persist/status.json
+          test -f _persist/mercadona-catalog.json
+          python scripts/check_public_release.py --root _persist
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reviewed-public-data
+          path: _persist/
+          retention-days: 1
+          if-no-files-found: error
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: steps.discover.outcome == 'success'
         with:
@@ -106,9 +95,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
-        if: steps.persist.outputs.superseded != 'true'
       - name: Preparar únicamente archivos públicos
-        if: steps.persist.outputs.superseded != 'true'
         run: |
           mkdir -p _site/status _site/data _site/assets
           cp index.html advanced.html photos.js favicon.svg _site/
@@ -122,13 +109,68 @@ jobs:
             gzip -dc data/spar-gc-catalog.json.gz > _site/data/spar-gc-catalog.json
           fi
           touch _site/.nojekyll
+          python scripts/check_public_release.py --root _site
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
-        if: steps.persist.outputs.superseded != 'true'
         with:
           path: _site
-  deploy:
+  persist:
     needs: build
-    if: needs.build.outputs.superseded != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      superseded: ${{ steps.persist.outputs.superseded }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ needs.build.outputs.base }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: reviewed-public-data
+          path: _persist
+      - name: Conservar exclusivamente datos públicos
+        id: persist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=$(git rev-parse HEAD)
+          remote=$(git ls-remote origin refs/heads/main | cut -f1)
+          test -n "$remote"
+          if [ "$remote" != "$base" ]; then
+            echo "superseded=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          test -f _persist/status.json
+          test -f _persist/mercadona-catalog.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in status.json mercadona-catalog.json mercadona-refresh-status.json mercadona-tenerife-catalog.json feed.json public-observations.json hiperdino-catalog.json hiperdino-refresh-status.json; do
+            if [ -f "_persist/$f" ]; then
+              test ! -L "_persist/$f"
+              test ! -L "data/$f"
+              cp "_persist/$f" "data/$f"
+              git add -- "data/$f"
+            fi
+          done
+          git diff --cached --quiet || git commit -m 'data: actualizar observaciones y estado'
+          auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          if ! git -c http.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:main; then
+            remote=$(git ls-remote origin refs/heads/main | cut -f1)
+            if [ -n "$remote" ] && [ "$remote" != "$base" ]; then
+              echo "superseded=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            exit 1
+          fi
+          echo "superseded=false" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: persist
+    if: needs.persist.outputs.superseded != 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
