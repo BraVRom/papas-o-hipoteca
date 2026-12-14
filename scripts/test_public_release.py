@@ -9,7 +9,7 @@ class PublicReleaseTests(unittest.TestCase):
             root = Path(temp)
             (root / '.env').write_text('NOT_A_REAL_SECRET=placeholder')
             (root / 'id_ed25519').write_text('placeholder')
-            (root / 'private.txt').write_text('-----BEGIN OPENSSH PRIVATE KEY-----\\nfake\\n')
+            (root / 'private.txt').write_text('-----BEGIN OPENSSH ' + 'PRIVATE KEY-----\\nfake\\n')
             findings = find_violations(root)
             self.assertTrue(any(name == '.env' and reason == 'sensitive filename' for name, reason in findings))
             self.assertTrue(any(name == 'id_ed25519' for name, _ in findings))
