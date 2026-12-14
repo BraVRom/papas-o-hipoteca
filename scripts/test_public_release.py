@@ -30,7 +30,7 @@ class PublicReleaseTests(unittest.TestCase):
             (root / '.env.example').write_text('TOKEN=replace-me')
             cache = root / '.git'
             cache.mkdir()
-            (cache / 'private.txt').write_text('-----BEGIN PRIVATE KEY-----')
+            (cache / 'private.txt').write_text('-----BEGIN ' + 'PRIVATE KEY-----')
             self.assertEqual(find_violations(root), [])
 
 if __name__ == '__main__':
