@@ -15,6 +15,8 @@ function Invoke-Checked {
 }
 if (-not (Get-Command gh -ErrorAction SilentlyContinue)) { throw 'Install GitHub CLI: winget install --id GitHub.cli -e. Reopen PowerShell.' }
 if (-not (Get-Command git -ErrorAction SilentlyContinue)) { throw 'Install Git: winget install --id Git.Git -e. Reopen PowerShell.' }
+if (-not (Get-Command python -ErrorAction SilentlyContinue)) { throw 'Install Python 3 before publishing; the public-release safety check must run first.' }
+Invoke-Checked python @('scripts/check_public_release.py')
 & gh auth status --hostname github.com
 if ($LASTEXITCODE -ne 0) { Invoke-Checked gh @('auth','login','--hostname','github.com','--git-protocol','https','--web') }
 $login = & gh api user --jq .login

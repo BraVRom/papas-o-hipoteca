@@ -7,6 +7,8 @@ import re
 import shutil
 import subprocess
 import unittest
+import tempfile
+from stage_public import stage
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,9 +38,13 @@ class CatalogueWebTest(unittest.TestCase):
         self.assertNotIn('type="file"',html)
         self.assertIn('data-store="mercadona"',html)
         self.assertIn('data-store="hiperdino"',html)
-        self.assertIn('advanced.html',(ROOT/".github/workflows/pages.yml").read_text())
-        self.assertTrue((ROOT/"advanced.html").exists())
-        self.assertIn("mercadona-catalog.json",(ROOT/".github/workflows/pages.yml").read_text())
+        self.assertIn("python scripts/stage_public.py",(ROOT/".github/workflows/pages.yml").read_text())
+        with tempfile.TemporaryDirectory() as work:
+            site, persist = Path(work)/"site", Path(work)/"persist"
+            stage(ROOT, site, persist)
+            self.assertEqual((site/"advanced.html").read_bytes(),(ROOT/"advanced.html").read_bytes())
+            self.assertEqual((site/"data/mercadona-catalog.json").read_bytes(),(ROOT/"data/mercadona-catalog.json").read_bytes())
+            self.assertEqual((persist/"mercadona-catalog.json").read_bytes(),(ROOT/"data/mercadona-catalog.json").read_bytes())
     @unittest.skipUnless(shutil.which("node"),"Node is optional outside CI")
     def test_javascript_syntax(self):
         for name in ("index.html","advanced.html"):
