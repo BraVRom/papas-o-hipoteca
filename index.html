@@ -278,20 +278,128 @@ dialog{overflow:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav a,footer a,.coverage a,.flyer-links a,.sources summary{display:inline-block;min-height:24px}
+
+/* Identidad editorial: azul marino, amarillo de marca y superficies neutras. */
+:root{--ink:#17263a;--muted:#4e5e70;--blue:#1748a6;--line:#d5dce4;--paper:#fff;--bg:#f7f8fa;--radius:3px}
+header{box-shadow:none;border-bottom:3px solid #ffdc81}
+.brand-mark{box-shadow:none;border-radius:4px}
+.brand{font-weight:750;letter-spacing:-.02em}
+.brand-copy small{font-size:.75rem}
+nav a[aria-current=page]{text-decoration:underline;text-underline-offset:5px}
+.inside{min-height:62px}
+main{padding-block:16px 36px}
+.hero{min-height:0;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 12px;display:block;container-type:normal}
+.hero-copy{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin-bottom:8px}
+.hero h1{font-size:clamp(1.375rem,2.1vw,1.875rem);letter-spacing:-.025em;line-height:1.2;margin:0}
+.hero p{margin:0;color:var(--muted);font-size:.9375rem}
+.search{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:4px 10px;align-items:end}
+.search label{grid-column:2;grid-row:1;margin:0;font-size:.875rem}
+.islands{grid-column:1;grid-row:1/3;margin:0}
+.islands legend{font-size:.875rem;margin:0 0 4px}
+.islands div{background:transparent;padding:0;border-radius:0;gap:0;grid-template-columns:1fr 1fr}
+.islands button{border:1px solid #aebaca;border-radius:0;color:var(--ink);padding:6px 8px;min-height:48px}
+.islands button:first-child{border-radius:4px 0 0 4px}
+.islands button:last-child{border-radius:0 4px 4px 0;border-left:0}
+.islands button[aria-pressed=true]{background:#e5edfc;color:#153a82;border-color:#7896c7;box-shadow:inset 0 -3px #1748a6}
+.search input{grid-column:2;grid-row:2;min-height:48px}
+.mobile-search-submit{display:block;grid-column:3;grid-row:2;min-height:48px}
+.quick-actions{display:flex;grid-column:2/-1;gap:6px 14px;margin:0}
+.quick-actions button{flex:0 1 auto;padding:5px 8px;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;font-weight:600;color:var(--blue)}
+.search-message{grid-column:1/-1;margin:0}
+.quick-searches{margin:6px 0 0;gap:10px;padding:0;white-space:normal;flex-wrap:wrap}
+.quick-searches strong{font-weight:650}
+.quick-searches button{border:0;border-radius:0;background:transparent;color:var(--blue);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:4px 2px;font-weight:600}
+.easy-tools{margin:0 0 8px;justify-content:flex-end;gap:4px 12px}
+.easy-tools label{margin-inline-end:0;font-weight:500;font-size:.875rem}
+.easy-tools button{border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;font-size:.875rem;font-weight:600}
+.primary,.secondary,#cartJump,.qty button,.product a,input,select{border-radius:4px}
+.primary{background:var(--blue)}
+.primary:hover:not(:disabled){background:#123a87}
+.secondary,.qty button{background:#fff;border-color:#aebaca;color:var(--ink)}
+.secondary:hover:not(:disabled),.qty button:hover:not(:disabled){background:#edf1f7}
+#cartJump{border:1px solid #ffdc81}
+.layout{margin-top:8px;gap:16px}
+.filters,.cart{background:transparent;border:0;border-radius:0;padding:0 12px 0 0}
+.filters{border-right:1px solid var(--line)}
+.cart{border-right:0;border-left:1px solid var(--line);padding:0 0 0 12px}
+.storetabs button{border-radius:0;padding:8px 6px}
+.storetabs button.active{border:0;border-left:3px solid var(--blue);background:#e9eff9;color:#163b82}
+.store-count{font-size:.75rem}
+.trust-note{position:static;background:transparent;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:0 0 9px;margin:3px 0 9px;font-size:.8125rem;color:var(--muted)}
+.cards{gap:0;background:#fff;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.product{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:12px;gap:4px}
+.product .photo{border-radius:0;background:#fff;min-height:0}
+.product .photo:disabled{opacity:1;cursor:default;background:#f5f6f7}
+.photo img{mix-blend-mode:normal}
+.product .chain,[data-retailer] .chain{background:transparent;padding:0;border-radius:0;font-size:.75rem;color:var(--muted);font-weight:650}
+.name{font-weight:700;line-height:1.35}
+.price{font-size:1.35rem;letter-spacing:-.025em;font-weight:800;font-variant-numeric:tabular-nums}
+.reference{font-size:.875rem}
+.product .foot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:6px;margin-top:8px}
+.product .foot a{grid-column:1/-1;grid-row:2;background:transparent;padding:4px 0;color:var(--blue);text-decoration:underline;text-underline-offset:3px;justify-self:start;font-weight:500}
+.product .foot button{font-size:.875rem;padding:6px;min-height:44px}
+.product .foot [data-compare]{background:white;color:var(--blue);border-color:#9caec9}
+.product .other-prices{border-radius:0;background:#f1f7f3;border-left:3px solid #216448;padding:6px 8px}
+.compare-panel{border:0;border-top:2px solid var(--ink);border-radius:0;padding:14px 0;background:transparent}
+.compare-suggestions li,.cart-store h3{border-radius:0;background:transparent;border-bottom:1px solid var(--line)}
+.coverage article{border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;padding:10px 0}
+.best-deal,.basket-savings{border:0;border-left:3px solid #216448;border-radius:0}
+.deal-badge{background:transparent;color:#145333;padding:2px 0;border-radius:0}
+.basket-travel,.empty,dialog,.save-notice{border-radius:4px}
+#shareList{background:white;color:var(--blue);border:1px solid #aebaca}
+.mobile-nav{box-shadow:none;border-top:2px solid #ffdc81;gap:4px}
+.mobile-nav button{border-radius:3px;background:transparent}
+@media(min-width:53.126em){.search{grid-template-columns:minmax(200px,270px) minmax(0,1fr) auto auto}.quick-actions{grid-column:4;grid-row:2;align-items:center}.search-message{grid-row:3}.hero-copy{margin-bottom:10px}}
+@media(max-width:53.125em),(max-height:500px) and (pointer:coarse){
+ main{padding-block:10px 22px}
+ .hero{padding:0 0 6px}
+ .hero-copy{margin-bottom:8px}
+ .hero h1{font-size:1.375rem}
+ .hero p{display:none}
+ .search{grid-template-columns:minmax(0,1fr) auto;gap:4px 8px}
+ .islands{grid-column:1/-1;grid-row:1}
+ .search label{grid-column:1/-1;grid-row:2;margin-top:4px}
+ .search input{grid-column:1;grid-row:3}
+ .mobile-search-submit{grid-column:2;grid-row:3}
+ .quick-actions{grid-column:1/-1;grid-row:4}
+ .quick-actions button{min-height:44px}
+ .quick-searches{gap:2px 12px;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}
+ .easy-tools{justify-content:flex-start;gap:2px 9px;margin:0}
+ .easy-tools label{font-size:.8125rem}
+ .easy-tools button{font-size:.8125rem;padding:4px}
+ .layout{margin-top:4px;gap:12px}
+ .filters,.cart{padding:0;border:0}
+ .mobile-filters{border-color:#aebaca;background:#fff}
+ .cards{border-left:0}
+ .product{border-right:0;padding:10px 4px}
+ .product .foot{grid-column:1/-1}
+ .product .foot [data-compare]{grid-column:1;grid-row:1}
+ .product .foot a{grid-row:2}
+ .compare-table tr{border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:10px 2px}
+ .simple .product .foot button{min-height:52px}
+}
+@media(max-width:21.875em){.search{grid-template-columns:minmax(0,1fr)}.mobile-search-submit{grid-column:1;grid-row:4}.quick-actions{grid-row:5}.product .foot,.simple .product .foot{grid-template-columns:1fr}.product .foot button.primary{grid-row:2}.product .foot a{grid-row:3}}
+html.large-print .search{display:flex;flex-direction:column;align-items:stretch}
+html.large-print .quick-actions{flex-wrap:wrap}
+html.large-print .hero p{display:block}
+html.large-print .islands div{grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr))}
+html.large-print .easy-tools{flex-wrap:wrap}
+html.large-print .product .foot{display:flex;flex-direction:column}
 </style></head>
 <body><header><div class="inside"><a class="brand" href="./" aria-label="Papas o Hipoteca, inicio"><img class="brand-mark" src="assets/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>Papas o Hipoteca</strong><small>Precios de supermercados en Canarias</small></span></a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
-<main><div class="easy-tools"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="largePrint" aria-pressed="false">Letra grande</button><button class="secondary" id="help">Ayuda</button></div>
-<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><div class="hero-kicker">COMPARA TU COMPRA EN CANARIAS</div><h1 id="page-title">¿Qué quieres comprar?</h1><p>Escribe un producto y mira dónde sale más barato.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
+<main>
+<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><h1 id="page-title">¿Qué quieres comprar?</h1><p>Consulta precios por supermercado y prepara tu lista.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
 <div class="quick-actions"><button type="button" class="secondary" id="voice">Hablar</button><button type="button" class="secondary" id="scan">Escanear código</button></div>
 <div class="search-message" role="status" id="searchMessage"></div></form></section>
 <div class="quick-searches" role="group" aria-label="Búsquedas rápidas"><strong>Prueba con:</strong><button type="button" class="secondary" data-quick-query="leche">Leche</button><button type="button" class="secondary" data-quick-query="papas">Papas</button><button type="button" class="secondary" data-quick-query="huevos">Huevos</button><button type="button" class="secondary" data-quick-query="aceite">Aceite</button><button type="button" class="secondary" data-quick-query="arroz">Arroz</button><button type="button" class="secondary" data-quick-query="pan">Pan</button><button type="button" class="secondary" data-quick-query="coca cola">Coca-Cola</button><button type="button" class="secondary" data-quick-query="pollo">Pollo</button></div>
+<div class="easy-tools"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="largePrint" aria-pressed="false">Letra grande</button><button class="secondary" id="help">Ayuda</button></div>
 <section class="compare-panel" id="comparar" aria-labelledby="compareTitle" hidden>
 <div class="compare-head"><div><h2 id="compareTitle" tabindex="-1">Comparar precios</h2><p class="small">Añade hasta seis referencias. Revisa el formato y el precio por medida antes de decidir.</p></div><button id="compareClear" class="secondary" type="button" disabled>Vaciar comparación</button></div>
 <div id="bestDeal" class="best-deal" role="status" hidden></div><p id="compareStatus" class="small compare-hint" role="status">Pulsa «Comparar precios» en un producto para buscarlo en otras tiendas.</p><button id="compareBack" class="secondary compare-back" type="button">Volver a los productos</button>
 <div class="compare-scroll"><table class="compare-table" id="compareTable" hidden><thead><tr><th scope="col">Producto</th><th scope="col">Supermercado</th><th scope="col">Formato</th><th scope="col">Precio observado</th><th scope="col">Precio por medida</th><th scope="col">Fecha y zona</th><th scope="col">Acciones</th></tr></thead><tbody id="compareRows"></tbody></table></div><div class="compare-suggestions" id="compareSuggestions" hidden><h3>Otras tiendas</h3><ul id="compareCandidates"></ul></div>
 </section>
-<div class="layout"><aside class="filters" aria-label="Filtros del catálogo"><h2>Supermercados</h2><button type="button" class="secondary mobile-filters" id="mobileFilters" aria-expanded="false" aria-controls="filterContent"><span id="mobileFilterLabel">Filtrar por tienda o categoría</span><span aria-hidden="true">⌄</span></button><div class="filter-content" id="filterContent"><div class="storetabs" aria-label="Supermercados"><button data-store="all" class="active" aria-pressed="true"><span>Todos</span><span class="store-count" data-count="all"></span></button><button data-store="mercadona" aria-pressed="false"><span>Mercadona</span><span class="store-count" data-count="mercadona"></span></button><button data-store="hiperdino" aria-pressed="false"><span>HiperDino</span><span class="store-count" data-count="hiperdino"></span></button><button data-store="spar-gc" aria-pressed="false"><span>SPAR Gran Canaria</span><span class="store-count" data-count="spar-gc"></span></button><button data-store="lidl" aria-pressed="false" hidden><span>Lidl</span><span class="store-count" data-count="lidl"></span></button><button data-store="aldi" aria-pressed="false" hidden><span>Aldi</span><span class="store-count" data-count="aldi"></span></button></div><div class="flyer-links" id="flyerLinks"><h3>Folletos de Canarias</h3><a data-flyer="lidl" href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Lidl <span>↗</span></a><a data-flyer="aldi" href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Aldi <span>↗</span></a></div><div class="filter-fields"><label class="comparable-filter"><input id="onlyComparable" type="checkbox"> Solo comparables (2+ tiendas)</label><div><label for="cat">Categoría</label><select id="cat"><option value="">Todas</option></select></div><div><label for="sort">Ordenar</label><select id="sort"><option value="name">Comparables primero</option><option value="asc">Precio más bajo</option><option value="desc">Precio más alto</option></select></div><button id="resetFilters" class="secondary" type="button">Limpiar filtros</button></div></div></aside>
-<section aria-labelledby="catalogTitle"><div class="results-head"><h2 id="catalogTitle" tabindex="-1">Todos los supermercados</h2><span class="meta" id="results" role="status"></span></div><p id="trustNote" class="trust-note"><strong>Precios observados, no garantizados;</strong> pueden variar en tienda. El envío no está incluido. ¿Tienes una etiqueta o un ticket? <a href="https://prices.openfoodfacts.org/" target="_blank" rel="noopener noreferrer">Aporta una observación en Open Prices ↗</a></p><p id="status" class="status">Cargando catálogos…</p><div class="cards" id="products"></div><button id="more" class="secondary" hidden>Mostrar más productos</button></section>
+<div class="layout"><aside class="filters" aria-label="Filtros del catálogo"><h2>Supermercados</h2><button type="button" class="secondary mobile-filters" id="mobileFilters" aria-expanded="false" aria-controls="filterContent"><span id="mobileFilterLabel">Filtrar por tienda o categoría</span><span aria-hidden="true">⌄</span></button><div class="filter-content" id="filterContent"><div class="storetabs" aria-label="Supermercados"><button data-store="all" class="active" aria-pressed="true"><span>Todos</span><span class="store-count" data-count="all"></span></button><button data-store="mercadona" aria-pressed="false"><span>Mercadona</span><span class="store-count" data-count="mercadona"></span></button><button data-store="hiperdino" aria-pressed="false"><span>HiperDino</span><span class="store-count" data-count="hiperdino"></span></button><button data-store="spar-gc" aria-pressed="false"><span>SPAR Gran Canaria</span><span class="store-count" data-count="spar-gc"></span></button><button data-store="lidl" aria-pressed="false" hidden><span>Lidl</span><span class="store-count" data-count="lidl"></span></button><button data-store="aldi" aria-pressed="false" hidden><span>Aldi</span><span class="store-count" data-count="aldi"></span></button></div><div class="flyer-links" id="flyerLinks"><h3>Folletos de Canarias</h3><a data-flyer="lidl" href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Lidl</a><a data-flyer="aldi" href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Aldi</a></div><div class="filter-fields"><label class="comparable-filter"><input id="onlyComparable" type="checkbox"> Solo comparables (2+ tiendas)</label><div><label for="cat">Categoría</label><select id="cat"><option value="">Todas</option></select></div><div><label for="sort">Ordenar</label><select id="sort"><option value="name">Comparables primero</option><option value="asc">Precio más bajo</option><option value="desc">Precio más alto</option></select></div><button id="resetFilters" class="secondary" type="button">Limpiar filtros</button></div></div></aside>
+<section aria-labelledby="catalogTitle"><div class="results-head"><h2 id="catalogTitle" tabindex="-1">Todos los supermercados</h2><span class="meta" id="results" role="status"></span></div><p id="trustNote" class="trust-note"><strong>Precios observados, no garantizados;</strong> pueden variar en tienda. El envío no está incluido. ¿Tienes una etiqueta o un ticket? <a href="https://prices.openfoodfacts.org/" target="_blank" rel="noopener noreferrer">Aporta una observación en Open Prices</a></p><p id="status" class="status">Cargando catálogos…</p><div class="cards" id="products"></div><button id="more" class="secondary" hidden>Mostrar más productos</button></section>
 <aside class="cart" id="cart"><div class="carthead"><h2>Mi lista por tienda</h2><button class="secondary" id="clear">Vaciar</button></div><p class="small">Guarda lo que quieres comprar después. Los precios pueden variar según tienda.</p><div id="cartlist" class="cartlist"></div><div id="basketSavings" class="basket-savings" role="status" hidden></div><details id="basketTravel" class="basket-travel" hidden><summary>¿Compensa comprar en dos tiendas?</summary><p>Solo usaré productos con el mismo código de barras. Indica cuánto te costaría el desplazamiento extra.</p><label for="travelCost">Coste extra del viaje (€)</label><input id="travelCost" type="number" min="0" step="0.25" inputmode="decimal" placeholder="Ej. 2,00"><div id="splitDeal" role="status" class="small"></div></details><div class="total"><span>Total</span><strong id="total">0,00 €</strong></div><div class="cartactions"><button id="copy" class="primary">Copiar lista</button><button class="primary" id="shareList">Compartir lista</button></div><p id="feedback" class="small" role="status"></p></aside></div>
 <details class="sources"><summary>Cobertura y fuentes de precios</summary><section class="coverage" aria-label="Cobertura de datos"><article><h3>Mercadona</h3><p id="mcCoverage">Consultando captura…</p><p id="mcRefreshStatus">Actualización diaria programada; consultando estado…</p><a href="https://tienda.mercadona.es/categories/72" target="_blank" rel="noopener noreferrer">Tienda oficial</a></article><article><h3>HiperDino</h3><p id="hdCoverage">Consultando captura de Gran Canaria…</p><p id="hdRefreshStatus">Actualización diaria programada; consultando estado…</p><a href="https://www.hiperdino.es/" target="_blank" rel="noopener noreferrer">Tienda oficial</a> · <a href="status/#catalogos">Ofertas observadas</a></article><article><h3>SPAR Gran Canaria</h3><p id="sparCoverage">Consultando catálogo de SPAR…</p><a href="https://www.spargrancanariaonline.es/products" target="_blank" rel="noopener noreferrer">Catálogo oficial</a></article><article><h3>Lidl</h3><p id="lidlCoverage">Folletos por tienda. Todavía no hay precios de Lidl importados al comparador.</p><a href="https://www.lidl.es/s/es-ES/tiendas/canarias/" target="_blank" rel="noopener noreferrer">Elegir tienda y consultar folleto</a></article><article><h3>Aldi</h3><p id="aldiCoverage">Folleto regional. Todavía no hay precios de Aldi importados al comparador.</p><a href="https://www.aldi.es/supermercados/canarias.html" target="_blank" rel="noopener noreferrer">Consultar folleto de Canarias</a></article></section></details>
 <footer>Proyecto independiente y no comercial, sin afiliación a supermercados. Precios observados de la tienda online de cada cadena; no garantizan stock ni precio en caja. Fotografías de sus respectivos titulares, enlazadas al servidor original. <a href="https://tienda.mercadona.es/legal/terms/es/" target="_blank" rel="noopener noreferrer">Condiciones de Mercadona</a> · <a href="status/">Datos y fuentes</a> · <a href="advanced.html">Comparador avanzado, recetas y presupuesto</a> · <a href="https://github.com/BraVRom/papas-o-hipoteca">Código abierto</a></footer>
