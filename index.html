@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101f36"><meta name="description" content="Compara precios observados de supermercados en Gran Canaria y Tenerife. Busca productos y prepara tu cesta."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="favicon.svg"><title>Papas o Hipoteca · Compra canaria</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#173f35"><meta name="description" content="Compara precios observados de supermercados en Gran Canaria y Tenerife. Busca productos y prepara tu cesta."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="favicon.svg"><title>Papas o Hipoteca · Compra canaria</title>
 <style>
 :root{color-scheme:light;--ink:#17263a;--muted:#526074;--blue:#1748d8;--line:#dde3ed;--paper:#fff;--bg:#f4f6fb;--radius:18px}
 *{box-sizing:border-box}
@@ -317,13 +317,89 @@ nav a,footer a,.coverage a,.flyer-links a,.sources summary{display:inline-block;
 html.large-print .easy-tools{flex-wrap:wrap}
 html.large-print .product .foot{display:flex;flex-direction:column;align-items:stretch}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+
+/* Papas o Hipoteca: a neighbourhood supermarket identity, built around our original logo. */
+:root{--ink:#203b30;--muted:#526458;--blue:#245b43;--line:#dedfd1;--paper:#fffefa;--bg:#f7f5eb;--radius:12px;--leaf:#245b43;--forest:#173f35;--papa:#ffda74;--cream:#fff8df;--soft-green:#e8efdf}
+body{background:var(--bg);color:var(--ink)}
+header{background:var(--forest);box-shadow:none;border-bottom:3px solid var(--papa)}
+header .inside{min-height:76px}
+.brand-mark{width:48px;height:48px;box-shadow:none;border-radius:12px}
+.brand-copy strong{font-size:clamp(1.05rem,2.1vw,1.45rem);letter-spacing:-.03em}
+.brand-copy small{color:#e1e9d8;line-height:1.35}
+nav a[aria-current=page]{color:var(--papa)}
+#cartJump{background:var(--papa);color:#233b2c}
+main{padding-block:20px 36px}
+.hero{background:#e8efdf;border:1px solid #d5dfcb;border-radius:16px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(14px,3vw,40px);padding:clamp(18px,3vw,36px);min-height:0}
+.hero-kicker{color:#345c42;letter-spacing:.09em;font-size:.73rem;margin-bottom:8px}
+.hero h1{color:#173f35;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.045em}
+.hero-copy p{color:#415747;font-size:1rem}
+.search input{border-color:#a9bba8;background:#fff}
+.primary{background:#245b43;color:white}.primary:hover:not(:disabled){background:#173f35}
+.secondary,.qty button,.product a{background:#f0f2e8;color:var(--forest)}
+.islands div{background:#fffefa;border:1px solid #d0dac9}
+.islands button{color:#294c37;background:transparent}
+.islands button[aria-pressed=true]{background:var(--forest);color:white}
+.quick-actions button{background:#fffefa;border:1px solid #c9d6c3}
+.quick-searches button{background:#fffefa;border-color:var(--line)}
+:focus-visible{outline:3px solid #367650;outline-offset:3px}
+input[type=checkbox]{accent-color:#245b43}
+.aisles{margin:22px 0 14px}
+.aisle-heading{display:flex;align-items:end;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.aisle-heading h2{margin:0;color:var(--forest);font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.15}
+.aisle-heading p{margin:4px 0 0;font-size:.83rem;color:var(--muted)}
+.aisle-heading button{font-size:.83rem;min-height:44px;background:transparent;border:1px solid #aebda8}
+.aisle-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+.aisle-button{display:grid;grid-template-rows:38px auto auto;align-content:center;justify-items:center;gap:5px;text-align:center;padding:12px 6px;min-height:114px;border:1px solid var(--line);border-radius:11px;background:#fffefa;color:var(--forest);font-weight:750;line-height:1.22;overflow-wrap:anywhere}
+.aisle-button svg{width:34px;height:34px;color:#527449}
+.aisle-button small{color:var(--muted);font-size:.72rem;font-weight:500}
+.aisle-button:hover{border-color:#688a60;background:#f1f5e8}
+.aisle-button[aria-pressed=true]{background:#e0ecd6;border:2px solid #477b4c;padding:11px 5px}
+.basket-callout{display:flex;align-items:center;gap:14px;justify-content:space-between;margin:16px 0;padding:14px 18px;background:var(--cream);border:1px solid #ead8a2;border-left:4px solid #d3a53f;border-radius:10px}
+.basket-callout strong{display:block;color:#344a2a;font-size:1.05rem}
+.basket-callout p{margin:3px 0 0;font-size:.85rem;color:#5a5a43}
+.basket-callout button{flex:none}
+.filters,.cart,.product,.compare-panel,.coverage article{border-color:var(--line);background:var(--paper)}
+.filters,.cart{box-shadow:0 2px 6px #24372b08}
+.storetabs button.active{background:#e5efdf;border-color:#c5d8bb;color:#204e35}
+.storetabs button:hover{background:#eef3e8}
+.trust-note{background:#fffaf0;border-color:#e4ddc3;color:#4f5947}
+.product .photo{background:#f2f1e8}
+.product .price{color:#234f35}
+.product .foot [data-compare]{background:#e7efdf;color:#204e35}
+.product .foot a{color:#245b43}
+.product .name{color:#24382e}
+.compare-table th,.cart-store h3,.compare-suggestions li{background:#edf1e6}
+.mobile-nav{background:var(--forest);border-top:2px solid var(--papa);box-shadow:0 -3px 12px #173f3524}
+.mobile-nav button{background:#285b48;color:white}
+.mobile-nav button[aria-current="location"]{background:var(--papa);color:#203b30}
+.save-notice{background:var(--forest)}
+#largePrint[aria-pressed=true]{background:var(--forest)}
+dialog::backdrop{background:#173f35a8}
+html.large-print .hero{grid-template-columns:minmax(0,1fr)}
+html.large-print .aisle-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}
+@media(max-width:53.125em){
+ header .inside{min-height:62px}.brand-mark{width:40px;height:40px}.brand-copy small{font-size:.63rem}
+ main{padding-block:12px 20px}.hero{grid-template-columns:minmax(0,1fr);padding:14px;gap:10px}
+ .hero h1{font-size:clamp(1.65rem,6.5vw,2.3rem)}.hero-kicker{font-size:.66rem;margin-bottom:4px}
+ .aisles{margin:15px 0 8px}.aisle-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .aisle-button{min-height:92px;grid-template-rows:28px auto auto;font-size:.76rem;padding:8px 4px;gap:4px}
+ .aisle-button svg{width:26px;height:26px}.aisle-button small{font-size:.66rem}
+ .aisle-button[aria-pressed=true]{padding:7px 3px}
+ .basket-callout{padding:10px;gap:8px;margin:12px 0;flex-wrap:wrap}
+ .basket-callout strong{font-size:.95rem}.basket-callout p{font-size:.78rem}
+ .basket-callout button{width:100%}
+}
+@media(max-width:22em){.aisle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 </style></head>
 <body><header><div class="inside"><a class="brand" href="./" aria-label="Papas o Hipoteca, inicio"><img class="brand-mark" src="assets/logo.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>Papas o Hipoteca</strong><small>Precios de supermercados en Canarias</small></span></a><nav aria-label="Navegación"><a href="./" aria-current="page">Catálogos</a><a href="#comparar">Comparar</a><a href="status/">Fuentes</a><a href="advanced.html">Herramientas</a><button id="cartJump">Cesta · 0</button></nav></div></header>
 <main>
-<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><h1 id="page-title">¿Qué quieres comprar?</h1><p>Consulta precios por supermercado y prepara tu lista.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
+<section class="hero" aria-labelledby="page-title"><div class="hero-copy"><div class="hero-kicker">TU COMPRA EN CANARIAS</div><h1 id="page-title">¿Qué quieres comprar hoy?</h1><p>Compara precios de supermercados y prepara tu lista antes de salir de casa.</p></div><form class="search" id="searchForm" role="search"><fieldset class="islands"><legend>¿Dónde compras?</legend><div><button type="button" data-island="Gran Canaria" aria-pressed="true">Gran Canaria</button><button type="button" data-island="Tenerife" aria-pressed="false">Tenerife</button></div></fieldset><label for="q">Buscar productos</label><input id="q" type="search" placeholder="Ej. leche" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary mobile-search-submit">Buscar</button>
 <div class="quick-actions"><button type="button" class="secondary" id="voice">Hablar</button><button type="button" class="secondary" id="scan">Escanear código</button></div>
 <div class="search-message" role="status" id="searchMessage"></div></form></section>
 <div class="quick-searches" role="group" aria-label="Búsquedas rápidas"><strong>Prueba con:</strong><button type="button" class="secondary" data-quick-query="leche">Leche</button><button type="button" class="secondary" data-quick-query="papas">Papas</button><button type="button" class="secondary" data-quick-query="huevos">Huevos</button><button type="button" class="secondary" data-quick-query="aceite">Aceite</button><button type="button" class="secondary" data-quick-query="arroz">Arroz</button><button type="button" class="secondary" data-quick-query="pan">Pan</button><button type="button" class="secondary" data-quick-query="coca cola">Coca-Cola</button><button type="button" class="secondary" data-quick-query="pollo">Pollo</button></div>
+<section class="aisles" id="aisles" aria-labelledby="aisleTitle" hidden><div class="aisle-heading"><div><h2 id="aisleTitle">Recorre los pasillos</h2><p id="aisleContext">Categorías del catálogo seleccionado</p></div><button type="button" class="secondary" id="aisleMore" aria-expanded="false" aria-controls="aisleGrid" hidden>Ver todos</button></div><div class="aisle-grid" id="aisleGrid"></div></section>
+<div class="basket-callout"><div><strong>¿Dónde sale más barata tu cesta?</strong><p>Compara referencias equivalentes y revisa el coste de tu lista por tienda.</p></div><button type="button" class="primary" id="basketShortcut">Ver mi cesta</button></div>
 <div class="easy-tools" role="group" aria-label="Opciones de lectura y ayuda"><label><input id="simpleMode" type="checkbox"> Modo sencillo</label><button class="secondary" id="largePrint" aria-pressed="false">Letra grande</button><button class="secondary" id="help">Ayuda</button></div>
 <section class="compare-panel" id="comparar" aria-labelledby="compareTitle" hidden>
 <div class="compare-head"><div><h2 id="compareTitle" tabindex="-1">Comparar precios</h2><p class="small">Añade hasta seis referencias. Revisa el formato y el precio por medida antes de decidir.</p></div><button id="compareClear" class="secondary" type="button" disabled>Vaciar comparación</button></div>
@@ -458,7 +534,60 @@ function restore(){try{let stored=localStorage.getItem(islandKey(key)),x=JSON.pa
     if(match&&!loaded.has(match[1])&&Number.isInteger(n)&&n>0&&n<=99)basket[id]=n;
   }
 }catch{}}
-function refreshCats(){let old=$('cat').value,cats=[...new Set(rows.filter(r=>store==='all'||r.retailer===store).map(r=>r.family))].sort((a,b)=>a.localeCompare(b,'es'));$('cat').replaceChildren(new Option('Todas',''),...cats.map(c=>new Option(c,c)));if(cats.includes(old))$('cat').value=old}
+function refreshCats(){let old=$('cat').value,cats=[...new Set(rows.filter(r=>store==='all'||r.retailer===store).map(r=>r.family))].sort((a,b)=>a.localeCompare(b,'es'));$('cat').replaceChildren(new Option('Todas',''),...cats.map(c=>new Option(c,c)));if(cats.includes(old))$('cat').value=old;renderAisles()}
+const aisleIcons={
+ 'Fruta y verdura':'M12 7c-5-5-10-1-8 6s5 9 8 7c3 2 6 0 8-7s-3-11-8-6z M12 7V3 M12 5c3-3 5-2 6-2',
+ 'Lácteos y huevos':'M7 3h7v4l3 4v10H5V11l2-4z M7 7h7 M17 15c5-5 8 6 3 6h-3',
+ 'Carne y charcutería':'M4 13c-2-4 3-9 8-9 5 0 8 3 8 7 0 5-5 9-10 9-3 0-5-3-6-7z M9 10c1-3 7-3 7 1s-5 5-6 2',
+ 'Pescado y marisco':'M3 12c4-7 11-7 15 0-4 7-11 7-15 0z M18 12l4-4v8z M7 12h1',
+ 'Pan y repostería':'M3 12c0-5 4-8 9-8s9 3 9 8v7H3z M8 8l-2 4 M13 8l-2 4 M18 8l-2 4',
+ 'Despensa':'M5 5h14v16H5z M3 5h18 M8 2h8 M8 10h8 M8 14h8',
+ 'Bebidas':'M9 2h6v5l3 4v10H6V11l3-4z M9 6h6 M6 13h12',
+ 'Hogar y limpieza':'M8 3h9v3h-5v4l5 4v7H5v-7l4-4V6H8z M17 3h4 M19 8l2 2',
+ 'Congelados y helados':'M12 2v20 M3 7l18 10 M3 17L21 7 M8 4l4 4 4-4 M8 20l4-4 4 4',
+ 'Desayuno y café':'M4 7h13v6c0 4-2 6-6 6s-7-2-7-6z M17 8h2c4 0 3 6-2 6 M3 21h16 M8 2v2 M12 2v2',
+ 'Mascotas':'M5 11c-2 0-3-4-1-5s4 1 4 3 M10 7c-2 0-2-5 0-5s3 3 2 5 M16 7c2 0 2-5 0-5s-3 3-2 5 M19 11c2 0 3-4 1-5s-4 1-4 3 M6 17c0-3 4-7 6-7s6 4 6 7c0 5-4 2-6 2s-6 3-6-2',
+ 'Higiene y cuidado':'M12 2c-2 4-7 10-7 13a7 7 0 0014 0c0-3-5-9-7-13z M8 15c0 2 2 4 4 4',
+ 'Bebé':'M6 4h12v5l-3 4v8H9v-8L6 9z M6 7h12 M10 2h4',
+ 'Dulces y aperitivos':'M5 8l-3-4 7 1 6 0 7-1-3 4v8l3 4-7-1H9l-7 1 3-4z M9 8v8 M15 8v8',
+ 'Platos preparados':'M3 14h18 M5 14a7 7 0 0114 0 M12 5V3 M2 18h20',
+ 'Otros':'M3 6h18v14H3z M3 6l4-4h10l4 4 M8 11h8'
+};
+const aislePriority=['Fruta y verdura','Lácteos y huevos','Carne y charcutería','Pescado y marisco','Despensa','Pan y repostería','Bebidas','Hogar y limpieza'];
+let aislesExpanded=false;
+function renderAisles(){
+ const grid=$('aisleGrid'), section=$('aisles'), toggle=$('aisleMore');
+ const counts=new Map();
+ for(const r of rows)if(store==='all'||r.retailer===store)counts.set(r.family,(counts.get(r.family)||0)+1);
+ const cats=[...counts.keys()].filter(Boolean).sort((a,b)=>{
+   const rank=x=>{const i=aislePriority.indexOf(x);return i<0?100:i};
+   return rank(a)-rank(b)||a.localeCompare(b,'es');
+ });
+ const selected=$('cat').value;
+ const visible=aislesExpanded?cats:cats.slice(0,6);
+ if(selected&&!visible.includes(selected)&&cats.includes(selected))visible[visible.length-1]=selected;
+ section.hidden=!cats.length;
+ $('aisleContext').textContent=(store==='all'?island:labels[store]+' · '+island)+' · '+cats.length+' categorías';
+ toggle.hidden=cats.length<=6;
+ toggle.setAttribute('aria-expanded',String(aislesExpanded));
+ toggle.textContent=aislesExpanded?'Ver menos':'Ver todos';
+ grid.replaceChildren();
+ for(const cat of visible){
+   const button=document.createElement('button');button.type='button';button.className='aisle-button';button.dataset.aisle=cat;
+   button.setAttribute('aria-pressed',String(selected===cat));
+   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+   svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.65');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');
+   const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',aisleIcons[cat]||aisleIcons.Otros);svg.append(path);
+   const name=document.createElement('span');name.textContent=cat;
+   const count=document.createElement('small');count.textContent=number.format(counts.get(cat))+' referencias';
+   button.append(svg,name,count);
+   button.addEventListener('click',()=>{clearTimeout(searchTimer);$('q').value='';$('cat').value=selected===cat?'':cat;limit=48;renderProducts();goToResults()});
+   grid.append(button);
+ }
+}
+$('aisleMore').addEventListener('click',()=>{aislesExpanded=!aislesExpanded;renderAisles()});
+$('basketShortcut').addEventListener('click',()=>$('cartJump').click());
+
 const groupedOffers=new Map();
 function indexOffers(){
   groupedOffers.clear();
@@ -519,6 +648,7 @@ function productCard(r,offers){
 }
 const number=new Intl.NumberFormat('es-ES');
 function renderProducts(){
+  renderAisles();
   $('mobileFilterLabel').textContent=store==='all'&&!$('cat').value?'Filtrar por tienda o categoría':[store!=='all'?labels[store]:'', $('cat').value].filter(Boolean).join(' · ');
   $('catalogTitle').textContent=store==='all'?island:labels[store];const terms=searchTerms($('q').value);const scanCode=comparisonCode({gtin:$('q').value.trim()});const cat=$('cat').value;
   const combine=store==='all'&&!scanCode;

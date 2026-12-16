@@ -146,3 +146,6 @@ Consulta la licencia y los avisos de cada fuente antes de reutilizar datos o rec
 [Web pública](https://bravrom.github.io/papas-o-hipoteca/) · [Fuentes y cobertura](https://bravrom.github.io/papas-o-hipoteca/status/)
 
 </div>
+
+## Diseño del catálogo
+La portada adopta una identidad de supermercado de proximidad con los colores del logotipo original, pasillos visuales generados a partir de las categorías y referencias disponibles en el catálogo seleccionado, y acceso directo a la cesta. No se simulan ofertas, stock ni precios. Los filtros y datos de origen se conservan; los iconos SVG de las categorías son locales, sin dependencias externas.
