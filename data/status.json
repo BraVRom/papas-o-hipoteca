@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-16T02:59:14.626672+00:00",
+  "attempted_at": "2026-12-16T14:29:28.664857+00:00",
   "discovery": "success",
   "reviewed_feed": "success",
   "references": "success",
@@ -7,7 +7,7 @@
   "coverage": {
     "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
     "license": "ODbL",
-    "scanned_rows": 357854,
+    "scanned_rows": 357935,
     "canary_observations": 41,
     "recent_7d": 0,
     "locations": 12,
