@@ -1,13 +1,13 @@
 {
-  "attempted_at": "2026-12-17T13:44:46.021417+00:00",
+  "attempted_at": "2026-12-18T13:18:55.179526+00:00",
   "discovery": "success",
   "reviewed_feed": "success",
   "references": "success",
-  "last_successful_snapshot": "2026-12-17",
+  "last_successful_snapshot": "2026-12-18",
   "coverage": {
     "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet?download=true",
     "license": "ODbL",
-    "scanned_rows": 358128,
+    "scanned_rows": 358491,
     "canary_observations": 41,
     "recent_7d": 0,
     "locations": 12,
@@ -17,7 +17,7 @@
       "Tenerife": 26,
       "Fuerteventura": 1
     },
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "publishable_comparison_records": 0
   }
 }
